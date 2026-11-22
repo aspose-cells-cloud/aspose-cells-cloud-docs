@@ -142,9 +142,3 @@ docker run -d \
 | ----------------------- | ------------------------------------------ | -------- | -------------------------------------------------------------- |
 | C:\fonts                | Folder with fonts used to render documents | false    | Resolves spreadsheet/Excel issues caused by missing fonts.     |
 | C:\data                 | File storage folder                        | false    | Increases storage space for easier file management and access. |
-
-## Reference Document
-
-- [Aspose.Cells Cloud Docker Container Core Functionality](https://docs.aspose.cloud/cells/docker-container-features/)
-- [How to configure Aspose.Cells Cloud Docker Container storage](https://docs.aspose.cloud/cells/docker/storage/)
-- [How to run Aspose.Cells Cloud Docker container](https://docs.aspose.cloud/cells/run-aspose-cells-cloud-docker-container/)
