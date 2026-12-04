@@ -1,13 +1,11 @@
 ---
 title: "Get Merged Cells from Excel Worksheet – Aspose.Cells Cloud API"
-date: 2024-03-15
-lastmod: 2024-06-15
 type: docs
 url: /get-mergedcell-from-a-worksheet/
 weight: 60
 keywords: "Aspose.Cells Cloud, merged cells, Excel worksheet, REST API, Aspose.Cells SDK, Excel merged cells"
 description: "Get merged cell ranges from an Excel worksheet using Aspose.Cells Cloud REST API, including positions and cell links."
-linktitle: "Get Merged Cells"
+linkTitle: "Get Merged Cells"
 ArticleTitle: "Get Merged Cells from Excel Worksheet Using Aspose.Cells Cloud API"
 ---
 

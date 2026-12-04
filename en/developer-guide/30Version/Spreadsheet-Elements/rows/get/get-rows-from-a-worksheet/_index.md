@@ -1,10 +1,9 @@
 ---
 title: "Get rows information from an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Rows"
+linkTitle: "Rows"
 type: docs
 url: /rows/get/rows/
-aliases: [/get-row-from-a-worksheet/]
 keywords: "Aspose.Cells Cloud, Get Rows API, Excel worksheet rows, REST API, cURL example, SDK examples, .NET, Java, Python"
 description: "Get rows from Excel worksheet using Aspose.Cells Cloud REST API v3.0 with JWT, cURL, and SDK examples"
 weight: 100

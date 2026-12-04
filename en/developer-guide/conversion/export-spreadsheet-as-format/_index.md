@@ -1,11 +1,10 @@
 ---
 title: "Export Remote Excel Worksheet to Other Formats"
-linktitle: "Export Spreadsheet as Format"
+linkTitle: "Export Spreadsheet as Format"
 type: docs
 url: /export-spreadsheet-as-format/
 description: "Export Excel workbooks to PDF, XLSX, CSV, HTML, JSON, ODS, TIFF via Aspose.Cells Cloud REST API and SDKs."
 keywords: "Aspose.Cells Cloud, Excel to PDF conversion, REST API export, spreadsheet format conversion, XLSX, CSV, HTML, JSON, ODS, cloud API, SDK examples"
-draft: false
 weight: 100
 ArticleTitle: "Export Excel Workbook to PDF, XLSX, CSV, HTML, JSON & More via Aspose.Cells Cloud API"
 ---
@@ -108,7 +107,7 @@ curl -X GET "https://api.aspose.cloud/v4.0/cells/MyWorkbook.xlsx?format=PDF&outP
 | `TXT`   | Plain Text                 | Simple data extraction           |
 | `MHTML` | MIME HTML                  | Email-ready documents            |
 
-> 🔍 Full list of supported formats: [Aspose.Cells Cloud Format Support](/supported-formats/)
+> 🔍 Full list of supported formats: [Aspose.Cells Cloud Format Support](/cells/supported-file-formats/)
 
 ## Why Use This API?
 

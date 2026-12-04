@@ -1,7 +1,7 @@
 ---
 title: "Delete Worksheet Validation – Aspose.Cells Cloud"
 second_title: "Developer Guide"
-linktitle: "Delete"
+linkTitle: "Delete"
 type: docs
 url: /validations/delete/
 keywords: "Delete, worksheet validation, Aspose.Cells Cloud, Excel API"

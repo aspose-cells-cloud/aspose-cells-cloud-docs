@@ -2,7 +2,7 @@
 title: "Unpivot Range"
 ArticleTitle: "Unpivot Range – Aspose.Cells Cloud"
 second_title: "Developer Guide"
-linktitle: "Unpivot Range"
+linkTitle: "Unpivot Range"
 type: docs
 url: /unpivot/range
 aliases: []

@@ -1,7 +1,7 @@
 ---
 title: "Delete a Specific Document Property"
 second_title: "Developer Guide"
-linktitle: "Delete"
+linkTitle: "Delete"
 type: docs
 url: /document-properties/delete/
 aliases: [/remove-a-particular-document-property/]

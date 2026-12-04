@@ -1,7 +1,7 @@
 ---
 title: "Convert Excel Range to PDF using Aspose.Cells Cloud API v4.0"
 ArticleTitle: "How to Convert Local Spreadsheet Range Data to a PDF File: Step‑By‑Step Guide"
-linktitle: "Convert Range to PDF"
+linkTitle: "Convert Range to PDF"
 type: docs
 url: /convert-range-to-pdf/
 keywords: "Aspose.Cells Cloud, Excel to PDF, range to PDF, cloud API, REST conversion"

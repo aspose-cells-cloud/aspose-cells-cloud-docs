@@ -2,7 +2,7 @@
 title: "Aspose.Cells Cloud SDK for Perl – Convert, Merge, Split, Protect & More"
 second_title: "Document"
 ArticleTitle: "Aspose.Cells Cloud SDK for Perl – Convert, Merge, Split, Protect & More"
-linktitle: "Aspose.Cells Cloud SDK for Perl"
+linkTitle: "Aspose.Cells Cloud SDK for Perl"
 type: docs
 url: /available-sdks/aspose-cells-cloud-perl/
 description: "Explore the Aspose.Cells Cloud Perl SDK – a cross‑platform library to create, convert, merge, split, protect, search and replace Excel files without Office installed. Includes installation guide, code examples, and API reference."

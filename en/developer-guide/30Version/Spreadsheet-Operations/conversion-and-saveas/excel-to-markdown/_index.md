@@ -1,7 +1,7 @@
 ---
 title: "Convert Excel to Markdown"
 second_title: "Developer Guide"
-linktitle: "Excel to Markdown"
+linkTitle: "Excel to Markdown"
 type: docs
 url: /convert-excel-file-to-markdown-file/
 keywords: "Excel, Markdown, conversion, Aspose.Cells Cloud, REST API, excel to markdown conversion, aspose cells markdown api, excel markdown export"

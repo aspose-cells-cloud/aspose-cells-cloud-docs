@@ -1,7 +1,7 @@
 ---
 title: "Remove Duplicate Substrings from Excel Cells"
 second_title: "Aspose.Cells Cloud API Documentation"
-linktitle: "Remove Duplicate Substrings"
+linkTitle: "Remove Duplicate Substrings"
 url: "/remove-duplicate-substrings/"
 description: 'Remove duplicate substrings in Excel cells via Aspose.Cells Cloud API, e.g., convert "VIP,VIP,Gold" to "VIP,Gold'
 keywords: "excel duplicate substrings, text deduplication api, cloud excel cleaning, aspose.cells cloud, excel macro alternative, data normalization api"

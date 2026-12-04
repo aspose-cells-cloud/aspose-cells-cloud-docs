@@ -1,7 +1,7 @@
 ---
 title: "Delete a pivot table in an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: Delete
+linkTitle: Delete
 type: docs
 url: /pivot-tables/delete/
 aliases: [/delete-worksheet-pivot-table-by-index/]

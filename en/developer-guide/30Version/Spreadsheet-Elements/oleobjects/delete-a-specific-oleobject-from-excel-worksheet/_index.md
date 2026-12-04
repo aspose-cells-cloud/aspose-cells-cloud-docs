@@ -1,7 +1,7 @@
 ---
 title: "Delete an OLE object in an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Delete"
+linkTitle: "Delete"
 type: docs
 url: /oleobjects/delete/
 aliases: [/delete-a-specific-oleobject-from-excel-worksheet/]

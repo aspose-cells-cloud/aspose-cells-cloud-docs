@@ -2,12 +2,12 @@
 title: "Migrating Protection & Encryption to 4.0"
 second_title: "Document"
 ArticleTitle: "Migrating Protection & Encryption APIs from 3.0 to 4.0: What's Better, What's Missing, and How to Fill the Gaps"
-linktitle: "Protection & Encryption Migration"
+linkTitle: "Protection & Encryption Migration"
 type: docs
 weight: 100
 keywords: "Aspose.Cells Cloud, Excel API, migration, spreadsheet conversion, merge Excel, split Excel, protect Excel, cloud spreadsheet SDK, REST API, Excel processing"
 description: "How 10 Protection and Encryption endpoints collapse into 3 consolidated 4.0 routes, what the simplification costs you in fine-grained control, and how to work around it."
-url: /cells/migrating-protection/
+url: /migrating-protection/
 ---
 
 ## Introduction

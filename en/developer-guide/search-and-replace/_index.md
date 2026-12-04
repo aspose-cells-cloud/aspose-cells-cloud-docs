@@ -2,7 +2,7 @@
 title: "Search & Replace in Aspose.Cells Cloud API – Excel Spreadsheet Manipulation"
 second_title: "Developer Guide"
 ArticleTitle: "Search and Replace Text in Excel Files using Aspose.Cells Cloud API"
-linktitle: "Search and Replace"
+linkTitle: "Search and Replace"
 type: docs
 url: /search-replace/
 keywords:
@@ -30,5 +30,5 @@ The **Search & Replace** feature of Aspose.Cells Cloud API enables developers to
 - **[Search Spreadsheet Content](https://docs.aspose.cloud/cells/search-spreadsheet-content/)** – General content search across the entire spreadsheet.
 - **[Search Worksheet Content in Remote Spreadsheet](https://docs.aspose.cloud/cells/search-content-in-remote-worksheet/)** – Searches for content within a particular worksheet.
 
-Before proceeding, ensure you’ve [configured your OAuth credentials](/cells/getting-started/authentication/).  
-See [supported file formats](/cells/conversion/supported-formats/) for full compatibility.
+Before proceeding, ensure you’ve [configured your OAuth credentials](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/).  
+See [supported file formats](/cells/supported-file-formats/) for full compatibility.

@@ -1,12 +1,10 @@
 ---
 title: "Save Excel Workbook – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Save as"
+linkTitle: "Save as"
 type: docs
 url: /save-an-excel-file-as-other-formats-files/
-aliases:
-  - /convert-excel-workbook-to-different-file-formats/
-  - /saveas-other-formats/
+aliases: [/saveas-other-formats/]
 keywords: "Aspose Cells, Excel, Save As, PDF, CSV, JSON, Markdown, REST API"
 description: "Save Excel workbooks to PDF, CSV, JSON, Markdown and other formats using Aspose.Cells Cloud REST API."
 weight: 30
@@ -155,7 +153,7 @@ curl -X POST "https://api.aspose.cloud/v3.0/cells/sampleBook.xlsx/SaveAs?newfile
 
 {{< /tabs >}}
 
-For other conversion scenarios, see the [Convert Excel to PDF](/convert-excel-to-pdf/) and [Export Excel to CSV](/export-excel-to-csv/) guides.
+For other conversion scenarios, see the [Convert Excel to PDF](/cells/convert-excel-file-to-pdf-file/) and [Export Excel to CSV](/cells/convert-excel-file-to-CSV-file/) guides.
 
 ### Use Aspose.Cells Cloud SDKs
 

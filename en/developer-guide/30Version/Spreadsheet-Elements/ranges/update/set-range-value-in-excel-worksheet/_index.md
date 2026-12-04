@@ -1,7 +1,7 @@
 ---
 title: "Set Range Value in an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Set values"
+linkTitle: "Set values"
 type: docs
 url: /ranges/update/values/
 aliases: [/set-range-value-in-excel-worksheet/]

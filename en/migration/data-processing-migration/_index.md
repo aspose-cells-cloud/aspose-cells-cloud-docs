@@ -2,13 +2,12 @@
 title: "Migrating Data Processing to 4.0"
 second_title: "Document"
 ArticleTitle: "Migrating Data Processing APIs from 3.0 to 4.0: Why and How"
-linktitle: "Data Processing Migration"
+linkTitle: "Data Processing Migration"
 type: docs
 weight: 100
 keywords: "Aspose.Cells Cloud, Excel API, migration, spreadsheet conversion, merge Excel, split Excel, protect Excel, cloud spreadsheet SDK, REST API, Excel processing"
 description: "How 13 Data Processing endpoints consolidate into 10 focused 4.0 endpoints, adding table-level split, remote folder merge and CSV import — with the full mapping and SDK examples."
-url: /cells/migrating-data-processing/
-type: docs
+url: /migrating-data-processing/
 ---
 ## Introduction
 

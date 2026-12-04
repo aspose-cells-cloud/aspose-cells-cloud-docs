@@ -6,7 +6,7 @@ url: /batch/convert
 keywords: "batch conversion, Excel, Aspose.Cells Cloud, REST API, PDF, CSV, JSON, Markdown, spreadsheet"
 description: "Convert multiple Excel files to PDF, CSV, JSON, or Markdown via Aspose.Cells Cloud batch API with REST, cURL, or SDKs."
 weight: 100
-linktitle: "Batch Convert Excel"
+linkTitle: "Batch Convert Excel"
 ArticleTitle: "Aspose.Cells Cloud Batch Convert API: Convert Excel Files to PDF, CSV, JSON, Markdown"
 ---
 

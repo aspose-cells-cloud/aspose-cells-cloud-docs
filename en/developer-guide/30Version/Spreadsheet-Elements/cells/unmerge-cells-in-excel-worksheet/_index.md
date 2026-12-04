@@ -6,18 +6,7 @@ weight: 120
 keywords: "Aspose.Cells, Excel, unmerge cells, REST API, cloud, C#, Python, Java, SDK"
 description: "Unmerge Excel cells in a worksheet using Aspose.Cells Cloud REST API with cURL or SDKs for .NET, Java, Python, and more."
 ArticleTitle: "Unmerge Cells in Excel Worksheet"
-date: 2024-03-15T00:00:00Z
-lastmod: 2024-03-15T00:00:00Z
-tags:
-  - cells
-  - unmerge
-  - rest-api
-  - excel
-  - cloud
-related:
-  - url: /merge-cells-in-excel-worksheet/
-    title: Merge Cells in Excel Worksheet
-linktitle: "Unmerge Cells"
+linkTitle: "Unmerge Cells"
 ---
 
 The **PostWorksheetUnmerge** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/unmerge`) in Aspose.Cells Cloud enables developers to unmerge previously merged cells in a specified rectangular range of an Excel worksheet by providing the start row, start column, total rows, and total columns as query parameters; this operation supports precise range-based unmerging and integrates with existing cloud workflows via the v3.0 REST API.

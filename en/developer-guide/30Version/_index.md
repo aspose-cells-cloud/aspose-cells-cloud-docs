@@ -8,7 +8,7 @@ aliases: [/developer-guide/v3.0/, /developer-guide-v3.0/]
 keywords: "Aspose.Cells Cloud, Excel REST API, workbook conversion, chart API, data import, export, PDF, CSV, JSON, developer guide"
 description: "Learn how to use Aspose.Cells Cloud 3.0 REST APIs for Excel workbook creation, conversion, styling, charts, tables, and more. Includes code samples and best‑practice tips."
 weight: 150
-linktitle: "Aspose.Cells Cloud 3.0 Developer Guide"
+linkTitle: "Aspose.Cells Cloud 3.0 Developer Guide"
 ---
 
 ## Working with Aspose.Cells Cloud REST APIs
@@ -71,8 +71,8 @@ You can download a PDF version of the Quick API Summary table for offline refere
     <div class="col-md-6">
         <p>Workbook: Merge, Split</p>
         <ul>
-            <li><a href="/cells/merge/" title="Merge multiple Excel workbooks" rel="noopener">Merge Excel workbooks.</a></li>
-            <li><a href="/cells/split/" title="Split an Excel workbook into separate files" rel="noopener">Split Excel workbooks.</a></li>
+            <li><a href="/cells/merge-spreadsheets/" title="Merge multiple Excel workbooks" rel="noopener">Merge Excel workbooks.</a></li>
+            <li><a href="/cells/split-spreadsheet/" title="Split an Excel workbook into separate files" rel="noopener">Split Excel workbooks.</a></li>
         </ul>
         <p>Watermarks</p>
         <ul>
@@ -133,7 +133,7 @@ You can download a PDF version of the Quick API Summary table for offline refere
             <li><a href="/cells/add-a-list-object-or-table-inside-the-worksheet/" title="Add a table (list object) to a worksheet" rel="noopener">Add a list object on an Excel worksheet.</a></li>
             <li><a href="/cells/update-a-list-object-or-table-inside-the-worksheet/" title="Update a table in a worksheet" rel="noopener">Update a list object on an Excel worksheet.</a></li>
             <li><a href="/cells/convert-list-object-or-table-to-range/" title="Convert a table to a range" rel="noopener">Convert a list object to a range.</a></li>
-            <li><a href="/cells/sort-table-data/" title="Sort data within a table" rel="noopener">Sort table data.</a></li>
+            <li><a href="/cells/list-objects/sort-data/" title="Sort data within a table" rel="noopener">Sort table data.</a></li>
         </ul>
         <p>OleObject</p>
         <ul>
@@ -215,7 +215,7 @@ You can download a PDF version of the Quick API Summary table for offline refere
             <li><a href="/cells/remove-a-date-filter/" title="Remove a date filter" rel="noopener">Remove a date filter on an Excel worksheet.</a></li>
             <li><a href="/cells/add-an-icon-filter/" title="Add an icon filter" rel="noopener">Add an icon filter on an Excel worksheet.</a></li>
             <li><a href="/cells/add-date-filter-in-a-worksheet/" title="Add a date filter" rel="noopener">Add a date filter in an Excel worksheet.</a></li>
-            <li><a href="/cells/filter-data-by-using-an-autofilter/" title="Filter data using AutoFilter" rel="noopener">Filter data using an AutoFilter on an Excel worksheet.</a></li>
+            <li><a href="/cells/autofilter/" title="Filter data using AutoFilter" rel="noopener">Filter data using an AutoFilter on an Excel worksheet.</a></li>
             <li><a href="/cells/filter-the-top-10-items-in-the-list/" title="Filter the top 10 items" rel="noopener">Filter the top 10 items in the list on an Excel worksheet.</a></li>
             <li><a href="/cells/match-all-blank-cells-in-the-list/" title="Match all blank cells" rel="noopener">Match all blank cells in the list on an Excel worksheet.</a></li>
         </ul>
@@ -227,8 +227,8 @@ You can download a PDF version of the Quick API Summary table for offline refere
     <div class="col-md-6">
         <p>Import Data</p>
         <ul>
-            <li><a href="/cells/import/" title="Import data into Excel files" rel="noopener">Import data into Excel files.</a></li>
-            <li><a href="/cells/import-CSV-data-into-worksheet/" title="Import CSV data into a worksheet" rel="noopener">Import CSV data into an Excel worksheet.</a></li>
+            <li><a href="/cells/import-data-into-spreadsheet/" title="Import data into Excel files" rel="noopener">Import data into Excel files.</a></li>
+            <li><a href="/cells/import-CSV-data-into-excel/" title="Import CSV data into a worksheet" rel="noopener">Import CSV data into an Excel worksheet.</a></li>
             <li><a href="/cells/import/picture/" title="Import a picture into a worksheet" rel="noopener">Import a picture into an Excel worksheet.</a></li>
             <li><a href="/cells/import/double-array/" title="Import a double array into a worksheet" rel="noopener">Import a double array into an Excel worksheet.</a></li>
             <li><a href="/cells/import/integer-array/" title="Import an integer array into a worksheet" rel="noopener">Import an integer array into an Excel worksheet.</a></li>

@@ -2,9 +2,9 @@
 title: "Accept All Revisions In Remote Spreadsheet"
 ArticleTitle: "Accept All Revisions In Remote Spreadsheet – Aspose.Cells Cloud"
 second_title: "Developer Guide"
-linktitle: "Accept All Revisions In Remote Spreadsheet"
+linkTitle: "Accept All Revisions In Remote Spreadsheet"
 type: docs
-url: /accept-all-revisions
+url: /accept-all-revisions-in-remote-spreadsheet/
 aliases: ["/cells/accept-all-revisions"]
 keywords: "Aspose.Cells, AcceptAllRevisions, Remote Spreadsheet"
 description: "Accept all revisions in a remote spreadsheet and return the updated workbook file."

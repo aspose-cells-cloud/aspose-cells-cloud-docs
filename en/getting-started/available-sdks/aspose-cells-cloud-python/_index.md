@@ -2,7 +2,7 @@
 title: "Aspose.Cells Cloud SDK for Python: Convert, merge, split, protect, search, replace, and more."
 second_title: "Document"
 ArticleTitle: "Aspose.Cells Cloud SDK for Python: Convert, merge, split, protect, search, replace, and more."
-linktitle: "Aspose.Cells Cloud SDK for Python"
+linkTitle: "Aspose.Cells Cloud SDK for Python"
 type: docs
 url: /available-sdks/aspose-cells-cloud-python/
 description: "Aspose.Cells Cloud SDK for Python: create, edit, convert, merge, split, protect Excel files via REST API in Python."

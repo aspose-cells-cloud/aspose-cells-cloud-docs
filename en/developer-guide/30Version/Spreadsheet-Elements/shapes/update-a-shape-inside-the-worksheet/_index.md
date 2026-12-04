@@ -1,7 +1,7 @@
 ---
 title: "Update a shape on an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Update"
+linkTitle: "Update"
 type: docs
 url: /shapes/update/
 aliases: [/update-a-shape-inside-the-worksheet/]

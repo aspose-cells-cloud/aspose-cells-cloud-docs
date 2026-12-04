@@ -1,7 +1,7 @@
 ---
 title: "Set Row Height for a Range in Excel – Aspose.Cells Cloud API (v3.0)"
 second_title: "Aspose.Cells Cloud Document"
-linktitle: "Row height"
+linkTitle: "Row height"
 type: docs
 url: /ranges/update/row-height/
 description: "Update row height for a range in Excel via Aspose.Cells Cloud REST API v3.0 with cURL and SDK examples."
@@ -11,11 +11,9 @@ keywords:
   - "Aspose.Cells Cloud"
   - "REST API"
   - "SDK"
-date: 2024-06-15
 weight: 76
 aliases:
   - /change-heights-of-rows-inside-the-range/
-canonical: "https://docs.aspose.cloud/cells/ranges/update/row-height/"
 ArticleTitle: "Update Row Height for Excel Range via Aspose.Cells Cloud API"
 ---
 

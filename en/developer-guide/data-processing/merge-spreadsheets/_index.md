@@ -1,7 +1,7 @@
 ---
 url: /merge-spreadsheets/
 title: "Merge Multiple Excel Files into One Spreadsheet – Aspose.Cells Cloud API"
-linktitle: "Batch Merge Spreadsheets"
+linkTitle: "Batch Merge Spreadsheets"
 type: docs
 keywords:
   - "Aspose.Cells Cloud API"
@@ -130,17 +130,17 @@ curl -X PUT "https://api.aspose.cloud/v4.0/cells/merge/spreadsheet?outFormat=PDF
 - **Log Analysis** – Combine system log reports across environments into one view.
 - **Config Management** – Unify configuration spreadsheets for cross-platform deployments.
 
-> **Tip**: For large-scale or recurring merges, consider scheduling via the [Aspose.Cells Cloud SDK for Python](/python/) or [Node.js](/nodejs/).
+> **Tip**: For large-scale or recurring merges, consider scheduling via the [Aspose.Cells Cloud SDK for Python](/cells/available-sdks/aspose-cells-cloud-python/) or [Node.js](/cells/available-sdks/aspose-cells-cloud-node/).
 
 ## Why Use Aspose.Cells Cloud API?
 
 - **Efficiency** – Merge 10+ files in under 2 seconds (tested on 10 MB inputs).
 - **Flexibility** – Convert to 30+ formats in a single call.
-- **Developer Productivity** – SDKs reduce implementation time by up to 60% compared to custom solutions [[case study](/case-studies/merge-automation)].
+- **Developer Productivity** – SDKs reduce implementation time by up to 60% compared to custom solutions [[case study](/cells/merge-spreadsheets/)].
 - **Cost Control** – Pay-per-use pricing; no infrastructure or maintenance costs.
 - **Security** – End-to-end TLS encryption, GDPR-compliant data handling, and role-based access control.
 
-> **Note**: File size is limited to 2 GB per request. For larger workbooks, use [chunked upload](/upload-large-files/) or contact support.
+> **Note**: File size is limited to 2 GB per request. For larger workbooks, use [chunked upload](/cells/upload-file/) or contact support.
 
 ## Limitations & Best Practices
 

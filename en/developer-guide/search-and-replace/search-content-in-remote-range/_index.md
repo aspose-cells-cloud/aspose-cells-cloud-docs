@@ -1,7 +1,7 @@
 ---
 title: "Search Text in Remote Excel Ranges – Aspose.Cells Cloud API"
 description: "Search Excel data in remote ranges using Aspose.Cells Cloud REST API with cURL and SDK examples."
-linktitle: "Search Content in Remote Range"
+linkTitle: "Search Content in Remote Range"
 type: docs
 url: /search-content-in-remote-range/
 keywords: "Aspose.Cells Cloud, Excel REST API, text search, remote range search, spreadsheet automation, cloud data extraction, RESTful API, cURL example, range query, cell search"

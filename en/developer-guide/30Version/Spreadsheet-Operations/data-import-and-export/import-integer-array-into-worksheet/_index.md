@@ -1,6 +1,6 @@
 ---
 title: "Import Integer Array into Excel Worksheet"
-linktitle: "Import integer array"
+linkTitle: "Import integer array"
 type: docs
 url: /import-integer-array-into-excel-worksheet/
 aliases:

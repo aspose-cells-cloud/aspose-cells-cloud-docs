@@ -1,13 +1,12 @@
 ---
 title: "Import Data into Excel Files and Export Data from Excel Files"
 second_title: "Data Handling"
-linktitle: "Import and Export Data"
+linkTitle: "Import and Export Data"
 type: docs
 url: /data-import-and-export/
 keywords: "Aspose.Cells Cloud, import data, export Excel, API, CSV, JSON, picture, array, data import, data export, Excel cloud API"
 description: "Import CSV, JSON, arrays, images into Excel and export to PDF, PNG, HTML via Aspose.Cells Cloud API v3.0"
 weight: 25
-robots: "index, follow"
 aliases:
   - "/data/import-export/"
 ArticleTitle: "Aspose.Cells Cloud: Import/Export Excel Data with CSV, JSON, Arrays & Images"
@@ -23,8 +22,8 @@ The following articles explain each API in detail and contain cURL and SDK examp
 
 - [Import CSV data into Excel worksheet using Aspose.Cells Cloud API](/cells/import/without-using-storage)
 - [Import data into Excel files with storage](/cells/import/with-using-storage)
-- [How to import Batch Data into Excel Worksheet](/cells/import-batch-data-into-excel-worksheet/)
-- [How to import CSV Data into Excel Worksheet](/cells/import-CSV-data-into-excel-worksheet/)
+- [How to import Batch Data into Excel Worksheet](/cells/import-batch-data-into-excel/)
+- [How to import CSV Data into Excel Worksheet](/cells/import-CSV-data-into-excel/)
 - [How to import picture into Excel Worksheet](/cells/import-picture-into-excel-worksheet/)
 - [How to import Integer Array into Excel Worksheet](/cells/import-integer-array-into-excel-worksheet/)
 - [How to import Double Array into Excel Worksheet](/cells/import-double-array-into-excel-worksheet/)

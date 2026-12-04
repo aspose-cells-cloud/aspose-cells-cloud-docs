@@ -1,11 +1,9 @@
 ---
 title: "Spreadsheet Conversion Web APIs"
 ArticleTitle: "Excel Online Conversion Web APIs"
-linktitle: "Conversion"
+linkTitle: "Conversion"
 type: docs
 url: /conversion/
-date: 2024-03-15
-draft: false
 keywords: "Excel conversion API, range to PDF, spreadsheet export, Aspose.Cells Cloud, REST API documentation, programmatic Excel to PDF conversion, Aspose.Cells Cloud range export, convert Excel to CSV online, Excel to JSON API, spreadsheet to image conversion"
 description: "Convert Excel files to PDF, CSV, JSON, HTML, and images using Aspose.Cells Cloud REST API"
 weight: 100

@@ -1,14 +1,13 @@
 ---
 title: "Excel to TIFF"
 second_title: "Developer Guide"
-linketitle: "Excel to TIFF"
 type: docs
 url: /convert-excel-file-to-tiff-file/
 aliases: [/convert-excel-file-to-tiff-in-cloud/, /convert/excel-to-tiff/]
 keywords: "Aspose.Cells Cloud, Excel to TIFF conversion, REST API, cURL, SDK, .NET, Java, Python, image export"
 description: "Convert Excel workbooks to TIFF images using Aspose.Cells Cloud REST API with cURL or SDKs (.NET, Java, Python, etc.)."
 weight: 90
-linktitle: "Excel to TIFF Conversion"
+linkTitle: "Excel to TIFF Conversion"
 ArticleTitle: "Convert Excel to TIFF with Aspose.Cells Cloud API: cURL & SDK Examples"
 ---
 

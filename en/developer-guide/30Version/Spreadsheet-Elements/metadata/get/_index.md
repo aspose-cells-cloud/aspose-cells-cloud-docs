@@ -1,7 +1,7 @@
 ---
 title: "Get metadata from Excel files"
 second_title: "Developer Guide"
-linktitle: "Get without using storage"
+linkTitle: "Get without using storage"
 type: docs
 url: /metadata/get/
 keywords: "Aspose.Cells, Excel, metadata, REST API, cloud SDK"

@@ -2,7 +2,7 @@
 title: "Aspose.Cells Cloud API – Text Processing (Trim, Split, Convert, Extract, Remove)"
 second_title: "Developer Guide"
 ArticleTitle: "Spreadsheet Text Processing: Trim, Split, Convert, Extract, and Remove Text"
-linktitle: "Text Processing"
+linkTitle: "Text Processing"
 type: docs
 url: /text-processing/
 description: "Process Excel text: trim, split, convert, extract, and remove using Aspose.Cells Cloud REST API"

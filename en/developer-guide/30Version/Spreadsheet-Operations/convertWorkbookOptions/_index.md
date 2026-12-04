@@ -1,7 +1,7 @@
 ---
 title: "Convert Workbook Options"
 second_title: "Developer Guide"
-linktitle: "Convert Workbook Options"
+linkTitle: "Convert Workbook Options"
 type: docs
 url: /convert-workbook-options/
 keywords: "Aspose.Cells, ConvertWorkbookOptions, Excel conversion, PDF, CSV, API"

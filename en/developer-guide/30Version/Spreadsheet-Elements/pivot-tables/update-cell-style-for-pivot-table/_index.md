@@ -1,7 +1,7 @@
 ---
 title: "Update Cell Style for Pivot Table"
 second_title: "Developer Guide"
-linktitle: Format
+linkTitle: Format
 type: docs
 url: /pivot-tables/format/
 aliases: [/update-cell-style-for-pivot-table/]

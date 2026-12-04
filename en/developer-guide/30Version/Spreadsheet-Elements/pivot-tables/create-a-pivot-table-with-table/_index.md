@@ -1,7 +1,7 @@
 ---
 title: "Convert table to pivot table"
 second_title: "Developer Guide"
-linktitle: Convert
+linkTitle: Convert
 type: docs
 url: /pivot-tables/convert-table-to-pivottable/
 aliases:

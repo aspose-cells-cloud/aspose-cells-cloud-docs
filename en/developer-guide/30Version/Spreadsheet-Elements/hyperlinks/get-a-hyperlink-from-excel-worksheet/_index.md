@@ -6,7 +6,7 @@ keywords: "Aspose.Cells Cloud, Get Worksheet Hyperlink, Excel hyperlink API, RES
 description: "Retrieve a specific Excel worksheet hyperlink using Aspose.Cells Cloud REST API with JWT authentication, cURL, or SDKs."
 weight: 100
 ArticleTitle: "Aspose.Cells Cloud API – Get Worksheet Hyperlink"
-linktitle: "Get Hyperlink"
+linkTitle: "Get Hyperlink"
 ---
 
 The **GetWorksheetHyperlink** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/hyperlinks/{hyperlinkIndex}`) retrieves the description of a specific hyperlink from an Excel worksheet by its zero-based index, enabling developers to programmatically extract hyperlink details such as address, text to display, and screen tip using Aspose.Cells Cloud’s REST interface.

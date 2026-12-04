@@ -1,7 +1,7 @@
 ---
 title: "Export Shapes"
 second_title: "Developer Guide"
-linktitle: "Shape"
+linkTitle: "Shape"
 type: docs
 url: /export-excel-shape-to-different-formats/
 aliases: [/export/excel-shape-to-different-formats/]

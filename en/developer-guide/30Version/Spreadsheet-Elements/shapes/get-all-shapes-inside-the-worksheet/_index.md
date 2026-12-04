@@ -1,7 +1,7 @@
 ---
 title: "Get All Shapes on an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Get-all"
+linkTitle: "Get-all"
 type: docs
 url: /shapes/get-all/
 aliases: [/get-all-shapes-inside-the-worksheet/]

@@ -1,7 +1,7 @@
 ---
 title: "Get Page Count for an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "PageCount"
+linkTitle: "PageCount"
 type: docs
 url: /worksheets/page-count/
 keywords: "Aspose.Cells, Excel API, worksheet page count, REST, cloud SDK, Excel pagination"

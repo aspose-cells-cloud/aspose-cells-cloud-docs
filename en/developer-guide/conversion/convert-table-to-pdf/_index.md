@@ -2,9 +2,7 @@
 title: "Convert Excel Table to PDF via Aspose.Cells Cloud API"
 second_title: "Developer Guide"
 ArticleTitle: "How to Convert Local Spreadsheet Table Data to a PDF File: Step‑by‑Step Guide"
-linktitle: "Convert Table to PDF"
-date: 2024-06-15
-lastmod: 2024-05-20
+linkTitle: "Convert Table to PDF"
 type: docs
 url: /convert-table-to-pdf/
 keywords: "Aspose.Cells Cloud, Excel to PDF, table export API, REST API convert table to PDF, free online tool, Excel table extraction"

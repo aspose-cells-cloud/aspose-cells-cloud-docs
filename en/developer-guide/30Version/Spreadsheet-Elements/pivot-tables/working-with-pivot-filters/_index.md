@@ -1,7 +1,7 @@
 ---
 title: "Working with Pivot Filters"
 second_title: "Developer Guide"
-linktitle: Filters
+linkTitle: Filters
 type: docs
 url: /pivot-tables/add-filters/
 aliases: [/working-with-pivot-filters/]

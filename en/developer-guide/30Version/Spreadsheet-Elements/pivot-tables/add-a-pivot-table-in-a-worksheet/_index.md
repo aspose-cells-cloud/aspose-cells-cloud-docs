@@ -1,7 +1,7 @@
 ---
 title: "Add a pivot table in an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: Add
+linkTitle: Add
 type: docs
 url: /pivot-tables/add/
 aliases: [/add-a-pivot-table-in-a-worksheet/]

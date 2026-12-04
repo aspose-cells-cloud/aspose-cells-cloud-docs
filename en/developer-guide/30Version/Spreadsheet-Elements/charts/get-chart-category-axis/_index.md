@@ -6,7 +6,7 @@ weight: 60
 keywords: "Aspose.Cells, Chart Category Axis, Excel, REST API, Cloud Storage, OAuth2, API Documentation"
 description: "Retrieves the category axis of a chart in an Excel worksheet using the Aspose.Cells Cloud REST API."
 ArticleTitle: "Get Chart Category Axis – Aspose.Cells Cloud API Documentation"
-linktitle: "Get Chart Category Axis"
+linkTitle: "Get Chart Category Axis"
 ---
 
 The **GetChartCategoryAxis** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/charts/{chartIndex}/categoryaxis`) retrieves the category axis description of a specific chart in a worksheet using Aspose.Cells Cloud, requiring the workbook filename, worksheet name, and chart index as path parameters; it supports optional `folder` and `storageName` query parameters to locate the file in Aspose Cloud storage and returns a structured `AxisResponse` containing axis metadata.

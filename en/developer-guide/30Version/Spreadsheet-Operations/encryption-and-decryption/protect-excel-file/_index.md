@@ -1,14 +1,9 @@
 ---
 title: "Protect an Excel Workbook Using Aspose.Cells Cloud API"
 description: "Secure your Excel workbook with Aspose.Cells Cloud REST API v3.0. Learn to apply password protection and restrict editing (structure, windows, contents) via cURL or SDKs (C#, Java, Python, etc.). Includes full request/response examples."
-date: 2024-03-15T10:00:00Z
-lastmod: 2024-05-22T14:30:00Z
-draft: false
-tags: ["excel-protection", "rest-api", "aspose.cells", "security", "v3.0"]
-categories: ["cloud-api", "workbook"]
 weight: 30
 ArticleTitle: "Protect an Excel Workbook Using Aspose.Cells Cloud API"
-linktitle: "Protect an Excel File"
+linkTitle: "Protect an Excel File"
 type: docs
 url: /protect-excel-file/
 aliases: [/protect-excel-workbooks/, /workbook/protect/]

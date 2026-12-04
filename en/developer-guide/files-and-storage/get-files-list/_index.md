@@ -11,6 +11,7 @@ keywords:
   - REST
 type: docs
 weight: 100
+url: /get-files-list/
 ---
 The **GetFilesList** API (`GET https://api.aspose.cloud/v4.0/cells/storage/folder/{path}`) retrieves the collection of files and subfolders stored in a specified folder of Aspose.Cells Cloud storage, enabling developers to browse cloud-based Excel workbooks, archives, and other supported file types programmatically using the v4.0 REST API.
 

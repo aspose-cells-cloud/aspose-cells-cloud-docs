@@ -2,7 +2,7 @@
 title: "Delete all shapes on an Excel worksheet"
 ArticleTitle: "Delete all shapes on an Excel worksheet – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Clear"
+linkTitle: "Clear"
 type: docs
 url: /shapes/clear/
 aliases: [/delete-all-shapes-inside-the-worksheet/]

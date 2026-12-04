@@ -1,7 +1,7 @@
 ---
 title: "Working with Excel Comments"
 second_title: "Developer Guide"
-linktitle: "Comments"
+linkTitle: "Comments"
 type: docs
 url: /comments/
 aliases: [/working-with-comments/]
@@ -13,10 +13,6 @@ keywords:
     "REST API",
   ]
 description: "Manage Excel comments via Aspose.Cells Cloud REST API: add, get, update, delete with cURL, Python, and Node.js examples"
-date: 2024-03-15T10:00:00Z
-last_modified_date: 2024-05-22T14:30:00Z
-canonical_url: https://docs.aspose.cloud/cells/comments/
-robots: index, follow
 weight: 100
 ArticleTitle: "Working with Excel Comments – Aspose.Cells Cloud API Guide"
 ---
@@ -30,7 +26,7 @@ When creating an Excel workbook, users can add comments for various reasons. A c
 - API version **v3.0** (the endpoints used in this guide belong to this version).
 - Optional: Aspose.Cells SDK for your preferred language to simplify request construction.
 
-> ⚠️ **API Version**: This guide uses Aspose.Cells Cloud **v3.0**. Check the [API Changelog](/changelog/) for v4.0 updates.
+> ⚠️ **API Version**: This guide uses Aspose.Cells Cloud **v3.0**. Check the [API Changelog](/cells/new-features/) for v4.0 updates.
 
 **Add a Comment**
 

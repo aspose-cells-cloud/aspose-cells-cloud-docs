@@ -1,14 +1,11 @@
 ---
 url: /check-cloud-service-health/
 title: "Aspose.Cells Cloud Health Check"
-linktitle: "Check Cloud Service Health"
+linkTitle: "Check Cloud Service Health"
 type: docs
 description: "Check Aspose.Cells Cloud service health in real-time using GET /v4.0/cells/status/check with JWT authentication."
 keywords: "Aspose.Cells Cloud, API health check, REST status, cloud service monitoring, service availability, health endpoint"
 weight: 100
-images:
-  - src: "/images/health-check-response.png"
-    alt: "Aspose.Cells Cloud health check API response in JSON format displayed in Postman"
 ArticleTitle: "Aspose.Cells Cloud Health Check API: Real-Time Service Status Monitoring"
 ---
 

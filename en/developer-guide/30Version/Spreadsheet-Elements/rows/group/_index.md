@@ -1,7 +1,7 @@
 ---
 title: "Group rows on an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Group"
+linkTitle: "Group"
 type: docs
 url: /rows/group/
 aliases: [/group-rows-in-excel-worksheet/]

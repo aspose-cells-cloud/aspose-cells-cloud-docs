@@ -1,7 +1,7 @@
 ---
 title: "Copy contents and formats from another worksheet."
 second_title: "Developer Guide"
-linktitle: "Copy"
+linkTitle: "Copy"
 type: docs
 url: /worksheets/copy/
 aliases: [/copy-excel-worksheet/]

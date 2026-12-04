@@ -1,7 +1,7 @@
 ---
 title: "Assembling Data for the Creation of an Excel Report"
 second_title: "Developer Guide"
-linktitle: "Assembly Data"
+linkTitle: "Assembly Data"
 type: docs
 url: /assembly-data-for-the-creation-of-an-excel-report/
 aliases: [/assembly/]

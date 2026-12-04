@@ -6,9 +6,7 @@ weight: 50
 keywords: "Excel, Aspose.Cells Cloud, REST API, Get MaxDataRow, Worksheet"
 description: "Use Aspose.Cells Cloud REST API to get the last row index with data in an Excel worksheet via the maxdatarow endpoint."
 ArticleTitle: "Aspose.Cells Cloud API – Get MaxDataRow from Excel Worksheet"
-date: 2024-05-15
-lastmod: 2024-05-18
-linktitle: "Get MaxDataRow"
+linkTitle: "Get MaxDataRow"
 ---
 
 The **GetWorksheetCell** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/{cellOrMethodName}`) retrieves cell data from an Excel worksheet by specifying either a cell reference (e.g., "A1") or a method name such as `maxdatarow` to obtain the highest row index containing data, enabling efficient worksheet analysis without loading the entire file into memory.

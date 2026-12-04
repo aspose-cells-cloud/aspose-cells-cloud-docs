@@ -2,7 +2,7 @@
 title: "Import Picture into Excel Worksheet"
 ArticleTitle: "Import Picture into Excel Worksheet – Aspose.Cells Cloud API Guide"
 second_title: "Developer Guide"
-linktitle: "Import picture"
+linkTitle: "Import picture"
 type: docs
 url: /import-picture-into-excel-worksheet/
 aliases:

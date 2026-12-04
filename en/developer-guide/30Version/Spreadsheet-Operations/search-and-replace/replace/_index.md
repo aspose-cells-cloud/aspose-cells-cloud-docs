@@ -1,13 +1,11 @@
 ---
 title: Replace Text in Excel Files
 second_title: "Developer Guide"
-linktitle: "Replace text without using storage"
+linkTitle: "Replace text without using storage"
 type: docs
 url: /replace/
 keywords: "excel text replacement, aspose.cells cloud api, rest api example, c# excel automation, spreadsheet text find replace, replace text in excel"
 description: "Replace specified text with new text in Excel files using Aspose.Cells Cloud REST API. Supports cURL, SDKs for C#, Java, Python, Node.js, PHP, Ruby, Go, and Perl. Secure JWT-authenticated processing with optional worksheet targeting."
-date: 2024-03-15T10:00:00Z
-lastmod: 2024-05-20T14:30:00Z
 weight: 80
 ArticleTitle: "Replace Text in Excel Files with Aspose.Cells Cloud REST API"
 ---

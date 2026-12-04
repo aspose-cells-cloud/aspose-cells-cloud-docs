@@ -1,13 +1,11 @@
 ---
 title: "Aspose.Cells Cloud Technical Support"
-LinkTitle: "Technical Support"
+linkTitle: "Technical Support"
 type: docs
 url: /technical-support/
 description: "Get free Aspose.Cells Cloud technical support from the development team via the Aspose Cloud Forum."
 keywords: "Aspose.Cells Cloud support, technical support, Aspose Cloud Forum, API assistance"
 weight: 80
-date: 2024-06-15
-robots: index, follow
 ArticleTitle: "Aspose.Cells Cloud Technical Support: Free Help via Forum, FAQs & Enterprise Assistance"
 ---
 
@@ -22,6 +20,6 @@ If you need help with Aspose.Cells Cloud, you can use the following resources:
 - When awaiting a forum reply, consider time zone differences.  
 - The Aspose.Cells Cloud Forum is the only channel for technical support — all other support requests are redirected here.
 
-For best results when posting, include relevant logs, code samples, and clearly describe the expected vs. actual behavior. You may also consult the [FAQ page](/docs/faq/) for common questions and troubleshooting tips.
+For best results when posting, include relevant logs, code samples, and clearly describe the expected vs. actual behavior. You may also consult the [FAQ page](/cells/technical-support/) for common questions and troubleshooting tips.
 
 If your issue is urgent and critical, contact enterprise support for prioritized assistance.

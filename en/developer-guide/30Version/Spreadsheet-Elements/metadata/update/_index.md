@@ -1,7 +1,7 @@
 ---
 title: "Update Metadata"
 second_title: "Developer Guide"
-linktitle: "Update without using storage"
+linkTitle: "Update without using storage"
 type: docs
 url: /metadata/update/
 keywords: "metadata, Excel, Aspose.Cells Cloud, REST API, update, spreadsheet"

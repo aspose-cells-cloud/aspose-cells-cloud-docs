@@ -2,9 +2,9 @@
 title: "SearchBrokenLinksInRemoteWorksheet"
 ArticleTitle: "Search Broken Links in Remote Worksheet – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "SearchBrokenLinksInRemoteWorksheet"
+linkTitle: "SearchBrokenLinksInRemoteWorksheet"
 type: docs
-url: /{name}/worksheets/{worksheet}/search/broken-links
+url: /search-broken-links-in-remote-worksheet-api/
 aliases: []
 keywords: "Aspose.Cells, Search Broken Links, Remote Worksheet"
 description: "Search broken links in the worksheet of a remote spreadsheet."

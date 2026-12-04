@@ -6,7 +6,7 @@ aliases: [/get-chart-legend-from-a-worksheet/]
 weight: 80
 keywords: "Aspose.Cells, chart legend, REST API, Excel, cloud SDK, get chart legend, worksheet, spreadsheet"
 description: "Get chart legend properties (position, font, size, formatting) from Excel using Aspose.Cells Cloud REST API v3.0"
-linktitle: "Get Chart Legend"
+linkTitle: "Get Chart Legend"
 ArticleTitle: "Get Chart Legend from Worksheet using Aspose.Cells Cloud REST API"
 ---
 

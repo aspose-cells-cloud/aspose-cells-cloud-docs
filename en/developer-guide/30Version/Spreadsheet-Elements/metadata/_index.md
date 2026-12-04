@@ -1,7 +1,7 @@
 ---
 title: "Working with Excel Metadata and Document Properties"
 second_title: "Developer Guide"
-linktitle: "Metadata & Properties"
+linkTitle: "Metadata & Properties"
 type: docs
 url: /metadata/
 aliases:
@@ -27,7 +27,7 @@ Before learning how to use Aspose.Cells Cloud APIs to view, modify, and remove d
 
 - [How to get a specific document property using storage](/cells/document-properties/get/)
 - [How to get all document properties using storage](/cells/document-properties/get-all/)
-- [How to update a specific document property using storage](/cells/document-properties/update/)
+- [How to update a specific document property using storage](/cells/set-a-particular-document-property/)
 - [How to remove a specific document property using storage](/cells/document-properties/delete/)
 - [How to remove all document properties using storage](/cells/document-properties/clear/)
 

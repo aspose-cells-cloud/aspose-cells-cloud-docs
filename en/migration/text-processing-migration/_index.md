@@ -2,12 +2,12 @@
 title: "Migrating Text Processing to 4.0"
 second_title: "Document"
 ArticleTitle: "Migrating Text Processing APIs from 3.0 to 4.0: Why and How"
-linktitle: "Text Processing Migration"
+linkTitle: "Text Processing Migration"
 type: docs
 weight: 100
 keywords: "Aspose.Cells Cloud, Excel API, migration, spreadsheet conversion, merge Excel, split Excel, protect Excel, cloud spreadsheet SDK, REST API, Excel processing"
 description: "How 8 flat 3.0 text endpoints become 16 hierarchical 4.0 routes, adding remote file support, position-based removal and in-cell duplicate removal — with the full mapping."
-url: /cells/migrating-text-processing/
+url: /migrating-text-processing/
 ---
 
 ## Introduction

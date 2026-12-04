@@ -2,7 +2,7 @@
 title: "Convert Excel Chart to PDF - Aspose.Cells Cloud API"
 second_title: "Developer Guide"
 ArticleTitle: "How to Convert a Local Spreadsheet Chart to a PDF File"
-linktitle: "Convert Chart to PDF"
+linkTitle: "Convert Chart to PDF"
 type: docs
 url: /convert-chart-to-pdf/
 keywords: "Aspose.Cells, chart, PDF, Excel, conversion, cloud API, export chart"

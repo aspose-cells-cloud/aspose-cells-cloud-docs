@@ -2,7 +2,7 @@
 title: "Match all blank cells in an Excel worksheet"
 ArticleTitle: "Match all blank cells in an Excel worksheet – Aspose.Cells Cloud API Guide"
 second_title: "Developer Guide"
-linktitle: "Match all blank cells"
+linkTitle: "Match all blank cells"
 type: docs
 url: /autofilter/match-all-blank/
 aliases: [/match-all-blank-cells-in-the-list/]

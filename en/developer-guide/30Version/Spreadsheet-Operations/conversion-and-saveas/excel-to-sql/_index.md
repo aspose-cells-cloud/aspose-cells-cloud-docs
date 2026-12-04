@@ -1,7 +1,7 @@
 ---
 title: "Excel to SQL"
 second_title: "Developer Guide"
-linktitle: "Excel to SQL"
+linkTitle: "Excel to SQL"
 type: docs
 url: /convert-excel-file-to-sql-file/
 keywords: "Aspose.Cells, Excel to SQL, cloud API, spreadsheet conversion, REST"

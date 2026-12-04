@@ -1,17 +1,10 @@
 ---
 title: "Import 2 Dimension String Array into Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Import 2 dimension string array"
+linkTitle: "Import 2 dimension string array"
 type: docs
-url: /import-a-2D-string-array-into-excel-worksheet/
-aliases:
-  [
-    /import-2dimension-string-array-into-excel-worksheet/,
-    /import-2dimension-string-array-into-worksheet/,
-    /import-data/-2dimension-string-array/,
-    /import-data/2dimension-string-array/,
-    /import/2dimension-string-array/,
-  ]
+url: /import-a-2d-string-array-into-excel-worksheet/
+aliases: [/import-2dimension-string-array-into-excel-worksheet/, /import-2dimension-string-array-into-worksheet/, /import-data/-2dimension-string-array/, /import-data/2dimension-string-array/, /import/2dimension-string-array/, /import-a-2D-string-array-into-excel-worksheet/]
 keywords: "Aspose.Cells Cloud, import 2D string array, Excel, REST API, SDK"
 description: "Learn how to use Aspose.Cells Cloud REST API to import a two‑dimensional string array into an Excel worksheet. Includes request format, parameter details, and SDK code examples for C#, PHP, and Ruby."
 weight: 100

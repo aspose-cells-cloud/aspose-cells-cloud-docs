@@ -2,12 +2,11 @@
 title: "Clear Hyperlinks"
 type: docs
 url: /hyperlinks/clear/
-aliases: [/add-hyperlinks-to-excel-worksheet/]
 keywords: "Aspose.Cells Cloud, Excel, clear hyperlinks, delete hyperlinks, REST API, worksheet, SDK"
 description: "Clear all hyperlinks from an Excel worksheet using Aspose.Cells Cloud REST API or SDKs"
 weight: 40
 ArticleTitle: "Clear Hyperlinks – Aspose.Cells Cloud API Documentation"
-linktitle: "Clear Hyperlinks"
+linkTitle: "Clear Hyperlinks"
 ---
 
 The **DeleteWorksheetHyperlinks** API (`DELETE https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/hyperlinks`) enables developers to remove all hyperlinks from a specified Excel worksheet using Aspose.Cells Cloud, a robust cloud-based solution that supports programmatic hyperlink management through its REST API and SDKs for multiple languages including .NET, Java, and Python.

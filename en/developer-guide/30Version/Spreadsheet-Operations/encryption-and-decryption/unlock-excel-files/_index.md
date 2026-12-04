@@ -1,14 +1,12 @@
 ---
 title: "Unlock Excel Files"
 second_title: "Developer Guide"
-linktitle: "Unlock Excel Files"
+linkTitle: "Unlock Excel Files"
 type: docs
 url: /unlock-excel-files/
 aliases: [/unlock/without-storage/, /unlock/, /unlock/without-using-storage/]
 keywords: "Unlock Excel, Aspose.Cells Cloud, REST API, Excel unlocking, password-protected workbook, SDK, C#, Java, Python, Node.js, Go, PHP, Ruby, Swift"
 description: "Unlock password-protected Excel files via Aspose.Cells Cloud REST API using JWT, cURL, or SDKs for major languages."
-date: 2024-05-10
-last_updated: May 10, 2024
 weight: 70
 ArticleTitle: "Unlock Password-Protected Excel Files with Aspose.Cells Cloud REST API"
 ---

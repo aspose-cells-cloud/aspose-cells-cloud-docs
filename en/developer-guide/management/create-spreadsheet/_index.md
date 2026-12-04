@@ -1,13 +1,11 @@
 ---
 title: "Create Spreadsheet API – Aspose.Cells Cloud (v4.0) | Generate Excel Files"
 description: "Use Aspose.Cells Cloud REST API to create blank or template-based Excel (XLSX, ODS, CSV) workbooks programmatically."
-linktitle: "Create Spreadsheet"
+linkTitle: "Create Spreadsheet"
 type: docs
 url: /create-spreadsheet/
 keywords: "Aspose.Cells, spreadsheet API, create Excel, cloud, XLSX, ODS, CSV, template, SDK, automation, REST API"
 weight: 100
-canonical: "https://reference.aspose.cloud/cells/create-spreadsheet/"
-robots: "index, follow"
 ArticleTitle: "Aspose.Cells Cloud REST API: Create Excel Spreadsheets (XLSX, ODS, CSV)"
 ---
 

@@ -4,12 +4,8 @@ type: docs
 url: /comments/delete/
 description: "Delete Excel worksheet comments via Aspose.Cells Cloud REST API v3.0 with JWT auth and SDK examples."
 keywords: "delete cell comment, Excel API, Aspose.Cells Cloud, REST API, worksheet comment removal"
-date: "2024-05-15"
-lastModified: "2024-05-15"
-canonical: "https://docs.aspose.cloud/cells/comments/delete/"
-draft: false
 weight: 100
-linktitle: "Delete Comment"
+linkTitle: "Delete Comment"
 ArticleTitle: "Delete Worksheet Comment via Aspose.Cells Cloud REST API"
 ---
 
@@ -21,7 +17,7 @@ The **DeleteWorksheetComment** API (`DELETE https://api.aspose.cloud/v3.0/cells/
 
 A **comment** is a text note attached to a specific cell in an Excel worksheet. The **Delete Worksheet Comment** operation removes the comment from the specified cell, leaving the cell content intact.
 
-![Diagram: Excel cell with comment bubble being deleted via API call](/cells/images/Aspose-image-for-open-graph.jpg "Delete a worksheet comment using Aspose.Cells Cloud REST API")
+
 
 For step-by-step instructions on obtaining and using a JWT token, see the [Authentication Guide](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/).
 

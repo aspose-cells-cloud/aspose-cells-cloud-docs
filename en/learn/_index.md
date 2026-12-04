@@ -3,7 +3,7 @@ title: "Learn Aspose.Cells Cloud – Free API Tutorials & SDK Examples"
 type: docs
 url: /learn
 aliases: [/learn-aspose-cells-cloud]
-linktitle: "Learn"
+linkTitle: "Learn"
 description: "Aspose.Cells Cloud: Convert Excel to PDF/CSV, automate spreadsheets via REST API and SDKs—no local Excel required."
 weight: 70
 ArticleTitle: "Aspose.Cells Cloud API Tutorial: Convert Excel to PDF, CSV in 5 Minutes"

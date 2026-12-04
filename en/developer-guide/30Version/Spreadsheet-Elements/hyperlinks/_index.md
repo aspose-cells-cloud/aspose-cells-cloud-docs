@@ -3,10 +3,9 @@ title: "Hyperlinks in Excel – Aspose.Cells Cloud"
 ArticleTitle: "Hyperlinks in Excel – Aspose.Cells Cloud"
 second_title: "Developer Guide"
 type: docs
-linktitle: "Hyperlinks"
+linkTitle: "Hyperlinks"
 url: /hyperlinks/
 aliases: [/working-with-hyperlinks/]
-date: 2024-03-15
 keywords: "Excel, hyperlinks, Cells.Cloud, API, Aspose.Cells, spreadsheet, links, guide, Excel hyperlink automation, programmatic hyperlinks, Aspose.Cells REST API hyperlinks"
 description: "Aspose.Cells Cloud API: programmatically manage Excel hyperlinks—add, get, update, delete in worksheets."
 weight: 100

@@ -1,7 +1,7 @@
 ---
 title: "Get All Worksheet Validations from an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Get All"
+linkTitle: "Get All"
 type: docs
 url: /validations/get-all/
 keywords: "Aspose.Cells Cloud, Excel, worksheet validations, REST API, Get all validations, SDKs"

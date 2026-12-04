@@ -1,6 +1,5 @@
 ---
 title: "Update Multiple Cells Style – Aspose.Cells Cloud API Reference (v3.0)"
-date: 2024-05-10
 type: docs
 url: /update-multiple-cells-style/
 weight: 100
@@ -16,7 +15,7 @@ keywords:
     "JWT authentication",
   ]
 description: "Update Excel cell range styles (font, color, background) via Aspose.Cells Cloud REST API v3.0 with cURL and SDKs"
-linktitle: "Update Cells Style API"
+linkTitle: "Update Cells Style API"
 ArticleTitle: "Aspose.Cells Cloud API: Update Multiple Cells Style in Excel"
 ---
 

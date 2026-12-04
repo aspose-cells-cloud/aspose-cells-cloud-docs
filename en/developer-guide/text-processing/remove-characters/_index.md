@@ -2,7 +2,7 @@
 title: "Aspose.Cells Cloud Remove Characters Web API – Delete Custom Characters & Substrings from Excel (Online Short‑Code)"
 second_title: "Developer Guide"
 ArticleTitle: "Excel Text Cleaner – Delete Characters & Substrings from Selected Range"
-linktitle: "Remove Characters"
+linkTitle: "Remove Characters"
 type: docs
 url: /remove-characters/
 keywords: "Aspose.Cells, remove characters, Excel API, text cleaning, spreadsheet"

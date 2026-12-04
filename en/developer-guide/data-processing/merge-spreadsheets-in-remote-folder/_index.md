@@ -1,7 +1,7 @@
 ---
 url: /merge-spreadsheets-in-remote-folder/
 title: "Merge Matching Spreadsheets in Remote Folder"
-linktitle: "Merge files in remote folder"
+linkTitle: "Merge files in remote folder"
 description: "Merge spreadsheets in Aspose Cloud remote folder to PDF, XLSX, CSV, ODS, JSON, XPS—no local download."
 keywords:
   [

@@ -1,7 +1,7 @@
 ---
 title: "Match all non‑blank cells in an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Match all non‑blank cells"
+linkTitle: "Match all non‑blank cells"
 type: docs
 url: /autofilter/match-all-non-blank/
 aliases: [/match-all-non-blank-cells-in-the-list/]

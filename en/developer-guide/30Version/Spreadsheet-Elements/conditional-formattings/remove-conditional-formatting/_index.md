@@ -7,7 +7,7 @@ aliases:
 keywords: "Aspose.Cells, Conditional Formatting, Delete, API, Excel, Cloud"
 description: "Delete conditional formatting from Excel worksheet using Aspose.Cells Cloud REST API with JWT and SDK examples"
 weight: 60
-linktitle: "Delete Conditional Formatting"
+linkTitle: "Delete Conditional Formatting"
 ArticleTitle: "Delete Conditional Formatting in Excel via Aspose.Cells Cloud REST API"
 ---
 

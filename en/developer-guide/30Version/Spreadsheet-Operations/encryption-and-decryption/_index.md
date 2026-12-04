@@ -1,7 +1,7 @@
 ---
 title: "Encrypt, Decrypt, and Digitally Sign Excel Files"
 second_title: "Developer Guide"
-linktitle: "Protect Excel"
+linkTitle: "Protect Excel"
 type: docs
 url: /protect/
 aliases: [/workbook/password/]

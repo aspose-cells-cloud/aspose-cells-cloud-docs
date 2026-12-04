@@ -2,7 +2,7 @@
 title: "Split an Excel workbook into multiple files"
 ArticleTitle: "How to Split an Excel Workbook into Multiple Files using Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Split an Excel file"
+linkTitle: "Split an Excel file"
 type: docs
 url: /split-multi-excel-files/
 aliases: [/split/multi-files/]

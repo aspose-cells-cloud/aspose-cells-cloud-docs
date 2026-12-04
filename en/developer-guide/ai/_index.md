@@ -2,7 +2,7 @@
 title: "Aspose.Cells Cloud AI – Task Decomposition, Spreadsheet & Text Translation"
 second_title: "Improve Your AI Skills: Learn Excel Translation, Task Breakdown, and More"
 ArticleTitle: "Aspose.Cells Cloud AI – Task Decomposition, Spreadsheet & Text Translation"
-linktitle: "AI"
+linkTitle: "AI"
 type: docs
 url: /ai/
 keywords: "Aspose.Cells, Cloud AI, Excel translation, task decomposition, REST API, AI translation Excel, task breakdown API"
@@ -24,7 +24,7 @@ Aspose.Cells Cloud AI provides three powerful AI‑driven services that simplify
       ```
     - **Response:** Returns an `.xlsx` file with a worksheet named **TaskList** containing ordered steps.
     - **HTTP Response Codes and Meanings:** `200 OK`, `400 Bad Request`, `401 Unauthorized`, `500 Internal Server Error`
-    - **Prerequisites:** A valid [access token](/cells/getting-started/authentication/) with the **[CellsAI](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/)** scope.
+    - **Prerequisites:** A valid [access token](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/) with the **[CellsAI](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/)** scope.
     - **Example Response (JSON snippet):**
       ```json
       {
@@ -32,7 +32,7 @@ Aspose.Cells Cloud AI provides three powerful AI‑driven services that simplify
         "downloadUrl": "https://api.aspose.cloud/v4.0/cells/ai/files/12345abcde"
       }
       ```
-    - **Notes:** Rate limit: 100 requests per minute. See the [rate limits documentation](/cells/rate-limits/) for more details.
+    - **Notes:** Rate limit: 100 requests per minute. See the [rate limits documentation](/cells/technical-support/) for more details.
 
 - **[Translate Spreadsheet](https://docs.aspose.cloud/cells/translate-spreadsheet/)** – Translate an entire spreadsheet using Aspose.Cells Cloud AI.
   - **POST Request to Translate a Spreadsheet**

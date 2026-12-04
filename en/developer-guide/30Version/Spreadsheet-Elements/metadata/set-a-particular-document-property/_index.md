@@ -1,14 +1,10 @@
 ---
 title: "Update (Set) Document Property"
-date: 2024-05-12T08:00:00Z
-lastmod: 2024-05-12T08:00:00Z
 description: "Learn how to update (set) or add a document property in Excel files via Aspose.Cells Cloud REST API. Includes cURL examples, JWT authentication, and SDK code for C#, Java, Python, Node.js, Go, Ruby, PHP, and Perl."
-tags: ["excel", "document-properties", "rest-api", "cloud"]
-canonical: /total/getting-started/rest-api-overview/set-document-property/
-robots: index, follow
 weight: 120
-api_version: "v3.0 (Stable)"
 aliases: [/set-a-particular-document-property/]
+url: /set-a-particular-document-property/
+type: docs
 ---
 
 The **Update (Set) Document Property** operation lets you create a new document property or modify an existing one in an Excel workbook stored in Aspose Cloud Storage.

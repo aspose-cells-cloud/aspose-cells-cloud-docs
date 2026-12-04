@@ -1,14 +1,13 @@
 ---
 title: "Get page count from an Excel File"
 second_title: "Developer Guide"
-linktitle: "Pages"
+linkTitle: "Pages"
 type: docs
 url: /get-page-count-from-an-excel-file/
 aliases: [/workbook/page-count/, /workbook/get/page-count/]
 keywords: "Aspose.Cells, Cloud API, Excel page count, workbook pagination"
 description: "Get the total printable page count of an Excel workbook using the Aspose.Cells Cloud REST API with cURL or SDKs."
 weight: 100
-version: "v3.0"
 ArticleTitle: "Get Page Count from an Excel File using Aspose.Cells Cloud API"
 ---
 

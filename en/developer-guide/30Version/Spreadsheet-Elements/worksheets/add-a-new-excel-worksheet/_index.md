@@ -2,7 +2,7 @@
 title: "Add an Excel Worksheet"
 ArticleTitle: "Add an Excel Worksheet - Aspose.Cells Cloud API Guide"
 second_title: "Developer Guide"
-linktitle: "Add"
+linkTitle: "Add"
 type: docs
 url: /worksheets/add/
 aliases: [/add-a-new-excel-worksheet/]

@@ -1,7 +1,7 @@
 ---
 title: "Download File API"
 second_title: "Developer Guide"
-linktitle: "Download File API"
+linkTitle: "Download File API"
 type: docs
 url: /download-file/
 keywords: "Aspose.Cells, Download File API, Excel cloud storage, REST API, file download, PDF, CSV, SDK"

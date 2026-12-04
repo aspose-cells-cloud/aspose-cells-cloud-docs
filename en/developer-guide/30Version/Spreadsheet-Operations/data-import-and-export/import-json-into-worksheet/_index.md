@@ -1,7 +1,7 @@
 ---
 title: "Import JSON Data into Excel"
 second_title: "Developer Guide"
-linktitle: "Import JSON"
+linkTitle: "Import JSON"
 type: docs
 url: /import-json-data-into-excel/
 aliases: [/import/json/]

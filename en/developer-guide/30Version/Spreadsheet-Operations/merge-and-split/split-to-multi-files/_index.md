@@ -1,7 +1,7 @@
 ---
 title: "Split an Excel file into multiple files"
 second_title: "Developer Guide"
-linktitle: "Split Multi Excel files"
+linkTitle: "Split Multi Excel files"
 type: docs
 url: /split-an-excel-file-to-multi-files/
 aliases: [/split-excel-workbooks/, /workbook/split/]

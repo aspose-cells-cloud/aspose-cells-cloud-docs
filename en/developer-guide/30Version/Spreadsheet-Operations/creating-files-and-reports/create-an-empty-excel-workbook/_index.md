@@ -1,7 +1,7 @@
 ---
 title: "Create an Empty Excel Workbook"
 second_title: "Developer Guide"
-linktitle: "Empty Workbook"
+linkTitle: "Empty Workbook"
 type: docs
 url: /create-an-empty-excel-file/
 aliases:

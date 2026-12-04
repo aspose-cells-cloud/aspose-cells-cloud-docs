@@ -1,7 +1,7 @@
 ---
 title: "Hide rows on an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Hide"
+linkTitle: "Hide"
 type: docs
 url: /rows/hide/
 aliases: [/hide-rows-in-excel-worksheet/]

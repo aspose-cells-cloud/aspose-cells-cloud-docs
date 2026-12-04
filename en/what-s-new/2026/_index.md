@@ -1,7 +1,7 @@
 ---
 title: What's new in Aspose.Cells Cloud in 2026
 second_title: "Document"
-linktitle: "What's new in 2026"
+linkTitle: "What's new in 2026"
 type: docs
 weight: 9
 url: /new-features/2026/

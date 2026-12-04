@@ -2,14 +2,12 @@
 title: "Aspose.Cells Cloud API – Manage Worksheets, Compress & Create Excel Workbooks"
 second_title: "Developer Guide"
 ArticleTitle: "Aspose.Cells Cloud API – Manage Worksheets, Compress & Create Excel Workbooks"
-linktitle: "Management"
+linkTitle: "Management"
 type: docs
 url: /management/
 keywords: "Excel worksheet management API, compress Excel workbook, create spreadsheet cloud, rename worksheet API, move worksheet programmatically"
 description: "Use Aspose.Cells Cloud API to add, move, rename, delete worksheets and compress Excel workbooks — no local Excel required."
 weight: 50
-date: 2024-06-15
-draft: false
 ---
 
 Aspose.Cells Cloud lets you automate Excel workbook management — add, rename, move, delete, and compress worksheets — via REST APIs in the cloud.

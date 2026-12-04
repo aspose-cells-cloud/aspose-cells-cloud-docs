@@ -11,8 +11,9 @@ keywords:
   - SDK
   - JSON payload
   - chart axis settings
-last_updated: 2024-05-28
 weight: 160
+url: /update-chart-value-axis/
+type: docs
 ---
 
 The **PostChartValueAxis** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/charts/{chartIndex}/valueaxis`) enables developers to update the value axis of a specific chart in an Excel workbook stored in Aspose.Cells Cloud by sending a request body containing axis properties such as bounds, tick units, and logarithmic scaling—allowing precise control over axis behavior without manual intervention.

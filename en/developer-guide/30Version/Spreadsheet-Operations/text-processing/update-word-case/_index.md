@@ -1,7 +1,7 @@
 ---
 title: "Aspose.Cells – Update Word Case API"
 second_title: "Developer Guide"
-linktitle: "Word Case"
+linkTitle: "Word Case"
 type: docs
 url: /post-update-word-case/
 keywords: "Aspose.Cells, Update Word Case API, text case conversion, Excel, CSV, Google Sheets, REST API"

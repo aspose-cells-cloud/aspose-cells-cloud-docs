@@ -1,6 +1,6 @@
 ---
 title: "Get Public Key (v4.0)"
-linktitle: "Get Public Key"
+linkTitle: "Get Public Key"
 type: docs
 url: /get-public-key/
 keywords:

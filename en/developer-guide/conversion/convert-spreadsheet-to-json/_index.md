@@ -1,8 +1,6 @@
 ---
 title: "Convert Spreadsheet to JSON Using Aspose.Cells Cloud API"
-date: 2024-06-15
-last_modified_date: 2024-06-15
-linktitle: "Convert Spreadsheet to JSON"
+linkTitle: "Convert Spreadsheet to JSON"
 url: "/convert-spreadsheet-to-json/"
 keywords:
   [
@@ -14,7 +12,6 @@ keywords:
     "JSON export from spreadsheet",
   ]
 description: "Convert Excel, CSV, and other spreadsheet formats to JSON using Aspose.Cells Cloud API securely and server-side."
-api_version: "v4.0"
 weight: 100
 type: docs
 ArticleTitle: "Convert Excel to JSON with Aspose.Cells Cloud API - Secure, Server-Side Conversion"

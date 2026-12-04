@@ -1,13 +1,10 @@
 ---
 title: "Import CSV Data into Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Import CSV data"
+linkTitle: "Import CSV data"
 type: docs
-url: /import-CSV-data-into-excel/
-aliases:
-  - /import-CSV-data-into-worksheet/
-  - /import-data/csv-data/
-  - /import/csv-data/
+url: /import-csv-data-into-excel/
+aliases: [/import-CSV-data-into-worksheet/, /import-data/csv-data/, /import/csv-data/, /import-CSV-data-into-excel/]
 keywords: "Import CSV data, Excel, Aspose.Cells Cloud, REST API, Spreadsheet, CSV import"
 description: "Import CSV data into Excel worksheets via Aspose.Cells Cloud REST API with multipart requests and configurable options."
 weight: 19

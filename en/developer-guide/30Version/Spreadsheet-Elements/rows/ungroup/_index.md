@@ -1,7 +1,7 @@
 ---
 title: "Ungroup rows on an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Ungroup"
+linkTitle: "Ungroup"
 type: docs
 url: /rows/ungroup/
 aliases: [/ungroup-rows-in-excel-worksheet/]

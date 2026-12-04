@@ -1,12 +1,11 @@
 ---
 title: "Aspose.Cells Cloud API – Get MaxDataColumn of an Excel Worksheet (v3.0)"
-date: 2023-11-15T10:00:00Z
 type: docs
 url: /get-maxdatacolumn-from-excel-worksheet/
 weight: 70
 keywords: "Aspose.Cells Cloud, Get MaxDataColumn, Excel worksheet, REST API, v3.0, SDK, cloud API"
 description: "Get max data column index from Excel worksheet using Aspose.Cells Cloud REST API v3.0"
-linktitle: "Get MaxDataColumn"
+linkTitle: "Get MaxDataColumn"
 ArticleTitle: "Aspose.Cells Cloud API: Get MaxDataColumn Index from Excel Worksheet"
 ---
 

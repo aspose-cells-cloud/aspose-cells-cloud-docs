@@ -7,7 +7,7 @@ url: "/quickstart/"
 description: "Build an Excel spreadsheet app in 5 minutes with Aspose.Cells Cloud: REST API setup, free account creation, security credentials, and SDK installation for Python, Java, C#, and more."
 weight: 100
 keywords: "Aspose.Cells Cloud, Excel, Spreadsheet, API, Cloud SDK, REST API, PDF, CSV, JSON, Quickstart, Python, Java, C#, Node.js, Go, Ruby, Perl, PHP, Swift"
-linktitle: "Quickstart Guide"
+linkTitle: "Quickstart Guide"
 ---
 
 These instructions guide you through initializing the Aspose.Cells Cloud API and installing the required spreadsheet‑processing libraries.
@@ -39,11 +39,11 @@ Next, you need to make individual adjustments to your account:
 - Access your [Aspose Account Settings](https://id.containerize.com/admin/) by clicking the icon in the upper‑right corner of the page.  
   _Aspose uses Containerize SSO for secure authentication. Learn more about our security model [here](https://aspose.cloud/security)._
 
-![dashboard.png](/images/dashboard.png)
+![dashboard.png](dashboard.png)
 
 - Select the **Account Settings** item from the menu bar. Check your settings and click the **Save Changes** button to confirm.
 
-![settings.png](/images/settings.png)
+![settings.png](settings.png)
 
 ## Get Your Security Credentials (Client Id & Secret)
 
@@ -58,25 +58,25 @@ To access information about your Applications, please perform the following step
 1. Log in to [Aspose Dashboard](https://dashboard.aspose.cloud/#/)
 2. On the left side of the page click the [Applications](https://dashboard.aspose.cloud/applications) tab.
 
-![applications.png](/images/applications.png)
+![applications.png](applications.png)
 
 ### Step 2: Create a New Application
 
 3. Scroll down to the bottom of the page; you will find a **Create New Application** button. Click it to create a new application.
 
-![createnewapplication.png](/images/createnewapplication.png)
+![createnewapplication.png](createnewapplication.png)
 
 ### Step 3: Configure Application Details
 
 4. On the creation page, enter the name, description, and storage address you want, then click the **Save** button to return to the previous page after successful creation.
 
-![applicationinfo.png](/images/applicationinfo.png)
+![applicationinfo.png](applicationinfo.png)
 
 ### Step 4: View Security Credentials
 
 5. Scroll down to the bottom of the page; you will see the Application information box you just created. Click it to view and update your security credentials.
 
-![firstapp.png](/images/firstapp.png)
+![firstapp.png](firstapp.png)
 
 {{% alert style="info" %}}
 

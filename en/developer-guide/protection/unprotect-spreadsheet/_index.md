@@ -1,20 +1,10 @@
 ---
 title: "Aspose.Cells Cloud Unprotect Spreadsheet API"
-linktitle: "Unprotect Spreadsheet"
+linkTitle: "Unprotect Spreadsheet"
 description: "Programmatically remove open and modify passwords from Excel files (.xlsx, .xls) using Aspose.Cells Cloud API. Supports OAuth2 authentication, batch processing, and secure cloud-based unprotection."
-tags:
-  [
-    "unprotect",
-    "excel",
-    "password",
-    "security",
-    "rest-api",
-    "oauth2",
-    "batch-processing",
-  ]
-categories: ["aspose.cells.cloud", "api-reference"]
 weight: 100
 type: docs
+url: /unprotect-spreadsheet/
 ---
 
 The **UnprotectSpreadsheet** API (`PUT https://api.aspose.cloud/v4.0/cells/unprotection/spreadsheet`) in Aspose.Cells Cloud v4.0 removes dual-layer password protection—both open and modify passwords—from Excel workbooks programmatically, supporting encrypted passwords for enhanced security; it accepts the protected spreadsheet file via form data and requires both the encryption and modify passwords as query parameters, enabling secure, server-side unlocking for integration into data pipelines, document management systems, and migration workflows without exposing credentials client-side.

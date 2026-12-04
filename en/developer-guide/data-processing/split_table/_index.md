@@ -2,7 +2,7 @@
 title: "Split Table"
 ArticleTitle: "Split Table – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Split Table"
+linkTitle: "Split Table"
 type: docs
 url: /split/table
 aliases: []

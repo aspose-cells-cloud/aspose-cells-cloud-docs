@@ -1,7 +1,7 @@
 ---
 title: "Add Horizontal Page Break"
 second_title: "Developer Guide"
-linktitle: "Add Horizontal Page Break"
+linkTitle: "Add Horizontal Page Break"
 type: docs
 url: /page-breaks/add-horizontal-page-break/
 aliases: [/insert-horizontal-page-break-inside-worksheet/]

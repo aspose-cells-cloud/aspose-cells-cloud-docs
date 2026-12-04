@@ -1,13 +1,12 @@
 ---
 title: What's new in Aspose.Cells Cloud in 2022
 second_title: "Document"
-linktitle: "What's new in 2022"
+linkTitle: "What's new in 2022"
 type: docs
 weight: 90
-url: /new-features/2023/
+url: /new-features/2022/
 keywords: "What's new in aspose cells cloud. Microsoft Office Excel, Open Office Spreadsheet, CSV, PDF."
 description: "This page describes the most interesting new Aspose.Cells Cloud features introduced in recent releases."
-kwords: Excel, Office Cloud, REST API, Spreadsheet, PDF, CSV, Json, Markdown, What's new in Aspose.Cells Cloud
 ArticleTitle: "Aspose.Cells Cloud 2022 New Features: Chart Axis, Convert APIs, Export Enhancements"
 ---
 
@@ -47,7 +46,7 @@ Welcome to what's new in Aspose.Cells Cloud docs. Use this page to quickly find 
 
 ## Aspose.Cells Cloud 22.6
 
-- [Improvement for Cells Cloud APIs.](/cells/aspose-cells-cloud-22-6-release-notes/)
+- [Improvement for Cells Cloud APIs.](/cells/new-features/2022/)
 - Support to convert files in the zip package to kinds of the format.
 
 ## Aspose.Cells Cloud 22.5

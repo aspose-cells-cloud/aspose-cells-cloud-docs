@@ -1,7 +1,7 @@
 ---
 title: "Unprotect Excel Workbook – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Unprotect Excel File"
+linkTitle: "Unprotect Excel File"
 type: docs
 url: /excel-file-unprotect/
 aliases:

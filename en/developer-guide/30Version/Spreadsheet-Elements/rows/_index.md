@@ -2,7 +2,7 @@
 title: "Working with Excel Rows – Aspose.Cells Cloud API"
 ArticleTitle: "Working with Excel Rows – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Rows"
+linkTitle: "Rows"
 type: docs
 url: /rows/
 aliases: [/working-with-rows/]
@@ -16,7 +16,6 @@ keywords:
   ]
 description: "Use Aspose.Cells Cloud API to get, add, copy, hide, unhide, group, ungroup, and delete Excel rows via REST endpoints."
 weight: 100
-lastmod: 2024-06-15
 ---
 
 ## Working with rows on an Excel file

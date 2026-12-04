@@ -1,7 +1,7 @@
 ---
 title: "Get Row Description from an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Row"
+linkTitle: "Row"
 type: docs
 url: /rows/get/row/
 aliases: [/get-row-from-a-worksheet/]

@@ -2,7 +2,7 @@
 title: "Run Aspose.Cells Cloud Docker Container – Pull, Configure & Start"
 second_title: "Document"
 ArticleTitle: "How to Run Aspose.Cells Cloud Docker Container"
-LinkTitle: "Docker Container"
+linkTitle: "Docker Container"
 type: docs
 url: /getting-started/how-to-run-docker-container/
 aliases: [/how-to-run-docker-container/]
@@ -109,7 +109,7 @@ docker run \
 
 **Related resources:**
 
-- <a href="/cells/api/">API reference</a> | <a href="/cells/license/">License activation guide</a> | <a href="/cells/getting-started/">Getting started overview</a>
+- <a href="https://reference.aspose.cloud/cells/">API reference</a> | <a href="/cells/pricing-plan/">License activation guide</a> | <a href="/cells/getting-started/">Getting started overview</a>
 
 ```json
 {

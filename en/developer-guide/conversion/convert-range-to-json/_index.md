@@ -1,8 +1,7 @@
 ---
 title: Convert Excel Range to JSON | Aspose.Cells Cloud API
-linktitle: Convert Excel Range to JSON
+linkTitle: Convert Excel Range to JSON
 url: /convert-range-to-json/
-date: 2024-06-20
 description: "Convert Excel range to JSON via Aspose.Cells Cloud API with secure, cloud-native conversion and full SDK support."
 weight: 100
 keywords: convert range to json, Aspose.Cells Cloud, Excel to JSON, spreadsheet conversion, API

@@ -2,7 +2,7 @@
 title: "Unhide columns on an Excel worksheet"
 ArticleTitle: "Unhide columns on an Excel worksheet - Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Unhide"
+linkTitle: "Unhide"
 type: docs
 url: /columns/unhide/
 aliases:

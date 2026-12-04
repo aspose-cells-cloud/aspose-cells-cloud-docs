@@ -12,7 +12,7 @@ keywords:
   - "Excel"
 description: "Get Excel chart area fill format (color, pattern, gradient) via Aspose.Cells Cloud REST API"
 ArticleTitle: "Get Chart Area Fill Format Aspose.Cells Cloud API v3.0"
-linktitle: "Get Chart Area Fill Format"
+linkTitle: "Get Chart Area Fill Format"
 ---
 
 The **GetChartAreaFillFormat** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/charts/{chartIndex}/chartArea/fillFormat`) retrieves the fill-format description of a chart area within a specified worksheet in Aspose.Cells Cloud, supporting programmatic access to visual formatting details such as background color, pattern, and gradient settings for chart rendering and analysis.

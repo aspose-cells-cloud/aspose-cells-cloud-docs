@@ -1,7 +1,7 @@
 ---
 title: "Autofit Rows on an Excel Workbook"
 second_title: "Developer Guide"
-linktitle: "Rows"
+linkTitle: "Rows"
 type: docs
 url: /autofit-rows-on-an-excel-file/
 aliases: [/auto-fit-rows-in-excel-workbooks/, /workbook/autofit/rows/]

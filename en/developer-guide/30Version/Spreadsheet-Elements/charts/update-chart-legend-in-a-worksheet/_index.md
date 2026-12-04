@@ -7,7 +7,7 @@ weight: 160
 keywords: "Aspose.Cells, Cloud, Excel, Chart, Legend, REST API, Update, Worksheet, cURL, SDK"
 description: "Update Excel chart legend via Aspose.Cells Cloud REST API using cURL or SDKs for C#, Java, Python, and more."
 ArticleTitle: "Update Chart Legend in a Worksheet – Aspose.Cells Cloud API Guide"
-linktitle: "Update Chart Legend"
+linkTitle: "Update Chart Legend"
 ---
 
 The **PostWorksheetChartLegend** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/charts/{chartIndex}/legend`) enables updating a chart legend in a worksheet via Aspose.Cells Cloud, allowing developers to programmatically modify legend properties such as position, size, and formatting by sending a `legend` object in the request body alongside required path parameters (file name, sheet name, and chart index).

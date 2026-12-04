@@ -8,7 +8,7 @@ keywords: "Aspose.Cells, Get All Hyperlinks, Excel API, REST API, Cloud SDK, cUR
 description: "Retrieve all hyperlinks from an Excel worksheet using Aspose.Cells Cloud REST API with cURL or SDKs."
 weight: 100
 ArticleTitle: "Get All Hyperlinks – Aspose.Cells Cloud REST API Documentation"
-linktitle: "Get All Hyperlinks"
+linkTitle: "Get All Hyperlinks"
 ---
 
 The **GetWorksheetHyperlinks** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/hyperlinks`) retrieves descriptions of all hyperlinks in a specified worksheet of an Excel workbook stored in Aspose.Cells Cloud, enabling developers to programmatically inspect hyperlink content—including URLs and screen tips—without modifying the original file, using required path parameters `name` and `sheetName`, and optional query parameters for folder and storage identification.

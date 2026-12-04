@@ -1,7 +1,7 @@
 ---
 title: "Calculate All Formulas on an Excel Workbook"
 second_title: "Developer Guide"
-linktitle: "Calculate"
+linkTitle: "Calculate"
 type: docs
 url: /calculate-all-formulas-on-an-excel-file/
 aliases:

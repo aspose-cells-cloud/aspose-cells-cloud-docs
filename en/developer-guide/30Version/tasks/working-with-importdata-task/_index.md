@@ -7,7 +7,7 @@ aliases: [/working-with-importdata-task/]
 keywords: "Aspose.Cells, ImportData Task, Excel API, REST, cURL, SDK"
 description: "Learn how to import batch data into Excel workbooks using Aspose.Cells Cloud ImportData Task. Includes cURL syntax, request schema, SDK samples (C#, PHP, Ruby, Node.js) and error handling."
 weight: 40
-linktitle: "ImportData Task"
+linkTitle: "ImportData Task"
 ArticleTitle: "Aspose.Cells Cloud ImportData Task: Import Batch Data into Excel via REST API & SDKs"
 ---
 The **PostRunTask** API (`POST https://api.aspose.cloud/v3.0/cells/task/runtask`) is a RESTful operation in Aspose.Cells Cloud v3.0 that executes predefined tasks—such as importing data—by accepting a `TaskData` object in the request body and returning the processed result as a stream, enabling programmatic automation of common spreadsheet operations directly from web-based clients.

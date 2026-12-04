@@ -1,7 +1,7 @@
 ---
 title: "Merge an Excel Workbook into Another Workbook"
 second_title: "Developer Guide"
-linktitle: "Merge an Excel workbook into another workbook"
+linkTitle: "Merge an Excel workbook into another workbook"
 type: docs
 url: /merge-an-excel-file-into-the-excel-file/
 aliases: [/merge-excel-workbooks/, /workbook/merge/]

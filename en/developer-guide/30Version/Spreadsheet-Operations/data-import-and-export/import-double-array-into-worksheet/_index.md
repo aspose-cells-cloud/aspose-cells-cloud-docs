@@ -1,7 +1,7 @@
 ---
 title: "Import Double Array into Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Import double array"
+linkTitle: "Import double array"
 type: docs
 url: /import-double-array-into-excel-worksheet/
 aliases:

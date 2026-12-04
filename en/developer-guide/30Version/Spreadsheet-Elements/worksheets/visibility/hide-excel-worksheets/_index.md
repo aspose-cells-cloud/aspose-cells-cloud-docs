@@ -1,7 +1,7 @@
 ---
 title: "Hide an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Hide"
+linkTitle: "Hide"
 type: docs
 url: /worksheets/hide/
 aliases: [/hide-excel-worksheets/]

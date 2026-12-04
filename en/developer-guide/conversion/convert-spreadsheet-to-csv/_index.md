@@ -1,10 +1,7 @@
 ---
 title: "Convert Excel to CSV with Aspose.Cells Cloud API (cURL/SDK)"
-date: 2024-05-15T10:00:00Z
-lastmod: 2024-06-20T14:30:00Z
-linktitle: "Convert Spreadsheet to CSV"
+linkTitle: "Convert Spreadsheet to CSV"
 url: "/convert-spreadsheet-to-csv/"
-canonical: "/convert-spreadsheet-to-csv/"
 keywords: "convert Excel to CSV, Aspose.Cells Cloud API, XLS to CSV, XLSX conversion, cloud spreadsheet converter"
 description: "Convert Excel, XLSX, XLSM to CSV instantly via Aspose.Cells Cloud API—no upload needed. cURL + SDK examples included."
 weight: 100

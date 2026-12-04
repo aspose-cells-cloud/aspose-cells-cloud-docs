@@ -1,7 +1,7 @@
 ---
 title: "Copy Range in a Worksheet with Paste Options"
 second_title: "Developer Guide"
-linktitle: "Copy"
+linkTitle: "Copy"
 type: docs
 url: /ranges/copy/
 aliases: [/copy-range-in-a-worksheet-with-paste-options/]

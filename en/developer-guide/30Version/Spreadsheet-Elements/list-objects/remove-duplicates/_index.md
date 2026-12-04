@@ -1,7 +1,7 @@
 ---
 title: "Remove Duplicate Rows from a ListObject – Aspose.Cells Cloud API Documentation"
 second_title: "Developer Guide"
-linktitle: "Remove duplicates"
+linkTitle: "Remove duplicates"
 type: docs
 keywords: "remove duplicates, listobject, Aspose.Cells Cloud API, Excel, REST"
 url: /list-objects/remove-duplicates/

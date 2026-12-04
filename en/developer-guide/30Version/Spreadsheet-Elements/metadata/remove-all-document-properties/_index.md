@@ -1,7 +1,7 @@
 ---
 title: "Remove All Document Properties"
 second_title: "Developer Guide"
-linktitle: "Clear"
+linkTitle: "Clear"
 type: docs
 url: /document-properties/clear/
 aliases: [/remove-all-document-properties/]

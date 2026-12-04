@@ -2,7 +2,7 @@
 url: /decompose-user-task/
 title: "Aspose.Cells Cloud AI – Decompose User Task API (v4.0) | SMART Task Planning"
 ArticleTitle: "Decompose User Task API"
-linktitle: "Decompose User Task"
+linkTitle: "Decompose User Task"
 type: docs
 description: "Aspose.Cells Cloud AI Decompose User Task API converts free-form goals into SMART, time-estimated action plans."
 keywords: "Aspose.Cells AI, REST API, task decomposition, SMART task planning, Redmine import, project automation, task breakdown, time estimation"

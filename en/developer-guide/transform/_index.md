@@ -1,14 +1,11 @@
 ---
 title: "Transform Spreadsheet: Delete Empty Rows, Columns, Worksheets, and Swap Ranges"
 ArticleTitle: "Aspose.Cells Cloud Web API – Transform Spreadsheet: Delete Empty Rows, Columns, Worksheets, and Swap Ranges"
-linktitle: "Transform"
+linkTitle: "Transform"
 type: docs
 url: /transform/
 keywords: "Aspose.Cells Cloud, spreadsheet transformation, delete blank rows, delete blank columns, delete blank worksheets, swap Excel ranges, cloud data cleanup"
 description: "Delete blank rows, columns, worksheets, and swap Excel ranges via Aspose.Cells Cloud API for automated data cleanup."
-date: 2024-03-15
-lastmod: 2024-05-22
-draft: false
 weight: 100
 ---
 

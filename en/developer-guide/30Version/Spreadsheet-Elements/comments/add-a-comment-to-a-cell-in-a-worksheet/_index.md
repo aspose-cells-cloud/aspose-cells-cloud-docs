@@ -5,10 +5,8 @@ aliases: [/add-a-comment-to-a-cell-in-a-worksheet/]
 description: "Add a comment to a cell in an Excel worksheet via Aspose.Cells Cloud REST API v3.1, with cURL and SDK examples."
 keywords: "Aspose.Cells, Cloud API, Add Worksheet Comment, Excel, Spreadsheet, Cell Comment"
 weight: 100
-api_version: "v3.1"
-date: 2024-05-15
 type: docs
-linktitle: "Add Comment"
+linkTitle: "Add Comment"
 ArticleTitle: "Add Worksheet Comment via Aspose.Cells Cloud REST API v3.1"
 ---
 

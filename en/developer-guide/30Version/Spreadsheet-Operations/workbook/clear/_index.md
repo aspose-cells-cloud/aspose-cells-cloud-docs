@@ -1,10 +1,7 @@
 ---
 title: "Clear Objects in an Excel File"
 second_title: "Aspose.Cells Cloud"
-date: 2023-11-15T10:00:00Z
-lastmod: 2024-06-15T14:30:00Z
-version: "v3.0"
-linktitle: "Clear"
+linkTitle: "Clear"
 url: /clear/
 aliases: [/clearobjects/]
 keywords:

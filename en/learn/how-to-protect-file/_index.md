@@ -1,15 +1,11 @@
 ---
 title: "How to Protect a File with Aspose.Cells Cloud"
 ArticleTitle: "How to Protect an Excel File with Aspose.Cells Cloud"
-linktitle: "How to protect an Excel file"
+linkTitle: "How to protect an Excel file"
 type: docs
 url: /how-to-protect-file
 description: "Protect Excel files with Aspose.Cells Cloud API using password encryption, digital signatures, and batch processing."
 weight: 100
-kwords: Excel file protection, password-protect spreadsheet, Aspose.Cells Cloud API, digital signature Excel, batch protect workbook
-date: 2024-03-15
-last_modified_date: 2024-06-10
-draft: false
 keywords: "Aspose.Cells Cloud, protect Excel file, password protect spreadsheet, digital signature Excel, batch protect files, encrypt workbook, unprotect spreadsheet API, spreadsheet security, Aspose.Cells Cloud API, file protection SDK"
 ---
 
@@ -106,6 +102,6 @@ With Aspose.Cells Cloud API, you can efficiently protect Excel and other spreads
 
 > **Note:** The example code above is for illustration only. Replace placeholder credentials and file names with valid values in production.
 
-Aspose.Cells Cloud also supports many other features, including file creation, editing, conversion, and data extraction. For full details, consult the [developer guide](/developer-guide/).
+Aspose.Cells Cloud also supports many other features, including file creation, editing, conversion, and data extraction. For full details, consult the [developer guide](/cells/developer-guide/).
 
 We hope this article helps you implement file protection using Aspose.Cells Cloud. Good luck with your integration!

@@ -2,14 +2,10 @@
 title: "Aspose.Cells Cloud Pricing Plan: 150 free API calls per month, with a tiered pricing model for exceeding usage."
 second_title: "Document"
 ArticleTitle: "Aspose.Cells Cloud Pricing Plan"
-linktitle: "Pricing Plan"
+linkTitle: "Pricing Plan"
 type: docs
 url: /pricing-plan/
 description: "Aspose.Cells Cloud: 150 free API calls/month, then pay-as-you-go from $0.007/call in transparent, tiered pricing."
-date: 2024-03-15
-last_modified_date: 2024-05-30
-sitemap: true
-robots: index, follow
 weight: 70
 keywords: "Aspose.Cells Cloud pricing, API call cost, pay-as-you-go Excel API, cloud spreadsheet pricing"
 ---
@@ -62,4 +58,4 @@ Aspose builds incredibly easy-to-use Web APIs that developers can fully evaluate
 
 See [How to Purchase Aspose.Cells Cloud](https://purchase.aspose.cloud/buy) for a full overview of our transparent, usage-based billing model.
 
-Ideal for developers building Excel automation tools without upfront costs, Aspose.Cells Cloud provides a generous free tier to help you evaluate performance and reliability before scaling your usage. For more information, see our [product overview](/products/cells/), [API documentation](/documentation/), or [pricing FAQ](/faq/). Still have questions? [Contact our support team](https://help.aspose.cloud/).
+Ideal for developers building Excel automation tools without upfront costs, Aspose.Cells Cloud provides a generous free tier to help you evaluate performance and reliability before scaling your usage. For more information, see our [product overview](/cells/), [API documentation](/cells/), or [pricing FAQ](/cells/technical-support/). Still have questions? [Contact our support team](https://help.aspose.cloud/).

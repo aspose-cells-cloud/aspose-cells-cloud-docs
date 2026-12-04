@@ -1,7 +1,7 @@
 ---
 title: "Move an Excel Worksheet – Aspose.Cells Cloud API (v3.0)"
 second_title: "Developer Guide"
-linktitle: "Move"
+linkTitle: "Move"
 type: docs
 url: /worksheets/move/
 aliases: [/move-excel-worksheets/]

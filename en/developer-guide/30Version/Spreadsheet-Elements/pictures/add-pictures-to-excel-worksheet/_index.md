@@ -1,7 +1,7 @@
 ---
 title: "Add a Picture in an Excel File"
 second_title: "Developer Guide"
-linktitle: "Add"
+linkTitle: "Add"
 type: docs
 url: /pictures/add/
 aliases: [/add-pictures-to-excel-worksheet/]

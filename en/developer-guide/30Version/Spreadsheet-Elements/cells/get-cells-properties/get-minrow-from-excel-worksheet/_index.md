@@ -3,11 +3,10 @@ title: "Get MinRow from Excel Worksheet – Aspose.Cells Cloud API Reference"
 type: docs
 url: /get-minrow-from-excel-worksheet/
 weight: 80
-date: 2023-11-15
 description: "Get first non-empty row index in Excel worksheet via Aspose.Cells Cloud REST API v3.0 with cURL and SDK examples"
 keywords: "Aspose.Cells, GetMinRow, Excel worksheet, REST API, min row index, cloud SDK"
 ArticleTitle: "Get MinRow from Excel Worksheet – Aspose.Cells Cloud API Reference"
-linktitle: "Get MinRow"
+linkTitle: "Get MinRow"
 ---
 
 The **GetWorksheetCell** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/{cellOrMethodName}`) enables retrieval of cell data or special method-based values—such as the minimum row index—directly from an Excel worksheet in Aspose.Cells Cloud, allowing developers to programmatically determine properties like the first non-empty row (zero-based) by passing `minrow` as the `cellOrMethodName` parameter.

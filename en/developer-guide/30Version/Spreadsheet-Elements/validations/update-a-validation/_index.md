@@ -1,7 +1,7 @@
 ---
 title: "Update a worksheet validation on an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Update"
+linkTitle: "Update"
 type: docs
 url: /validations/update/
 keywords: "Aspose.Cells Cloud, Excel validation update, REST API, worksheet validation, Excel API"

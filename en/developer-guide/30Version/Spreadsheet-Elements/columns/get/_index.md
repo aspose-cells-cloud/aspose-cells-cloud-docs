@@ -1,6 +1,5 @@
 ---
 title: Get Column Details – Aspose.Cells Cloud API Reference (v3.0)
-linktitle: "Get"
 type: docs
 url: /get-column-details/
 aliases:

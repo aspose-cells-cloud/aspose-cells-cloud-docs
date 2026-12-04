@@ -11,7 +11,7 @@ keywords:
   - "chart API REST"
   - "Aspose.Cells SDK examples"
 ArticleTitle: "Add a Chart to a Worksheet – Aspose.Cells Cloud API Guide"
-linktitle: "Add Chart to Worksheet"
+linkTitle: "Add Chart to Worksheet"
 ---
 
 The **PutWorksheetChart** API (`PUT https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/charts`) adds a new chart to a specified worksheet in an Aspose.Cells Cloud workbook, supporting parameters like chart type, position bounds, data range, axis settings, and title; it enables developers to programmatically generate charts—including pivot charts—by specifying source data ranges and display options through a REST interface.

@@ -2,15 +2,12 @@
 url: /convert-table-to-image/
 title: Convert Excel Table to Image via REST API (PNG, JPEG, TIFF, SVG)
 second_title: Web API Documentation
-articleTitle: Convert Excel Table to Image via REST API (PNG, JPEG, TIFF, SVG)
-linktitle: Convert Table to Image
+ArticleTitle: Convert Excel Table to Image via REST API (PNG, JPEG, TIFF, SVG)
+linkTitle: Convert Table to Image
 type: docs
 description: "Convert Excel tables to PNG, JPEG, TIFF, BMP, or SVG using Aspose.Cells Cloud REST API—no cloud upload required."
 keywords: "Excel table export, spreadsheet to image API, PNG conversion, JPEG table image, TIFF export, SVG vector image"
-date: 2024-06-15
-last_modified: 2024-06-15
 weight: 100
-section: docs
 ---
 
 The **ConvertTableToImage** API (`PUT https://api.aspose.cloud/v4.0/cells/convert/table/image`) in Aspose.Cells Cloud enables direct conversion of a table from a local Excel workbook to an image file without requiring cloud storage upload, supporting common output formats such as PNG, SVG, and TIFF; developers supply the spreadsheet file, worksheet name, table name, and target format as required parameters to perform the conversion entirely on the cloud server.

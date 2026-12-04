@@ -1,8 +1,8 @@
 ---
 title: "Export Excel Chart – Aspose.Cells Cloud API"
-subtitle: "Convert a chart from a cloud-stored Excel workbook to PDF, PNG, SVG, or other formats"
+second_title: "Convert a chart from a cloud-stored Excel workbook to PDF, PNG, SVG, or other formats"
 description: "Learn how to export Excel charts to PDF, PNG, or SVG using the Aspose.Cells Cloud API — secure, server-side conversion without local dependencies or file downloads."
-linktitle: "Export Chart as Format"
+linkTitle: "Export Chart as Format"
 type: docs
 url: /export-chart-as-format/
 keywords: "Aspose.Cells Cloud, chart export, Excel API, REST API, PDF conversion"

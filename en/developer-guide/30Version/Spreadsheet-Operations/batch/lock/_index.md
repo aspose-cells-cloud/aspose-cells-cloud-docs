@@ -6,7 +6,7 @@ url: /batch/lock
 keywords: "batch lock, Excel, Aspose.Cells, Cloud API, spreadsheet, file protection"
 description: "Bulk-lock Excel files via Aspose.Cells Cloud API POST /batch/lock endpoint using REST or SDKs (C#, Java, Python)."
 weight: 100
-linktitle: "Batch Lock Excel Files"
+linkTitle: "Batch Lock Excel Files"
 ArticleTitle: "Batch Lock Excel Files with Aspose.Cells Cloud API"
 ---
 

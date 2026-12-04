@@ -1,7 +1,7 @@
 ---
 title: "Compress Excel Files with Aspose.Cells Cloud API"
 second_title: "Aspose.Cells Cloud Documentation"
-linktitle: "Compress Spreadsheet"
+linkTitle: "Compress Spreadsheet"
 type: docs
 url: /compress-spreadsheet/
 description: "Learn how to programmatically compress Excel workbooks using Aspose.Cells Cloud API — reduce file size, optimize storage, and improve transfer performance with configurable compression levels."

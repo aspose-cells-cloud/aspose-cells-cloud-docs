@@ -2,7 +2,7 @@
 title: "Aspose.Cells Cloud – Excel Broken Links Detection API – Scan & Validate Spreadsheet Links in Remote Workbooks"
 second_title: "Developer Guide"
 ArticleTitle: "Find & Fix Broken Links in Remote Excel – Cloud Spreadsheet Link Checker"
-linktitle: "Search Remote Spreadsheets Broken Links"
+linkTitle: "Search Remote Spreadsheets Broken Links"
 type: docs
 url: /search-broken-links-in-remote-spreadsheet/
 keywords: "Excel, broken links, API, cloud, spreadsheet, validation, Aspose.Cells"

@@ -1,7 +1,7 @@
 ---
 title: "How to work with panes on an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Panes"
+linkTitle: "Panes"
 type: docs
 url: /worksheets/panes/
 keywords: "Excel, panes, freeze panes, unfreeze panes, Aspose.Cells Cloud, REST API"

@@ -1,7 +1,7 @@
 ---
 title: "Autofit Multiple Columns on an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Columns"
+linkTitle: "Columns"
 type: docs
 url: /worksheets/autofit/columns/
 aliases: [/autofit-multiple-columns-of-worksheet/]

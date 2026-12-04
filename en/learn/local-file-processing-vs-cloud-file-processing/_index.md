@@ -2,7 +2,7 @@
 title: "What is the difference between local file processing and cloud file processing in Aspose.Cells Cloud?"
 second_title: "Document"
 ArticleTitle: "What is the difference between local file processing and cloud file processing in Aspose.Cells Cloud?"
-linktitle: "Local File Processing vs. Cloud File Processing"
+linkTitle: "Local File Processing vs. Cloud File Processing"
 type: docs
 url: /learn/local-file-processing-vs-cloud-file-processing/
 description: "Compare local vs. cloud file processing in Aspose.Cells Cloud: storage, cost, security, access, and use cases."

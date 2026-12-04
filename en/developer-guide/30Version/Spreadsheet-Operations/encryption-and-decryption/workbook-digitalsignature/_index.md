@@ -2,7 +2,7 @@
 title: "Add a Digital Signature to an Excel Workbook"
 ArticleTitle: "Add a Digital Signature to an Excel Workbook – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Digital signature"
+linkTitle: "Digital signature"
 type: docs
 url: /excel-digital-signature/
 aliases:

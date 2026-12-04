@@ -2,7 +2,6 @@
 title: "Clear Contents and Styles of Cells in an Excel Worksheet"
 type: docs
 url: /clear-contents-and-styles-of-cells-in-excel-worksheet/
-date: 2023-07-08
 description: "Learn how to clear cell contents and styles in Excel worksheets using Aspose.Cells Cloud REST API, with cURL and SDK examples."
 keywords:
   - aspose.cells
@@ -12,9 +11,8 @@ keywords:
   - cloud spreadsheet
   - rest api
 weight: 50
-canonical: https://docs.aspose.cloud/cells/clear-contents-and-styles-of-cells-in-excel-worksheet/
 ArticleTitle: "Clear Contents and Styles of Cells in an Excel Worksheet – Aspose.Cells Cloud API"
-linktitle: "Clear Cell Contents"
+linkTitle: "Clear Cell Contents"
 ---
 
 The **PostClearContents** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/clearcontents`) enables developers to clear cell contents and styles within a specified worksheet of an Excel file using Aspose.Cells Cloud, supporting optional range-based clearing via query parameters like `range`, `startRow`, `startColumn`, `endRow`, and `endColumn` to target specific cell areas precisely.
@@ -29,7 +27,7 @@ The REST API supports flexible clearing options via query parameters:
 - **Grid-based clearing**: Use `startRow`, `startColumn`, `endRow`, and `endColumn` to specify a rectangular region by index.
 - **Optional context**: Specify `folder` and `storageName` to locate the file.
 
-> **Note**: This endpoint clears **cell contents only**. To clear styles, use the `PostClearStyles` endpoint (see [Clear Styles of Cells](/clear-styles-of-cells-in-excel-worksheet/)).
+> **Note**: This endpoint clears **cell contents only**. To clear styles, use the `PostClearStyles` endpoint (see [Clear Styles of Cells](/cells/clear-cells-formatting-in-excel-worksheet/)).
 
 ## The Post Clear Contents Web API
 

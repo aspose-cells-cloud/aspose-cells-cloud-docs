@@ -6,7 +6,7 @@ description: "Delete Excel hyperlink by index using Aspose.Cells Cloud REST API 
 keywords: "Aspose.Cells, Cloud, delete hyperlink, Excel API, REST, worksheet hyperlink"
 ArticleTitle: "Delete Worksheet Hyperlink – Aspose.Cells Cloud API Documentation"
 weight: 40
-linktitle: "Delete Worksheet Hyperlink"
+linkTitle: "Delete Worksheet Hyperlink"
 ---
 
 The **DeleteWorksheetHyperlink** API (`DELETE https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/hyperlinks/{hyperlinkIndex}`) removes a specific hyperlink from an Excel worksheet by its zero-based index, enabling precise programmatic control over hyperlink management within spreadsheets stored in Aspose.Cells Cloud.

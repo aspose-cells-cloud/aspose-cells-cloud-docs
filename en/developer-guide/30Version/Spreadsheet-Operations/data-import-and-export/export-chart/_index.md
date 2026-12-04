@@ -1,7 +1,7 @@
 ---
 title: "Export Excel Chart"
 second_title: "Developer Guide"
-linktitle: "Chart"
+linkTitle: "Chart"
 type: docs
 url: /export-excel-chart-to-different-formats/
 aliases: [/export/excel-chart-to-different-formats/]

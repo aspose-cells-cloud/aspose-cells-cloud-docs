@@ -2,7 +2,7 @@
 title: "Aspose.Cells Cloud API – Convert, Merge, Split & Protect Excel Files"
 second_title: "Document"
 ArticleTitle: "Aspose.Cells Cloud API – Convert, Merge, Split & Protect Excel Files"
-linktitle: "Developer Center"
+linkTitle: "Developer Center"
 type: docs
 url: /
 description: "Aspose.Cells Cloud API: convert, merge, split, encrypt Excel files in the cloud. Free 150 calls/month, 8 SDKs, RESTful."

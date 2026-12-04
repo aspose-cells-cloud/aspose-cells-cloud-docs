@@ -1,7 +1,7 @@
 ---
 title: "What’s New in Aspose.Cells Cloud 2023 – Feature Updates & Release Notes"
 second_title: "Document"
-linktitle: "What’s New in 2023"
+linkTitle: "What’s New in 2023"
 type: docs
 weight: 30
 url: /new-features/2023/

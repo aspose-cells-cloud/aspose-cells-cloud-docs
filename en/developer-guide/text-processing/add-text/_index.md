@@ -1,6 +1,6 @@
 ---
 title: "Aspose.Cells Cloud Add Text API – Bulk Insert Prefixes, Suffixes & Custom Text into Excel Cells"
-linktitle: "Add Text"
+linkTitle: "Add Text"
 ArticleTitle: "Aspose.Cells Cloud Add Text API: Add Text to Excel Cells in Bulk"
 type: docs
 url: /add-text/

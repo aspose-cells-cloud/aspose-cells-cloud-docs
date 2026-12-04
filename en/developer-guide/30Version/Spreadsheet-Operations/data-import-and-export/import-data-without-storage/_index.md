@@ -1,7 +1,7 @@
 ---
 title: "Import Data without Using Storage – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Import data without storage"
+linkTitle: "Import data without storage"
 type: docs
 url: /import/without-using-storage/
 aliases: [/import-data-in-excel-worksheet-without-using-storage/]
@@ -35,7 +35,7 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 | checkExcelRestriction | Boolean | Query | Whether check restriction of excel file when user modify cells related objects. |
 | region | String | Query | The regional settings for workbook. |
 
-The **ImportOption** parameters are described in the **ImportData option reference** [/cells/import/#import-data-option-parameter](/cells/import/#import-data-option-parameter).
+The **ImportOption** parameters are described in the **ImportData option reference** [/cells/import/#import-data-option-parameter](/cells/import-data-into-spreadsheet/).
 
 
 ### Response

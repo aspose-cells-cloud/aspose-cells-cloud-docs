@@ -1,7 +1,7 @@
 ---
 title: "Search and Replace Text Content within Excel Files"
 second_title: "Documentation"
-linktitle: "Search and Replace"
+linkTitle: "Search and Replace"
 type: docs
 url: /search-and-replace/
 aliases: [/working-with-text/, /text/]

@@ -1,7 +1,7 @@
 ---
 url: /delete-worksheet-from-spreadsheet/
 title: "Delete Excel Worksheet via REST API | Aspose.Cells Cloud"
-linktitle: "Delete Worksheet"
+linkTitle: "Delete Worksheet"
 description: "Delete Excel worksheet programmatically using Aspose.Cells Cloud REST API with JWT authentication and SDK examples."
 keywords: "delete worksheet Excel API, remove sheet from workbook, Excel cloud API, Aspose.Cells Cloud delete sheet, REST API remove Excel sheet"
 weight: 100

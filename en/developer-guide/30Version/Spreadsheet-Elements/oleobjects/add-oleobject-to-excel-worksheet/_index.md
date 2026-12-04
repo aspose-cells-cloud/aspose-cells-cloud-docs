@@ -1,7 +1,7 @@
 ---
 title: "Add an OLE object in an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Add OLE object"
+linkTitle: "Add OLE object"
 type: docs
 url: /oleobjects/add/
 aliases: [/add-oleobject-to-excel-worksheet/]
@@ -42,7 +42,7 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 **Notes** – `upperLeftRow` and `upperLeftColumn` use zero‑based indexing. The `oleFile` (and optionally `imageFile`) must already exist in the target storage; otherwise the request will return an error.
 
-![Screenshot showing an OLE object embedded in an Excel worksheet](/cells/images/ole-object-example.png)
+
 
 **Possible HTTP status codes**
 

@@ -2,7 +2,7 @@
 title: "Delete horizontal page break"
 ArticleTitle: "Aspose.Cells Cloud – Delete Horizontal Page Break (REST API)"
 second_title: "Developer Guide"
-linktitle: "Delete horizontal page break"
+linkTitle: "Delete horizontal page break"
 type: docs
 url: /page-breaks/delete-horizontal-page-break/
 aliases: [/delete-horizontal-page-break-inside-worksheet/]

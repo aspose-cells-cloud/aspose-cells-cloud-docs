@@ -1,7 +1,7 @@
 ---
 title: "Worksheet Page Setup"
 second_title: "Developer Guide"
-linktitle: "Page setup"
+linkTitle: "Page setup"
 type: docs
 url: /page-setup/
 keywords: "Aspose.Cells, pageSetup, worksheet, print settings, margins, orientation, paper size, header, footer, scaling"

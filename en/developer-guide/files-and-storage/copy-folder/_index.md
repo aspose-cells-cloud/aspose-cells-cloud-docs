@@ -1,6 +1,6 @@
 ---
 title: "Copy Folder"
-linktitle: "Copy Folder"
+linkTitle: "Copy Folder"
 type: docs
 url: /copy-folder/
 description: "Copy an Excel folder in Aspose.Cells Cloud storage via the CopyFolder REST API with cURL and 8 SDKs"
@@ -82,8 +82,8 @@ curl -v -X PUT "https://api.aspose.cloud/v4.0/cells/storage/folder/copy/MyFolder
 ## Related APIs
 
 - [DeleteFolder](/delete-folder/) – Remove an empty folder.
-- [GetFolder](/get-folder/) – Retrieve details of a folder (including contents).
-- [PutCreateFolder](/put-create-folder/) – Create a new folder.
+- [GetFolder](/cells/get-files-list/) – Retrieve details of a folder (including contents).
+- [PutCreateFolder](/cells/create-folder/) – Create a new folder.
 
 ## OpenAPI Specification
 

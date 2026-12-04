@@ -1,7 +1,7 @@
 ---
 title: "Export a Worksheet with Aspose.Cells Cloud API – Formats, cURL & SDK Samples"
 second_title: "Developer Guide"
-linktitle: "Worksheet Export"
+linkTitle: "Worksheet Export"
 type: docs
 url: /worksheets/get-worksheet/
 keywords: "Aspose.Cells Cloud Get Worksheet, worksheet export, Excel API, REST, CSV, PDF, PNG, JPEG, GIF, BMP, TIFF, EMF, XPS, OTS, XLS, XLSX, XLSB, XLSM, ODS, FODS, Numbers, cloud API"

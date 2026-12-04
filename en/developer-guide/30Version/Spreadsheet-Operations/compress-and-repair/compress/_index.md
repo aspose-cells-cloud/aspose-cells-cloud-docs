@@ -2,7 +2,7 @@
 title: "Compress Data in an Excel File"
 ArticleTitle: "Compress Data in an Excel File – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Compress Excel Files"
+linkTitle: "Compress Excel Files"
 type: docs
 url: /compress-excel-files/
 aliases: [/compress/]

@@ -2,7 +2,7 @@
 title: "Aspose.Cells Cloud SDK for C#: Convert, merge, split, protect, search, replace, and more."
 second_title: "Document"
 ArticleTitle: "Aspose.Cells Cloud SDK for C#: Convert, merge, split, protect, search, replace, and more."
-linktitle: "Aspose.Cells Cloud SDK for .NET"
+linkTitle: "Aspose.Cells Cloud SDK for .NET"
 type: docs
 url: /available-sdks/aspose-cells-cloud-net/
 description: "Aspose.Cells Cloud .NET SDK: Convert, edit, and process Excel files in the cloud using C#. Open-source, MIT licensed."

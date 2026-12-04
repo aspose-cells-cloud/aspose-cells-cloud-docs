@@ -1,7 +1,7 @@
 ---
 url: /replace-content-in-remote-range/
 title: "Replace Text in Remote Range"
-linktitle: "Replace Remote Range Content"
+linkTitle: "Replace Remote Range Content"
 type: docs
 description: "Replace text in a specific Excel range via Aspose.Cells Cloud API with cloud storage integration"
 keywords: "replace text remote excel range, Aspose.Cells Cloud API, find and replace Excel, cloud spreadsheet edit, remote Excel file update"

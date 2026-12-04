@@ -1,7 +1,7 @@
 ---
 title: "Aspose.Cells Cloud API – Merge Cells Range"
 second_title: "Developer Guide"
-linktitle: "Merge"
+linkTitle: "Merge"
 type: docs
 url: /ranges/merge/
 aliases: [/combines-a-range-of-cells-into-a-single-cell/]

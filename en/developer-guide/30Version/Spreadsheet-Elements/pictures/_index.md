@@ -1,7 +1,7 @@
 ---
 title: "Working with Excel pictures"
 second_title: "Developer Guide"
-linktitle: "Pictures"
+linkTitle: "Pictures"
 type: docs
 url: /pictures/
 aliases: [/working-with-pictures/]

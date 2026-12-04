@@ -1,7 +1,7 @@
 ---
 title: "Build Excel Reports with Smart Marker Templates"
 second_title: "Developer Guide"
-linktitle: "SmartMarker"
+linkTitle: "SmartMarker"
 type: docs
 url: /build-report-with-smart-marker/
 aliases:

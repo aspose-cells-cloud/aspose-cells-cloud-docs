@@ -1,7 +1,7 @@
 ---
 title: "Add Text to Excel: Efficiently Insert Data with Spreadsheet Web API"
 second_title: "Developer Guide"
-linktitle: "Add Text"
+linkTitle: "Add Text"
 type: docs
 url: /excel-add-text/
 keywords: "Excel, Aspose.Cells, Add Text, Spreadsheet API, REST API, Office Cloud, Text Insertion, Excel API"

@@ -1,7 +1,7 @@
 ---
 title: "How to work with deleting worksheets in an Excel workbook"
 second_title: "Developer Guide"
-linktitle: "Delete"
+linkTitle: "Delete"
 type: docs
 url: /worksheets/delete/
 keywords: "Aspose.Cells, Cloud, REST API, Delete Worksheet, Excel, C#, Java, Python"

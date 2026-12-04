@@ -7,7 +7,7 @@ aliases: [/working-with-convert-task/]
 keywords: "Aspose.Cells Cloud, REST API, Convert Task, Excel, Spreadsheet, PDF, CSV, JSON, Markdown"
 description: "The Cells Cloud API for Excel provides task support for converting Excel files to various formats."
 weight: 30
-linktitle: "Convert Task"
+linkTitle: "Convert Task"
 ArticleTitle: "Aspose.Cells Cloud Convert Task: REST API and SDK Examples"
 ---
 The **PostRunTask** API (`POST https://api.aspose.cloud/v3.0/cells/task/runtask`) in Aspose.Cells Cloud enables you to execute conversion and other document processing tasks—such as converting spreadsheets to various formats—by sending a structured `TaskData` object in the request body, returning the processed output as a downloadable stream.

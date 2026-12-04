@@ -1,6 +1,6 @@
 ---
 title: "Aspise.Cells Cloud Web API – Other Features: Health Check, Get Public Key"
-linktitle: "Other Features"
+linkTitle: "Other Features"
 ArticleTitle: "Other Features: Health Check, Get Public Key"
 second_title: "Developer Guide"
 type: docs

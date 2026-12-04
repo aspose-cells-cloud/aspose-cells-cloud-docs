@@ -1,7 +1,7 @@
 ---
 title: "Get all pictures in an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Get all"
+linkTitle: "Get all"
 type: docs
 url: /pictures/get-all/
 aliases: [/get-picture-from-a-worksheet/]

@@ -1,7 +1,7 @@
 ---
 title: "Get OLE Object from Excel Worksheet – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Get"
+linkTitle: "Get"
 type: docs
 url: /oleobjects/get/
 aliases: [/get-oleobject-from-a-worksheet/]

@@ -1,7 +1,7 @@
 ---
 title: "Export Worksheet – Aspose.Cells Cloud"
 second_title: "Developer Guide"
-linktitle: "Worksheet"
+linkTitle: "Worksheet"
 type: docs
 url: /export-excel-worksheet-to-different-formats/
 aliases: [/export/excel-worksheet-to-different-formats/]

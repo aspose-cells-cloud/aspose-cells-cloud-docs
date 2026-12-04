@@ -1,7 +1,7 @@
 ---
 title: "Get a Pivot Table in an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: Get
+linkTitle: Get
 type: docs
 url: /pivot-tables/get/
 aliases: [/get-worksheet-pivot-table-information-by-index/]

@@ -3,7 +3,7 @@ title: "Compress and Repair Excel Files"
 second_title: "Developer Guide"
 type: docs
 url: /compress-and-repair-excel-files/
-linktitle: "Compress and Repair"
+linkTitle: "Compress and Repair"
 keywords: "Aspose.Cells, Excel compression, Excel repair, cloud API, reduce Excel file size, restore corrupted workbook, compress Excel file, repair Excel workbook"
 description: "Compress Excel files and repair corrupted workbooks with Aspose.Cells Cloud API POST /cells/compress and /cells/repair"
 weight: 100

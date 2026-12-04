@@ -3,10 +3,7 @@ title: "Convert Excel Table to HTML | Aspose.Cells Cloud"
 description: "Convert Excel tables to HTML via Aspose.Cells Cloud REST API: secure, format-preserving, no upload needed."
 keywords: "Aspose.Cells Cloud, Excel table to HTML, convert table to HTML, cloud API, spreadsheet conversion"
 weight: 100
-linktitle: "Convert Table To Html"
-date: 2024-05-10
-last_updated: 2024-05-10
-version: "v3.0"
+linkTitle: "Convert Table To Html"
 url: /convert-table-to-html/
 type: docs
 aliases: ["/api/convert-table-to-html", "/docs/cells/convert/table/html"]

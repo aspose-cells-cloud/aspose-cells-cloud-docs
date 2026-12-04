@@ -4,13 +4,10 @@ title: "Convert Spreadsheet Using Aspose.Cells Cloud API"
 description: "Free online tool & API documentation to convert Excel, CSV, and other spreadsheet formats (XLSX, PDF, ODS, etc.) via Aspose.Cells Cloud REST API."
 second_title: "Aspose.Cells Cloud"
 ArticleTitle: "Convert Spreadsheet Using Aspose.Cells Cloud API"
-linktitle: "Convert Spreadsheet"
+linkTitle: "Convert Spreadsheet"
 type: docs
 weight: 100
-tags: ["api", "rest", "conversion", "spreadsheet", "cloud"]
-canonical: "/convert-spreadsheet/"
 keywords: "Aspose, Aspose.Cells, spreadsheet conversion, Excel to PDF, Excel API, cloud file conversion"
-description: "Convert a spreadsheet file to another format using the Aspose.Cells Cloud API."
 ---
 
 Convert a local spreadsheet or Excel file to another format using the Aspose.Cells Cloud API. This cloud-native operation accepts your local file via `multipart/form-data`, performs conversion entirely on the server, and returns the result directly—no intermediate storage required.

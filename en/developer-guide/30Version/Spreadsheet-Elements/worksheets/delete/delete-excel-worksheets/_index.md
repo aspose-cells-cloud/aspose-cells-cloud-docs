@@ -1,7 +1,7 @@
 ---
 title: "Delete Multiple Excel Worksheets"
 second_title: "Developer Guide"
-linktitle: "Multiple worksheets"
+linkTitle: "Multiple worksheets"
 type: docs
 url: /worksheets/delete-multiple/
 aliases: [/delete-excel-worksheets/]

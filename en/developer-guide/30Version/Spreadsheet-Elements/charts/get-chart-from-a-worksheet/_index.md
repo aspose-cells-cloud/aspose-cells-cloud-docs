@@ -7,7 +7,7 @@ weight: 100
 keywords: "Aspose.Cells Cloud, Get Chart, Worksheet, REST API, Excel, Chart API, chart retrieval, Excel chart"
 description: "Retrieve chart metadata and export format from an Excel worksheet via Aspose.Cells Cloud REST API or SDKs."
 ArticleTitle: "Get Chart from a Worksheet – Aspose.Cells Cloud API"
-linktitle: "Get Chart"
+linkTitle: "Get Chart"
 ---
 
 The **GetWorksheetChart** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/charts/{chartNumber}`) retrieves chart data from a specific worksheet in a spreadsheet document stored in Aspose.Cells Cloud, supporting optional format conversion to PNG, TIFF, JPEG, GIF, EMF, or BMP via the `format` query parameter; this operation enables developers to programmatically extract and convert embedded charts for integration into reports, dashboards, or web applications using REST or one of Aspose.Cells Cloud’s SDKs.

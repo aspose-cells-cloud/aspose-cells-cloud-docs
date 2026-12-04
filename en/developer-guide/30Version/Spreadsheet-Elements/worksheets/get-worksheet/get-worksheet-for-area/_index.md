@@ -1,7 +1,7 @@
 ---
 title: "Export a Worksheet Area to PNG, PDF, CSV – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Area"
+linkTitle: "Area"
 type: docs
 url: /worksheets/area-to-different-formats/
 aliases: [/get-worksheet-for-area/]

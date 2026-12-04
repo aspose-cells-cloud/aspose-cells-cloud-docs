@@ -1,10 +1,9 @@
 ---
 title: "Replace Text in an Excel Worksheet – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Replace in worksheet"
+linkTitle: "Replace in worksheet"
 type: docs
 url: /worksheets/replace-text/
-aliases: [/replace-text-in-a-workbook/]
 keywords: "Aspose.Cells, replace text, Excel, REST API, spreadsheet, worksheet"
 description: "Replace text in Excel worksheets using Aspose.Cells Cloud REST API with cURL or SDKs (C#, Java, Python, etc.)."
 ArticleTitle: "Replace Text in an Excel Worksheet – Aspose.Cells Cloud API"

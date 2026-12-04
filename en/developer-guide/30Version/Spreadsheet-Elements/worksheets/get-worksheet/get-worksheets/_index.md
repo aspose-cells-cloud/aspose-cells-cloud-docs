@@ -1,7 +1,7 @@
 ---
 title: "Get All Worksheets"
 second_title: "Developer Guide"
-linktitle: "All"
+linkTitle: "All"
 type: docs
 url: /worksheets/get-all/
 aliases: [/get-worksheet-count/]

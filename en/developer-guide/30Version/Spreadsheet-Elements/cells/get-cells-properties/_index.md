@@ -2,11 +2,10 @@
 title: "Get Cells Properties"
 type: docs
 url: /get-cells-properties/
-date: 2024-06-15
 weight: 130
 keywords: "Aspose Cells Cloud, REST API, Excel, Worksheet, Cell Properties, Get Cells Properties"
 description: "Use Aspose.Cells Cloud REST API to retrieve detailed cell properties—including value, formula, type, and style—from Excel worksheets. Supports both cell references (e.g., A1) and predefined method names (e.g., firstcell, maxrow)."
-linktitle: "Get Cell Properties"
+linkTitle: "Get Cell Properties"
 ArticleTitle: "Get Cells Properties via Aspose.Cells Cloud REST API"
 ---
 
@@ -244,6 +243,6 @@ See the full SDK list in the [Aspose.Cells Cloud GitHub repository](https://gith
 
 ## See Also
 
-- [Set Cell Data](/cells/put-worksheet-cell/)
-- [Get Worksheet Cells](/cells/get-worksheet-cells/)
+- [Set Cell Data](/cells/set-value-of-a-cell-in-a-worksheet/)
+- [Get Worksheet Cells](/cells/get-cells-properties/)
 - [Authentication Overview](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/)

@@ -1,14 +1,11 @@
 ---
 title: Delete all OLE objects in an Excel worksheet
 description: "Delete all OLE objects from Excel worksheet via Aspose.Cells Cloud API v3.0 DELETE endpoint with cURL and SDK examples"
-linktitle: Clear
+linkTitle: Clear
 type: docs
 url: /oleobjects/clear/
 aliases: [/delete-all-oleobjects-from-excel-worksheet/]
 keywords: Aspose.Cells Cloud, delete OLE objects, Excel API, REST API, worksheet OLE clear, cloud SDK
-api_version: v3.0
-last_updated: 2024-11-01
-lastmod: 2024-11-01
 weight: 60
 ArticleTitle: "Clear All OLE Objects from Excel Worksheet via Aspose.Cells Cloud REST API"
 ---

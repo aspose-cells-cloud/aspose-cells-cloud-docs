@@ -1,9 +1,8 @@
 ---
 title: "Excel Password Protection API – Set Open and Modify Passwords Programmatically"
 url: /protect-spreadsheet/
-linktitle: "Protect Spreadsheet"
+linkTitle: "Protect Spreadsheet"
 type: docs
-summary: "Learn how to programmatically protect Excel files with open and modify passwords using Aspose.Cells Cloud REST API. Includes cURL, SDK examples, and OAuth 2.0 integration guide."
 description: "Protect Excel files with open or modify passwords using Aspose.Cells Cloud REST API for enterprise workflows."
 keywords: "Excel password protection API, open password, modify password, spreadsheet security, Excel encryption, Aspose.Cells Cloud, REST API"
 weight: 100
@@ -94,8 +93,8 @@ Returns the protected workbook as a binary file stream (or saves to cloud storag
 | **Developer-Friendly**     | SDKs for 8+ languages (C#, Java, Python, Node.js, Go, PHP, Ruby, Perl) + REST support. Minimal code needed.                                   |
 | **Zero Infrastructure**    | Fully managed cloud service — no servers, updates, or compatibility overhead.                                                                 |
 | **Preserves Formatting**   | All Excel formatting, charts, and pivot tables remain intact after protection.                                                                |
-| **Scalable & Pay-Per-Use** | Scale with usage. Free tier available for testing. [See pricing details](/pricing/).                                                          |
-| **Compliance Ready**       | Encrypts data in transit (TLS 1.2+) and at rest (AES-256). Supports GDPR, HIPAA, and SOC 2. [Learn about certifications](/total/compliance/). |
+| **Scalable & Pay-Per-Use** | Scale with usage. Free tier available for testing. [See pricing details](/cells/pricing-plan/).                                                          |
+| **Compliance Ready**       | Encrypts data in transit (TLS 1.2+) and at rest (AES-256). Supports GDPR, HIPAA, and SOC 2. [Learn about certifications](https://docs.aspose.cloud/total/compliance/). |
 
 ## **How to Use the Protect Spreadsheet API**
 

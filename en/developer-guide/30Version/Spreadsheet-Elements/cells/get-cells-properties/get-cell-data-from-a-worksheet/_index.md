@@ -3,12 +3,10 @@ title: "Get Cell Data from a Worksheet"
 type: docs
 url: /get-cell-data-from-a-worksheet/
 weight: 100
-date: 2024-06-15
-api_version: "3.0"
 keywords: "Aspose.Cells Cloud, get cell data, Excel API, REST API, cell value, worksheet API, Aspose API example"
 description: "Get cell value, type, and style from an Excel worksheet using Aspose.Cells Cloud REST API v3.0 with cURL or SDKs"
 ArticleTitle: "Get Cell Data from a Worksheet"
-linktitle: "Get Cell Data"
+linkTitle: "Get Cell Data"
 ---
 
 The **GetWorksheetCell** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/{cellOrMethodName}`) retrieves cell data from a specific worksheet in an Excel file using either a cell reference (e.g., `A3`) or a predefined method name (e.g., `firstcell`, `endcell`), enabling developers to programmatically extract cell content via Aspose.Cells Cloud's REST interface.

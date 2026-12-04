@@ -2,7 +2,7 @@
 title: "Aspose.Cells Cloud Upload File API – An Interface for Fast Uploading of Files in the Cloud"
 second_title: "Developer Guide"
 ArticleTitle: "Aspose.Cells Cloud Upload File API – An Interface for Fast Uploading of Files in the Cloud"
-linktitle: "Upload File"
+linkTitle: "Upload File"
 type: docs
 url: /upload-file/
 keywords: "Aspose.Cells, file upload, Excel API, cloud storage, REST API"

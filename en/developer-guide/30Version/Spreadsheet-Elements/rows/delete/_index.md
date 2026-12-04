@@ -1,7 +1,7 @@
 ---
 title: "Working with Deleting Rows on an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Delete"
+linkTitle: "Delete"
 type: docs
 url: /rows/delete/
 keywords: "Aspose.Cells, delete row, Excel API, REST, cloud, spreadsheet, Excel, SDK"

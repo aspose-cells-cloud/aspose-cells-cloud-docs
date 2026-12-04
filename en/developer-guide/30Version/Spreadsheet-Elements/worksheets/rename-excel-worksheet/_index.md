@@ -1,7 +1,7 @@
 ---
 title: "Excel Worksheet Rename"
 second_title: "Developer Guide"
-linktitle: "Rename"
+linkTitle: "Rename"
 type: docs
 url: /worksheets/rename/
 aliases: [/rename-excel-worksheet/]

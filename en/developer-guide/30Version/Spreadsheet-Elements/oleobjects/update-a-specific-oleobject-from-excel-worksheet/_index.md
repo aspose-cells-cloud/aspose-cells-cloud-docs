@@ -1,15 +1,13 @@
 ---
 title: "Update an OLE Object in an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Update"
+linkTitle: "Update"
 type: docs
 url: /oleobjects/update/
 aliases: [/update-a-specific-oleobject-from-excel-worksheet/]
 keywords: "update OLE object, Excel, Aspose.Cells Cloud, REST API, SDK"
 description: "Update a specific OLE object in an Excel worksheet using Aspose.Cells Cloud REST API with cURL or SDKs"
 weight: 30
-author: "Aspose Cloud Documentation Team"
-lastmod: "2024-03-01"
 ArticleTitle: "Update an OLE Object in an Excel Worksheet – Aspose.Cells Cloud API Guide"
 ---
 

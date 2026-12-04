@@ -7,7 +7,7 @@ aliases: [/working-with-saveresult-task/]
 keywords: "SaveResult task, Aspose.Cells Cloud API, export result, download workbook, cloud storage, REST API, spreadsheets, Excel"
 description: "Learn how to use the SaveResult task in Aspose.Cells Cloud API to export processed workbook data to cloud storage or download it directly. Includes cURL, Java, .NET examples and a full parameter reference."
 weight: 50
-linktitle: "SaveResult Task Guide"
+linkTitle: "SaveResult Task Guide"
 ArticleTitle: "Use Aspose.Cells Cloud SaveResult Task to Export Processed Workbooks"
 ---
 The **PostRunTask** API (`POST https://api.aspose.cloud/v3.0/cells/task/runtask`) in Aspose.Cells Cloud v3.0 enables you to execute background processing tasks—such as saving results, converting formats, or automating workbook operations—by submitting a structured `TaskData` object in the request body, returning a binary stream with the processed output.

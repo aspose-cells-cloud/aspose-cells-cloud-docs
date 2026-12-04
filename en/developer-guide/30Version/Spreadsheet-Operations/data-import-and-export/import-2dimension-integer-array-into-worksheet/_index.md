@@ -1,16 +1,10 @@
 ---
 title: "Import 2 Dimension Integer Array into Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Import 2 dimension integer array"
+linkTitle: "Import 2 dimension integer array"
 type: docs
-url: /import-a-2D-integer-array-into-excel-worksheet/
-aliases:
-  [
-    /import-2dimension-integer-array-into-excel-worksheet/,
-    /import-2dimension-integer-array-into-worksheet/,
-    /import-data/2dimension-integer-array/,
-    /import/2dimension-integer-array/,
-  ]
+url: /import-a-2d-integer-array-into-excel-worksheet/
+aliases: [/import-2dimension-integer-array-into-excel-worksheet/, /import-2dimension-integer-array-into-worksheet/, /import-data/2dimension-integer-array/, /import/2dimension-integer-array/, /import-a-2D-integer-array-into-excel-worksheet/]
 keywords: "Aspose.Cells Cloud, import 2D integer array, Excel worksheet, REST API, SDK, Android, C#, Go, Java, Node.js, Perl, PHP, Python, Ruby, Swift"
 description: "Import 2D integer array into Excel worksheet via Aspose.Cells Cloud REST API with multipart request and SDK support."
 weight: 100

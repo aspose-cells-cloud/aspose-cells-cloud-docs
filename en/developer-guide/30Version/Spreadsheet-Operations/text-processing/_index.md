@@ -1,9 +1,9 @@
 ---
 title: "Excel Text Processing: Add Text, Remove Characters, Trim Text, Update Word Case, and More"
 second_title: "Developer Guide"
-linktitle: "Text Processing"
+linkTitle: "Text Processing"
 type: docs
-url: /text-processing/
+url: /developer-guide-3.0/text-processing/
 keywords: "Excel text processing, add text, remove characters, trim text, update word case, convert text, split text, merge text, replace text, find text, count text, text to PDF, text to CSV, text to JSON, text to Markdown, Aspose.Cells Cloud"
 description: "Aspose.Cells Cloud REST API: add, remove, trim, and update text case in Excel files via spreadsheet web API operations."
 weight: 100

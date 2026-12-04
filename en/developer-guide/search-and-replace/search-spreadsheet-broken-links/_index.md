@@ -3,7 +3,7 @@ url: /search-spreadsheet-broken-links/
 title: "Search Spreadsheet Broken Links – Aspose.Cells Cloud API"
 second_title: "Reference"
 ArticleTitle: "Find & Fix Broken Links in Excel – Cloud Spreadsheet Link Checker"
-linktitle: "Search Broken Links"
+linkTitle: "Search Broken Links"
 keywords: "Excel link checker, broken reference detector, cloud spreadsheet audit, Aspose.Cells Cloud API, external reference validation"
 description: "Detect broken Excel links—external refs, hyperlinks, formulas—with Aspose.Cells Cloud API for CI/CD and audit workflows."
 type: docs

@@ -1,9 +1,9 @@
 ---
 title: "Excel to Docx"
 second_title: "Developer Guide"
-linktitle: "Excel to Docx"
+linkTitle: "Excel to Docx"
 type: docs
-url: convert-excel-file-to-docx-file/
+url: /convert-excel-file-to-docx-file/
 keywords: "Excel to Docx conversion, Aspose.Cells Cloud, REST API, spreadsheet conversion, document generation"
 description: "Convert Excel to DOCX with Aspose.Cells Cloud API: POST /cells/convert/docx, JWT auth, and SDKs for C#, Java, Python."
 weight: 90

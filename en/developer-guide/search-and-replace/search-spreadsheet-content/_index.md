@@ -1,7 +1,7 @@
 ---
 url: /search-spreadsheet-content/
 title: "Search Spreadsheet Content – Aspose.Cells Cloud API"
-linktitle: "Search Spreadsheet Content"
+linkTitle: "Search Spreadsheet Content"
 type: docs
 keywords: "Excel search API, spreadsheet content search, text lookup in Excel, cloud spreadsheet API, find text in Excel"
 description: "Use Aspose.Cells Cloud API to search Excel files for text, numbers, or formulas locally—no cloud storage needed."

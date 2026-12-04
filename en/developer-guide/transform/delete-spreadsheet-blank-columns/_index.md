@@ -1,20 +1,10 @@
 ---
 title: "Delete Blank Columns from Excel with Aspose.Cells Cloud API v4 – REST & SDK Examples"
 url: /delete-spreadsheet-blank-columns/
-linktitle: "Delete Blank Columns"
+linkTitle: "Delete Blank Columns"
 type: docs
 description: "Delete blank columns from Excel files via Aspose.Cells Cloud API v4 for clean data import, reports, and ETL workflows."
 keywords: "delete blank columns Excel API, Aspose.Cells Cloud, REST API, Excel cleanup, spreadsheet automation"
-tags:
-  - excel
-  - api
-  - automation
-  - cloud
-  - spreadsheet
-categories:
-  - cells
-  - cloud
-  - api-reference
 weight: 100
 ArticleTitle: "Delete Blank Columns from Excel with Aspose.Cells Cloud API v4"
 ---

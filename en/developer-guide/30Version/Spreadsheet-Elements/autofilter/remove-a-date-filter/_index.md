@@ -1,7 +1,7 @@
 ---
 title: "Delete a Date Filter – Aspose.Cells Cloud"
 second_title: "Developer Guide"
-linktitle: "Delete date filter"
+linkTitle: "Delete date filter"
 type: docs
 url: /autofilter/delete-date-filter/
 aliases:

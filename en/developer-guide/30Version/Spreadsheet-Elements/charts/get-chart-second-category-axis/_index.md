@@ -6,7 +6,7 @@ weight: 60
 keywords: "Get Chart Second Category Axis, Aspose.Cells Cloud API, Excel chart axis, REST API, second-category axis, Aspose.Cells"
 description: "Get the second-category axis of an Excel chart via Aspose.Cells Cloud REST API's GetChartSecondCategoryAxis endpoint"
 ArticleTitle: "Get Chart Second Category Axis – Aspose.Cells Cloud API"
-linktitle: "Get Second Category Axis"
+linkTitle: "Get Second Category Axis"
 ---
 
 The **GetChartSecondCategoryAxis** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/charts/{chartIndex}/secondcategoryaxis`) retrieves the second category axis of a chart in a spreadsheet via Aspose.Cells Cloud, enabling developers to programmatically access axis properties—such as scale, formatting, and title—without modifying the source file, supporting tasks like dynamic chart analysis and reporting across .NET, Java, Python, and other supported SDKs.

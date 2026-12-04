@@ -1,7 +1,7 @@
 ---
 title: "How to update range content from an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Update"
+linkTitle: "Update"
 type: docs
 url: /ranges/update/
 keywords: "Excel, range update, Aspose.Cells Cloud, REST API, spreadsheet, range style, range values, row height, column width"

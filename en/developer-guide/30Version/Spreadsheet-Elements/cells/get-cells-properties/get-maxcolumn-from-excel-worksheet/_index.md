@@ -5,10 +5,7 @@ url: /get-maxcolumn-from-excel-worksheet/
 weight: 60
 keywords: "Aspose.Cells API, maxcolumn, Excel worksheet, REST API, SDK"
 description: "Get the maximum column index in an Excel worksheet using Aspose.Cells Cloud REST API with cURL or SDKs"
-date: 2023-11-15
-draft: false
-canonical: https://docs.aspose.com/cells-cloud/get-maxcolumn-from-excel-worksheet/
-linktitle: "Get MaxColumn"
+linkTitle: "Get MaxColumn"
 ArticleTitle: "Get Max Column Index from Excel Worksheet using Aspose.Cells Cloud API"
 ---
 

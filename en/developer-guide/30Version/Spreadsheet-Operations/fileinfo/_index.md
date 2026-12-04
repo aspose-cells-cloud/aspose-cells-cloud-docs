@@ -1,7 +1,7 @@
 ---
 title: "File Info"
 second_title: "Developer Guide"
-linktitle: "File Info"
+linkTitle: "File Info"
 type: docs
 url: /file-info/
 keywords: "File, Info, Excel, Aspose.Cells, Cloud API, Metadata, Base64"

@@ -2,7 +2,7 @@
 title: "Convert an Excel File to Different Formats"
 ArticleTitle: "Convert an Excel File to Different Formats"
 second_title: "Developer Guide"
-linktitle: "Convert Excel"
+linkTitle: "Convert Excel"
 type: docs
 url: /convert-an-excel-file-to-different-formats/
 aliases:

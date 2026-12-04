@@ -1,7 +1,7 @@
 ---
 title: "Add a Filter in an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Add filter"
+linkTitle: "Add filter"
 type: docs
 url: /autofilter/add-filter/
 aliases: [/add-a-filter-for-a-filter-column/]

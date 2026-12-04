@@ -1,12 +1,10 @@
 ---
 title: Rename Worksheet in Excel – Aspose.Cells Cloud API
-linktitle: Rename Worksheet
+linkTitle: Rename Worksheet
 type: docs
 url: /rename-worksheet-in-spreadsheet/
 keywords: "rename worksheet, Aspose.Cells Cloud, Excel API, spreadsheet SDK, REST API"
 description: "Rename Excel worksheets programmatically using Aspose.Cells Cloud API. Includes cURL, C#, Java, Python, and SDK examples. Supports password-protected files, regional settings, and cloud storage integration."
-date: 2023-11-15
-lastmod: 2024-05-22
 weight: 100
 ArticleTitle: "Rename Worksheet in Excel with Aspose.Cells Cloud API"
 ---
@@ -80,7 +78,7 @@ curl -X PUT "https://api.aspose.cloud/v4.0/cells/spreadsheet/rename/worksheet?so
      -F "Spreadsheet=@myWorkbook.xlsx"
 ```
 
-> **Tip:** Replace `{access_token}` with your valid JWT token. Learn more about [authentication](/authentication/).
+> **Tip:** Replace `{access_token}` with your valid JWT token. Learn more about [authentication](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/).
 
 ## Use Cases
 
@@ -98,9 +96,9 @@ Localize worksheet names based on user locale (e.g., `数据` for Chinese, `Donn
 
 ## Why Use Aspose.Cells Cloud API?
 
-- **Official SDKs**: Full support for C#, Java, PHP, Ruby, Node.js, Python, Perl, and Go ([SDK Overview](/sdks/)).
+- **Official SDKs**: Full support for C#, Java, PHP, Ruby, Node.js, Python, Perl, and Go ([SDK Overview](/cells/available-sdks/)).
 - **No Server Maintenance**: Fully managed cloud service—no infrastructure to host or update.
-- **Secure & Compliant**: JWT-based authentication ([learn more](/authentication/)) and GDPR-ready data handling.
+- **Secure & Compliant**: JWT-based authentication ([learn more](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/)) and GDPR-ready data handling.
 - **Cost-Efficient**: Pay-per-use pricing—no upfront licensing fees.
 
 ## How to Use the Rename Worksheet in Spreadsheet API with SDKs?

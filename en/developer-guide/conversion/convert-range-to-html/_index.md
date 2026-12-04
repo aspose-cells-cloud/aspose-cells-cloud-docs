@@ -1,11 +1,10 @@
 ---
 title: "Aspose.Cells Cloud – Convert Excel Range to HTML"
-secondtitle: "Developer Guide"
-linktitle: "Convert range to html"
+second_title: "Developer Guide"
+linkTitle: "Convert range to html"
 type: docs
 url: /convert-range-to-html/
 description: "Convert Excel ranges (e.g., A1:C10) to HTML via Aspose.Cells Cloud REST API—no local Excel needed. Includes cURL, SDK, and auth examples."
-summary: "Quickly convert Excel ranges (e.g., A1:C10) to HTML via Aspose.Cells Cloud REST API—no local Excel needed. Includes cURL, SDK, and auth examples."
 weight: 100
 ArticleTitle: "Aspose.Cells Cloud: Convert Excel Range to HTML via REST API"
 keywords: "Aspose.Cells Cloud, convert Excel range to HTML, range to HTML API, Excel conversion, cloud-based Excel conversion, A1:C10 to HTML, REST API conversion, JWT authentication, cURL example, SDK conversion"

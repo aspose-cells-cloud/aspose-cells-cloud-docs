@@ -1,11 +1,8 @@
 ---
 title: "Add Worksheet to Excel Workbook — Aspose.Cells Cloud API"
 description: "Add Excel worksheet, chart, or macro sheet via Aspose.Cells Cloud API with type, name, and position control"
-date: 2024-05-10
-lastmod: 2024-06-15
-draft: false
 url: /add-worksheet-to-spreadsheet/
-linktitle: "Add Worksheet to Spreadsheet"
+linkTitle: "Add Worksheet to Spreadsheet"
 type: docs
 keywords: "add worksheet to excel, excel api, aspose.cells cloud, insert sheet, spreadsheet automation, chart sheet, macro sheet, REST API"
 weight: 100

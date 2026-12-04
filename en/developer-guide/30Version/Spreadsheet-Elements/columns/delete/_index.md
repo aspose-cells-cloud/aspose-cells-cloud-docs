@@ -1,7 +1,7 @@
 ---
 title: "Delete Columns from Excel via Aspose.Cells Cloud API"
 description: "Delete Excel columns via Aspose.Cells Cloud REST API using cURL or SDKs with optional reference updates."
-linktitle: "Delete Columns"
+linkTitle: "Delete Columns"
 type: docs
 url: /columns/delete/
 aliases:
@@ -108,7 +108,7 @@ The response body follows the generic **`CellsCloudResponse`** model.
 | ---------- | --------------------------------------- | ----------------------------------------------------------------------------------------- |
 | **400**    | `totalColumns` ≤ 0 or negative          | Ensure `totalColumns` is ≥ 1 and `startColumn + totalColumns ≤ worksheet column count`.   |
 | **400**    | Non-numeric `columnIndex`/`startColumn` | Use zero‑based integer indices only.                                                      |
-| **404**    | Workbook file missing                   | Upload the file first via [`PutCreate`](/cells/upload/) or verify `folder`/`storageName`. |
+| **404**    | Workbook file missing                   | Upload the file first via [`PutCreate`](/cells/upload-file/) or verify `folder`/`storageName`. |
 | **404**    | Worksheet name misspelled               | Confirm case-sensitive worksheet name (e.g., `Sheet1`, not `sheet1`).                     |
 | **413**    | Request payload too large               | Reduce batch size or split deletion into multiple requests.                               |
 

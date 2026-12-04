@@ -2,9 +2,9 @@
 title: "Get Worksheets With Local Spreadsheet"
 ArticleTitle: "Get Worksheets With Local Spreadsheet – Aspose.Cells Cloud"
 second_title: "Developer Guide"
-linktitle: "Get Worksheets"
+linkTitle: "Get Worksheets"
 type: docs
-url: /spreadsheet/worksheets
+url: /get-worksheets-with-local-spreadsheet/
 aliases: []
 keywords: "Aspose.Cells, Worksheets, Local Spreadsheet, API"
 description: "Fetches a complete list of worksheets from the currently active local spreadsheet."

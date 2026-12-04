@@ -1,10 +1,9 @@
 ---
 title: "Aspose.Cells Cloud Supported Platforms"
 ArticleTitle: "Aspose.Cells Cloud Supported Platforms: Windows, Linux, and macOS"
-LinkTitle: "Supported Platforms"
+linkTitle: "Supported Platforms"
 type: docs
 url: /supported-platforms/
-date: 2024-05-15
 description: "Aspose.Cells Cloud REST API works across Windows, Linux, and macOS. Use our .NET, Java, Python, Ruby, Go, Node.js SDKs or Docker images to process Excel, PDF, CSV files in any environment."
 weight: 50
 keywords:
@@ -36,19 +35,19 @@ The service supports the latest long‑term supported (LTS) versions of major op
 
 SDKs are available for the following languages, each bundled with comprehensive code samples and documentation:
 
-- [.NET](/sdk/)
-- [Java](/sdk/)
-- [Python](/sdk/)
-- [PHP](/sdk/)
-- [Ruby](/sdk/)
-- [Go](/sdk/)
-- [Node.js](/sdk/)
+- [.NET](/cells/available-sdks/)
+- [Java](/cells/available-sdks/)
+- [Python](/cells/available-sdks/)
+- [PHP](/cells/available-sdks/)
+- [Ruby](/cells/available-sdks/)
+- [Go](/cells/available-sdks/)
+- [Node.js](/cells/available-sdks/)
 
 All SDKs follow REST API specifications and are actively maintained to ensure compatibility with the latest Aspose.Cells Cloud features.
 
 ## Docker Images
 
-Docker images are provided to simplify deployment in containerized environments, enabling you to run the API locally or in the cloud with minimal configuration. See the [Docker deployment guide](/docker-deployment/) for setup instructions and best practices.
+Docker images are provided to simplify deployment in containerized environments, enabling you to run the API locally or in the cloud with minimal configuration. See the [Docker deployment guide](/cells/docker-developer-guide/) for setup instructions and best practices.
 
 ## Cross‑Platform Compatibility Notes
 

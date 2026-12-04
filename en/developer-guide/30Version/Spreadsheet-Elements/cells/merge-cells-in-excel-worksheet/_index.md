@@ -1,19 +1,15 @@
 ---
 title: "How to Merge Cells in an Excel Worksheet – Aspose.Cells Cloud API (v3.0)"
-date: 2024-03-15T10:00:00Z
-lastmod: 2024-05-20T14:30:00Z
-draft: false
-tags: ["excel", "cells-merge", "rest-api", "cloud", "aspose.cells", "worksheet"]
-categories: ["aspose.cells-cloud", "tutorials"]
 description: "Step-by-step guide to merge cells in Excel worksheets using Aspose.Cells Cloud REST API, with cURL and SDK examples (C#, Java, Python, Node.js, PHP, Ruby, Perl, Go)."
 keywords: "merge cells, Excel, Aspose.Cells Cloud, REST API, v3.0, worksheet merge, cURL, SDK"
-canonical: "https://docs.aspose.cloud/cells/merge-cells-in-excel-worksheet/"
 weight: 110
+url: /merge-cells-in-excel-worksheet/
+type: docs
 ---
 
 The **PostWorksheetMerge** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/merge`) enables developers to merge a rectangular block of cells into a single cell spanning specified rows and columns in an Excel worksheet via Aspose.Cells Cloud, supporting tasks like formatting reports and dashboards by combining multiple cells into one unified, larger cell.
 
-> **Note**: This guide applies to Aspose.Cells Cloud API v3.0 (released March 2024). For v2.0, see [Legacy Merge Documentation](/docs/cells/merge-cells-v2/).
+> **Note**: This guide applies to Aspose.Cells Cloud API v3.0 (released March 2024). For v2.0, see [Legacy Merge Documentation](/cells/merge-cells-in-excel-worksheet/).
 
 ## The Post Worksheet Merge Web API
 
@@ -23,7 +19,7 @@ POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/mer
 
 ### Security and Authentication
 
-The Aspose.Cells Cloud APIs use [JWT token-based authentication](/docs/total/getting-started/authentication/). Ensure your requests include a valid `Authorization: Bearer <token>` header.
+The Aspose.Cells Cloud APIs use [JWT token-based authentication](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/). Ensure your requests include a valid `Authorization: Bearer <token>` header.
 
 ### Request Parameters
 

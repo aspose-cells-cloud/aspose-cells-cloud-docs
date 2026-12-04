@@ -1,6 +1,6 @@
 ---
 title: "Delete File"
-linktitle: "Delete File"
+linkTitle: "Delete File"
 type: docs
 url: /delete-file/
 description: "Delete an Excel file from Aspose.Cells Cloud storage using the REST API. Includes endpoint, path/query parameters, authentication, HTTP status codes, and cURL/SDK examples."
@@ -114,9 +114,9 @@ await cells_api.delete_file("Example.xlsx", storage_name="MyStorage")
 ### Related Operations
 
 - [Upload File](/upload-file/)
-- [List Files](/list-files/)
+- [List Files](/cells/get-files-list/)
 - [Download File](/download-file/)
-- [Storage API Overview](/storage-api/)
+- [Storage API Overview](/cells/files-and-storage/)
 
 ## How to Use the Delete File API with SDKs?
 

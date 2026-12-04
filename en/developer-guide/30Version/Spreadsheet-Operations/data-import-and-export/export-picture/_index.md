@@ -1,7 +1,7 @@
 ---
 title: "Export Picture"
 second_title: "Developer Guide"
-linktitle: "Picture"
+linkTitle: "Picture"
 type: docs
 url: /export-excel-picture-to-different-formats/
 aliases: [/export/excel-picture-to-different-formats/]

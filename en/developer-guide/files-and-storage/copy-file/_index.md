@@ -1,8 +1,8 @@
 ---
 title: "Aspose.Cells Cloud CopyFile API - Secure Excel File Duplication in the Cloud"
 second_title: "Documentation"
-articleTitle: "Cloud-based Excel File Management – CopyFile API for Batch File Operations"
-linktitle: "CopyFile"
+ArticleTitle: "Cloud-based Excel File Management – CopyFile API for Batch File Operations"
+linkTitle: "CopyFile"
 type: docs
 url: /copy-file/
 keywords: "Aspose.Cells, CopyFile API, Excel file copy, Cloud storage, REST API, duplicate Excel file"

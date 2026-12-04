@@ -6,7 +6,7 @@ weight: 160
 keywords: "Aspose.Cells, Chart, Second Category Axis, REST API, Update Chart, Excel, Cloud API"
 description: "Learn how to update the second category axis of a chart in an Excel worksheet using the Aspose.Cells Cloud REST API."
 ArticleTitle: "Update Chart Second Category Axis – Aspose.Cells Cloud API"
-linktitle: "Update Second Category Axis"
+linkTitle: "Update Second Category Axis"
 ---
 
 The **PostChartSecondCategoryAxis** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/charts/{chartIndex}/secondcategoryaxis`) updates the second category axis of a chart in Aspose.Cells Cloud, enabling precise control over axis formatting and scale by sending an axis configuration object in the request body.

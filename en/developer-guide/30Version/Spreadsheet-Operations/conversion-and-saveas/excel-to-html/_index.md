@@ -1,14 +1,9 @@
 ---
 title: Convert Excel to HTML
 description: Convert an Excel workbook (XLSX, XLS, CSV, etc.) to HTML using Aspose.Cells Cloud API v3.0. Includes cURL examples, SDK support for 8+ languages, and comprehensive error handling.
-date: 2024-10-01
-lastmod: 2026-03-20
-draft: false
-tags: ["excel", "html", "conversion", "api"]
-categories: ["cells", "conversion"]
 weight: 100
-canonical: https://docs.aspose.cloud/cells/convert-excel-file-to-html-file/
-robots: index,follow
+url: /excel-to-html/
+type: docs
 ---
 
 Aspose.Cells Cloud provides a robust REST endpoint that converts Excel workbooks (XLS, XLSX, CSV, etc.) into HTML documents. The operation returns a **FileInfo** object containing the generated HTML file (name, size, and Base64‑encoded content).

@@ -1,7 +1,7 @@
 ---
 title: "Add a custom criterion in an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Add custom filter"
+linkTitle: "Add custom filter"
 type: docs
 url: /autofilter/add-custom-filter/
 aliases:

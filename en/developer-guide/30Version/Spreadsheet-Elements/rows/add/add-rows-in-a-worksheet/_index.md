@@ -2,7 +2,7 @@
 title: "Add multiple rows to an Excel worksheet"
 ArticleTitle: "Add multiple rows to an Excel worksheet using Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Rows"
+linkTitle: "Rows"
 type: docs
 url: /rows/add/rows/
 keywords: "Aspose.Cells Cloud, insert rows, Excel worksheet, REST API, SDK, add multiple rows"

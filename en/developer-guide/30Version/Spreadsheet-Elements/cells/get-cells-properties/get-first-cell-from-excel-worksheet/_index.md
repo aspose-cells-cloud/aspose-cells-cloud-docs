@@ -6,7 +6,7 @@ weight: 100
 keywords: "Aspose.Cells Cloud, Excel, REST API, Get First Cell, Worksheet, A1, API v3"
 description: "Get first cell (A1) from Excel worksheet using Aspose.Cells Cloud REST API v3.0 with cURL or SDKs"
 ArticleTitle: "Get First Cell (A1) from an Excel Worksheet using Aspose.Cells Cloud API"
-linktitle: "Get First Cell (A1)"
+linkTitle: "Get First Cell (A1)"
 ---
 
 The **GetWorksheetCell** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/{cellOrMethodName}`) enables developers to retrieve cell data from a specific Excel worksheet by specifying either a cell reference (e.g., "A1") or a method name such as `firstcell` to fetch the first cell in the worksheet, supporting programmatic access to spreadsheet content via Aspose.Cells Cloud.

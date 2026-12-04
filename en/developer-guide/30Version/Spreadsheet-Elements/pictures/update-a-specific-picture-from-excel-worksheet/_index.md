@@ -1,7 +1,7 @@
 ---
 title: "Update picture in an Excel file"
 second_title: "Developer Guide"
-linktitle: "Update"
+linkTitle: "Update"
 type: docs
 url: /pictures/update/
 aliases: [/update-a-specific-picture-from-excel-workshee/]

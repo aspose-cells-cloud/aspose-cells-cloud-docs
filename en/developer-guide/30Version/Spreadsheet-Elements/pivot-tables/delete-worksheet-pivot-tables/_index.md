@@ -1,7 +1,7 @@
 ---
 title: "Delete All Pivot Tables in Excel Using Aspose.Cells Cloud REST API"
 second_title: "Aspose.Cells Cloud Document"
-linktitle: Clear
+linkTitle: Clear
 type: docs
 url: /pivot-tables/clear/
 aliases: [/delete-worksheet-pivot-tables/]
@@ -12,8 +12,6 @@ keywords:
   - "delete"
   - "REST API"
   - "Excel"
-date: 2024-06-15
-api_version: "v3.0"
 weight: 100
 ArticleTitle: "Delete All Pivot Tables in Excel Worksheet via Aspose.Cells Cloud REST API"
 ---

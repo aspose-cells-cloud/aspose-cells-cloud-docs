@@ -1,7 +1,7 @@
 ---
 title: "Working with Autofit on an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Autofit"
+linkTitle: "Autofit"
 type: docs
 url: /worksheets/autofit/
 aliases: [/autofit-rows-and-columns-of-worksheet/]

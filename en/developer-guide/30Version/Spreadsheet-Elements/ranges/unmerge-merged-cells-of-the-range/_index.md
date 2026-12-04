@@ -1,7 +1,7 @@
 ---
 title: "Unmerge Cells in a Range"
 second_title: "Developer Guide"
-linktitle: "Unmerge"
+linkTitle: "Unmerge"
 type: docs
 url: /ranges/unmerge/
 aliases: [/unmerge-merged-cells-of-the-range/]

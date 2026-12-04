@@ -1,13 +1,10 @@
 ---
 title: "Lock Excel Files"
-secondtitle: "Protect Workbooks"
-linktitle: "Lock Excel files"
+second_title: "Protect Workbooks"
+linkTitle: "Lock Excel files"
 type: docs
 url: /lock-excel-files/
 aliases: [/lock/, /lock/without-storage/]
-date: 2024-03-15
-last_updated: 2024-03-15
-h1: "Lock Excel Files"
 description: "Lock Excel workbooks programmatically with Aspose.Cells Cloud REST API v3.0 using password protection via cURL or SDKs."
 keywords: "lock Excel, protect workbook, Excel security, Aspose.Cells Cloud, REST API, v3.0, workbook encryption"
 weight: 70

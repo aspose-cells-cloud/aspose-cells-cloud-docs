@@ -1,7 +1,7 @@
 ---
 title: "Aspose.Cells Cloud API – Get Picture from Worksheet"
 second_title: "Developer Guide"
-linktitle: "Get"
+linkTitle: "Get"
 type: docs
 url: /pictures/get/
 aliases: [/convert-picture-to-image/]

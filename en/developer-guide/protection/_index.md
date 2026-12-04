@@ -2,8 +2,7 @@
 title: "Protect Excel Workbooks with Passwords"
 second_title: "Comprehensive Developer Guide"
 ArticleTitle: "Spreadsheet Protection – Set Open Password and Modify Password"
-linktitle: "Protection"
-date: 2024-03-15
+linkTitle: "Protection"
 type: docs
 url: /protection/
 keywords: "Aspose.Cells, Cloud, API, Spreadsheet, Protection, Open Password, Read-Write Password, Excel"

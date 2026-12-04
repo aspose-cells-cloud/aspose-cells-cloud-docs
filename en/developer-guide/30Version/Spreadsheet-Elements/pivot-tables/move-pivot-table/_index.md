@@ -1,7 +1,7 @@
 ---
 title: "Move a Pivot Table in an Excel File"
 second_title: "Developer Guide"
-linktitle: Move
+linkTitle: Move
 type: docs
 url: /pivot-tables/move/
 aliases: [/move-pivot-table/]

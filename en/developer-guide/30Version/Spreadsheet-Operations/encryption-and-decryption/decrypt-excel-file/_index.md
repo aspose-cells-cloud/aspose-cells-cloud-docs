@@ -1,7 +1,7 @@
 ---
 title: "Decrypt an Excel Workbook"
 second_title: "Developer Guide"
-linktitle: "Decrypt an Excel file"
+linkTitle: "Decrypt an Excel file"
 type: docs
 url: /excel-file-decrypt/
 aliases: [/decrypt-excel-workbooks/, /workbook/decrypt/]

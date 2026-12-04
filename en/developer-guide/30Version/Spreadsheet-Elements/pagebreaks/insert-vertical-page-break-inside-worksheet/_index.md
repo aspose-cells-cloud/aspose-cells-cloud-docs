@@ -1,7 +1,7 @@
 ---
 title: "Add a Vertical Page Break"
 second_title: "Developer Guide"
-linktitle: "Add a Vertical Page Break"
+linkTitle: "Add a Vertical Page Break"
 type: docs
 url: /page-breaks/add-vertical-page-break/
 aliases: [/insert-vertical-page-break-inside-worksheet/]

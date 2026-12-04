@@ -7,7 +7,7 @@ keywords: "SmartMarker task, Aspose.Cells Cloud, REST API, Excel, spreadsheet au
 description: "Use the SmartMarker task in Aspose.Cells Cloud API to merge XML/JSON data into Excel templates via REST calls or SDKs."
 weight: 60
 ArticleTitle: "Working with SmartMarker Task in Aspose.Cells Cloud API"
-linktitle: "SmartMarker Task"
+linkTitle: "SmartMarker Task"
 ---
 The **PostRunTask** API (`POST https://api.aspose.cloud/v3.0/cells/task/runtask`) in Aspose.Cells Cloud executes data-driven tasks such as SmartMarker processing, where XML or JSON data is merged into placeholders in an Excel template to generate a populated workbook; it accepts a required `TaskData` object in the request body and returns the resulting workbook as a binary stream.
 

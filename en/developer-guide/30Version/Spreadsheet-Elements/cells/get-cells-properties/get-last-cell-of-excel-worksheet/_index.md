@@ -6,9 +6,7 @@ weight: 30
 keywords: "Aspose.Cells Cloud, Excel API, endcell, last cell, worksheet API, REST API v4.0, spreadsheet cloud"
 description: "Get the endcell (last used cell) of an Excel worksheet via Aspose.Cells Cloud REST API v4.0, with cURL and SDK examples."
 ArticleTitle: "Get Last Cell of Excel Worksheet – Aspose.Cells Cloud API v4.0"
-date: 2023-10-17
-lastmod: 2024-02-15
-linktitle: "Get Last Cell"
+linkTitle: "Get Last Cell"
 ---
 
 The **GetWorksheetCell** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/{cellOrMethodName}`) enables developers to retrieve cell data from an Excel worksheet by specifying either a cell reference (e.g., "A1") or a method name such as `firstcell` or `endcell`, allowing precise access to spreadsheet elements without manual parsing; Aspose.Cells Cloud supports this operation via REST and offers SDKs for .NET, Java, Go, Node.js, Python, and other languages.

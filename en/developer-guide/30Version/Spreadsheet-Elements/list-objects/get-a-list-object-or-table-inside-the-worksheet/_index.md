@@ -1,7 +1,5 @@
 ---
 title: "Retrieve List Object from Worksheet"
-date: 2024-03-15T00:00:00Z
-lastmod: 2024-03-15T00:00:00Z
 description: "Learn how to retrieve a ListObject (Excel table) from a worksheet using the Aspose.Cells Cloud REST API, including cURL examples, SDK samples (C#, Java, Python, PHP, Ruby, Go, Node.js), and comprehensive error handling."
 keywords:
   - Aspose.Cells
@@ -12,12 +10,13 @@ keywords:
   - Get Table
   - Excel Cloud
   - API Documentation
-linktitle: "Get"
+linkTitle: "Get"
 type: docs
 weight: 9
 aliases:
   - /get-a-list-object-or-table-inside-the-worksheet/
   - /tables/get/
+url: /get-a-list-object-or-table-inside-the-worksheet/
 ---
 
 The **GetWorksheetListObject** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/listobjects/{listobjectindex}`) retrieves the metadata of a specific list object (table) from a named worksheet in an Excel workbook by its zero-based index, supporting optional export to formats such as PDF, CSV, or JSON via the `format` query parameter.
@@ -212,7 +211,7 @@ curl -v "https://api.aspose.cloud/v3.0/cells/Book1.xlsx/worksheets/Sheet1/listob
   -H "Authorization: Bearer <your_jwt_token>"
 ```
 
-> **Note**: Replace `<your_jwt_token>` with a valid JWT obtained from the [Authentication endpoint](/authentication/).
+> **Note**: Replace `<your_jwt_token>` with a valid JWT obtained from the [Authentication endpoint](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/).
 
 ### Use Aspose.Cells Cloud SDKs
 

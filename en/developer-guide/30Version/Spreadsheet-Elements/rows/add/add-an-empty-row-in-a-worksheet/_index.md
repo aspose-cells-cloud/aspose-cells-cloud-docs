@@ -2,7 +2,7 @@
 title: "Add an empty row on an Excel worksheet"
 ArticleTitle: "Add an empty row to an Excel worksheet using Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Row"
+linkTitle: "Row"
 type: docs
 url: /rows/add/row/
 aliases: [/add-an-empty-row-in-a-worksheet/]

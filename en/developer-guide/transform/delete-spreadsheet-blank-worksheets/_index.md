@@ -1,7 +1,7 @@
 ---
 url: /delete-spreadsheet-blank-worksheets/
 title: Delete Blank Worksheets in Excel Workbooks with Aspose.Cells Cloud API
-linktitle: Delete Blank Worksheets
+linkTitle: Delete Blank Worksheets
 type: docs
 description: "Delete blank worksheets from Excel workbooks using Aspose.Cells Cloud API v4.0 PUT /remove/blank-worksheets endpoint"
 keywords: "Aspose.Cells Cloud, delete blank worksheets, Excel API, workbook cleanup, spreadsheet optimization, remove empty sheets"

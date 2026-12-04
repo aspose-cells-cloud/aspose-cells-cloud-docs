@@ -2,7 +2,7 @@
 title: "Aspose.Cells Cloud Docker Image Download"
 second_title: "Document"
 ArticleTitle: "Aspose.Cells Cloud Docker Image Download"
-linktitle: "Image Download"
+linkTitle: "Image Download"
 type: docs
 url: /docker/downloads/
 description: "Download Aspose.Cells Cloud Docker images for Windows Server 2016/2019 and Linux to run the REST API locally."

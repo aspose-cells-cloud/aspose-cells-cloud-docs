@@ -1,7 +1,7 @@
 ---
 url: /remove-characters-by-position/
 title: Remove Characters by Position in Excel – Aspose.Cells Cloud API v4
-linktitle: Remove Characters by Position
+linkTitle: Remove Characters by Position
 type: docs
 description: "Use Aspose.Cells Cloud Web API to precisely delete characters from Excel cells by position — first/last N characters, before/after markers, or between delimiters. Includes SDK examples in 8 languages."
 keywords:

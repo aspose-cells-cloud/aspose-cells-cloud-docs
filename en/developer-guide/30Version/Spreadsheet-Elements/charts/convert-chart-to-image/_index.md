@@ -3,13 +3,10 @@ title: "Convert Excel Chart to Image – Aspose.Cells Cloud REST API"
 type: docs
 url: /charts/to-image/
 aliases: [/convert-charts-to-image/]
-date: 2024-03-15
-lastmod: 2024-03-15
-canonical_url: /charts/to-image/
 description: "Convert Excel charts to PNG, SVG, JPEG, BMP, TIFF, GIF, or EMF via Aspose.Cells Cloud REST API with JWT authentication"
 keywords: "Aspose.Cells Cloud, Excel chart to image, convert chart to PNG, chart to JPEG, REST API, image export, EMF, SVG"
 weight: 50
-linktitle: "Convert Chart to Image"
+linkTitle: "Convert Chart to Image"
 ArticleTitle: "Convert Excel Chart to Image with Aspose.Cells Cloud REST API"
 ---
 
@@ -31,7 +28,7 @@ All requests must include a valid JWT access token in the `Authorization` header
 Authorization: Bearer <your_jwt_token>
 ```
 
-To obtain a token, follow our [JWT Authentication Guide](/total/quick-start/rest-api-overview/authenticating-api-requests/).
+To obtain a token, follow our [JWT Authentication Guide](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/).
 
 ### Request Parameters
 

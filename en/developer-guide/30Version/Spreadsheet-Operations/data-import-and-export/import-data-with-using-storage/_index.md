@@ -1,20 +1,6 @@
 ---
 title: "Import Data Using Storage"
 description: "Import structured data (JSON, CSV, IntArray, etc.) into Excel worksheets via Aspose.Cells Cloud REST API. Includes authentication, request examples, HTTP status codes, and SDK usage."
-date: 2024-02-28T10:30:00Z
-lastmod: 2024-04-27T14:15:00Z
-draft: false
-tags:
-  - excel
-  - cloud
-  - import
-  - rest-api
-  - json
-  - csv
-  - data-import
-categories:
-  - cells
-  - api
 weight: 100
 aliases:
   - /import-data-into-excel-worksheet/
@@ -22,7 +8,9 @@ aliases:
   - /import-data-in-excel-worksheet/
   - /import-data/
   - /import/with-using-storage/
-linktitle: "Import data with storage"
+linkTitle: "Import data with storage"
+url: /import-data-with-using-storage/
+type: docs
 ---
 
 The **PostImportData** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/importdata`) enables you to import structured data—such as CSV, JSON, arrays, or images—directly into an Excel file stored in cloud storage, supporting workflows that avoid local file handling. Aspose.Cells Cloud provides this REST API operation with parameters like `importOption`, `folder`, and `storageName` to control how and where data is inserted, making it suitable for scalable, server-side automation across multiple programming languages via official SDKs.
@@ -108,7 +96,7 @@ The `importOption` body parameter requires the following common fields (specific
 | `IsInsert`             | boolean | No       | Whether to insert new rows/columns (`true`) or overwrite existing data (`false`). |
 | `Data`                 | array   | Yes      | Data to import (e.g., `[1, 2, 4]`, `[["A1","B1"], ["A2","B2"]]`).                 |
 
-For detailed parameter definitions, see the [Import Data Option Reference](/cells/import/#import-data-option-parameter).
+For detailed parameter definitions, see the [Import Data Option Reference](/cells/import-data-into-spreadsheet/).
 
 ## Example: Import Integer Array
 
@@ -204,6 +192,6 @@ try {
 ## Related Topics
 
 - [Authentication Guide](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/)
-- [Export Excel to PDF](/cells/export/)
-- [Working with Cloud Storage](/storage/)
+- [Export Excel to PDF](/cells/export-excel-to-different-formats/)
+- [Working with Cloud Storage](/cells/files-and-storage/)
 

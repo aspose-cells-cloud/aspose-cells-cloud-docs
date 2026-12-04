@@ -7,7 +7,7 @@ weight: 160
 keywords: Excel, Aspose.Cells, REST API, Chart Title, Update, Cloud SDK
 description: Learn how to update a chart title in an Excel worksheet using Aspose.Cells Cloud REST API, cURL, and various SDKs.
 ArticleTitle: "Update Chart Title in Excel Worksheet – Aspose.Cells Cloud Documentation"
-linktitle: "Update Chart Title"
+linkTitle: "Update Chart Title"
 ---
 
 The **PostWorksheetChartTitle** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/charts/{chartIndex}/title`) enables updating the title of a specific chart in an Excel worksheet using Aspose.Cells Cloud, requiring the file name, worksheet name, chart index, and a title object in the request body; this REST endpoint supports programmatic chart title management, allowing developers to modify chart titles dynamically without manual Excel interaction.

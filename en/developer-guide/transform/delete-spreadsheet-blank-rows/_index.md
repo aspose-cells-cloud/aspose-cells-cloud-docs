@@ -1,8 +1,8 @@
 ---
 title: "Delete Blank Rows in Excel | Aspose.Cells Cloud API"
-secondtitle: "Document"
+second_title: "Document"
 ArticleTitle: "How to Delete All Blank/Empty Rows in Excel – Complete Data Cleanup Guide"
-linktitle: "Delete Blank Rows"
+linkTitle: "Delete Blank Rows"
 type: docs
 url: /delete-spreadsheet-blank-rows/
 keywords: ["Aspose.Cells", "Excel API", "delete blank rows"]

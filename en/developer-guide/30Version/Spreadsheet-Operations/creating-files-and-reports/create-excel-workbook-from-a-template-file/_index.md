@@ -1,7 +1,7 @@
 ---
 title: "How to Create an Excel Workbook with a Template File"
 second_title: "Developer Guide"
-linktitle: "Template File"
+linkTitle: "Template File"
 type: docs
 url: /create-an-excel-file-with-template-file/
 aliases:

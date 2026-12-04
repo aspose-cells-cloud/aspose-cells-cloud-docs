@@ -1,7 +1,7 @@
 ---
 title: "Add an Empty Column to an Excel Worksheet - Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Add"
+linkTitle: "Add"
 type: docs
 url: /columns/add/
 aliases:

@@ -2,9 +2,9 @@
 title: "Get Spreadsheet Structure"
 ArticleTitle: "GetSpreadsheetStructure – Aspose.Cells Cloud"
 second_title: "Developer Guide"
-linktitle: "Get Spreadsheet Structure"
+linkTitle: "Get Spreadsheet Structure"
 type: docs
-url: /spreadsheet/structure
+url: /get-spreadsheet-structure/
 aliases: []
 keywords: "Aspose.Cells, Spreadsheet Structure, API"
 description: "Get Excel workbook structure as JSON via Aspose.Cells Cloud API: worksheets, tables, charts, metadata"

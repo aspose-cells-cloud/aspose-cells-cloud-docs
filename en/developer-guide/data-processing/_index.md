@@ -2,7 +2,7 @@
 title: "Aspose.Cells Cloud – Merge, Split & Import Spreadsheet Data"
 second_title: "Developer Guide"
 ArticleTitle: "Spreadsheet Data Processing – Merge, Split & Import"
-linktitle: "Data Processing"
+linkTitle: "Data Processing"
 type: docs
 url: /data-processing/
 keywords: "Aspose.Cells Cloud, spreadsheet data processing, Excel merge, Excel split, CSV import, JSON import, API"

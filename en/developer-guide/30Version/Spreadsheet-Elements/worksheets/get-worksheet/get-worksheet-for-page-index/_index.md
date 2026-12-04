@@ -2,7 +2,7 @@
 title: "Export a Worksheet Page – Aspose.Cells Cloud API Reference"
 ArticleTitle: "Export a Worksheet Page – Aspose.Cells Cloud API Reference"
 second_title: "Developer Guide"
-linktitle: "Page"
+linkTitle: "Page"
 type: docs
 url: /worksheets/page-to-different-formats/
 aliases: [/get-worksheet-for-page-index/]

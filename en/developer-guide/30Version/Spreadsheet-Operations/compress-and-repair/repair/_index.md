@@ -2,7 +2,7 @@
 title: "Repair Excel Files"
 second_title: "Developer Guide"
 type: docs
-linktitle: "Repair Excel Files"
+linkTitle: "Repair Excel Files"
 url: /repair-excel-files/
 keywords: "Aspose Cells, Excel repair API, corrupt XLSX, spreadsheet recovery, cloud API"
 description: "Use Aspose.Cells Cloud REST API to repair corrupted Excel files (XLS, XLSX, XLSM, XLSB, ODS). Upload one or many files, choose output format, and receive repaired files as Base64. No installation required."

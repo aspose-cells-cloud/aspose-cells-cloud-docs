@@ -1,7 +1,7 @@
 ---
 title: "Move a named range with an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Move"
+linkTitle: "Move"
 type: docs
 url: /ranges/move/
 aliases: [/move-a-named-range-with-an-excel-worksheet/]

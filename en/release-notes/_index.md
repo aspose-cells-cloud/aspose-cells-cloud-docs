@@ -1,15 +1,15 @@
 ---
 title: "Release Notes"
 description: "Release notes for Aspose.Cells Cloud (2016–2024) — new features, API updates, bug fixes, and performance improvements for Excel, PDF, and CSV."
-date: 2024-06-15T00:00:00Z
-lastmod: 2024-06-15T00:00:00Z
-draft: false
-tags: ["release-notes", "api", "cloud", "excel"]
-categories: ["documentation"]
 weight: 140
 ArticleTitle: "Aspose.Cells Cloud – Release Notes (2016–2024)"
 keywords: "Aspose.Cells Cloud, release notes, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, API changes, bug fixes, new features, Excel, PDF, CSV"
+url: /release-notes/
+type: docs
 ---
+
+> For releases after 2024, see the [What's New archive](/cells/new-features/).
+
 
 ## 2024
 
@@ -64,5 +64,5 @@ keywords: "Aspose.Cells Cloud, release notes, 2024, 2023, 2022, 2021, 2020, 2019
 
 ## 2021–2016
 
-_For earlier release notes (2016–2021), please see the archived documentation at:_  
-[Aspose.Cells Cloud – Historical Release Notes (2016–2021)](/release-notes/historical/)
+Release notes for 2016–2021 are archived on this page. For releases after
+2024, see the [What's New archive](/cells/new-features/).

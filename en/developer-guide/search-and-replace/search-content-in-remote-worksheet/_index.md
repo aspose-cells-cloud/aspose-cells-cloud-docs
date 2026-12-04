@@ -1,9 +1,11 @@
 ---
 title: "Search Text in Remote Excel Worksheet – Aspose.Cells Cloud API"
-linktitle: "Search Text in Remote Spreadsheet"
+linkTitle: "Search Text in Remote Spreadsheet"
 type: docs
 description: "Find text, numbers, or formulas in a remote Excel worksheet using Aspose.Cells Cloud API. Supports case-insensitive search, password-protected files, and cloud storage integration."
 keywords: "aspose.cells, excel api, text search, remote worksheet, cloud api"
+url: /search-content-in-remote-worksheet/
+weight: 100
 ---
 
 The **SearchContentInRemoteWorksheet** API (`PUT https://api.aspose.cloud/v4.0/cells/{name}/worksheets/{worksheet}/search/content`) enables developers to programmatically search for specified text, numbers, or formulas within a worksheet of an Excel workbook stored in cloud storage using Aspose.Cells Cloud, supporting case-insensitive and whole-word matching options while returning match locations directly in the cloud without requiring local file downloads.

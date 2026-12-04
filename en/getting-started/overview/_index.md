@@ -1,8 +1,8 @@
 ---
 title: "Aspose.Cells Cloud Overview"
-secondtitle: "Document"
+second_title: "Document"
 ArticleTitle: "Aspose.Cells Cloud Overview: A REST-First, Language-Neutral API Service That Turns Excel Operations into Simple HTTPS Calls—No Local Office Installation, No Platform Dependency"
-linktitle: "Overview"
+linkTitle: "Overview"
 type: docs
 url: /overview/
 description: "Aspose.Cells Cloud REST API enables Excel automation in the cloud—convert XLSX to PDF/HTML/ODS, merge/split files, and apply encryption—using SDKs for Python, Java, C#, Node.js, and more. Free trial available."

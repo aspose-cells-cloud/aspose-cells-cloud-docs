@@ -1,7 +1,7 @@
 ---
 title: "Delete Background on an Excel Workbook"
 second_title: "Developer Guide"
-linktitle: "Delete"
+linkTitle: "Delete"
 type: docs
 url: /delete-background-in-excel-file/
 aliases:

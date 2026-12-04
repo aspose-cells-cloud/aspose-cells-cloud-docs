@@ -7,7 +7,7 @@ keywords: "Aspose.Cells Cloud, REST API, Excel, worksheet, cell comment, update 
 description: "Update an Excel worksheet cell comment using Aspose.Cells Cloud REST API with JWT authentication, cURL, or SDK examples."
 weight: 30
 ArticleTitle: "Update Worksheet Cell Comment – Aspose.Cells Cloud API"
-linktitle: "Update Comment"
+linkTitle: "Update Comment"
 ---
 
 The **PostWorksheetComment** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/comments/{cellName}`) updates an existing comment attached to a specific cell in an Excel worksheet using Aspose.Cells Cloud, requiring the workbook name, worksheet name, cell name, and a comment object in the request body.

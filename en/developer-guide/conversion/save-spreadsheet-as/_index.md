@@ -1,14 +1,11 @@
 ---
 title: "Save Spreadsheet as Another Format – Aspose.Cells Cloud API (v4.0)"
 description: "Convert Excel, CSV to PDF, XLSX, HTML via Aspose.Cells Cloud API v4.0 with REST, cURL, and SDK examples"
-summary: "Convert cloud-hosted workbooks to 20+ formats—including PDF, XLSX, CSV, HTML, and ODS—without local processing. Full API reference with authentication, request parameters, error handling, and production-ready SDK examples."
-date: 2024-06-15
 type: docs
 url: /save-spreadsheet-as/
-linktitle: "Save Spreadsheet As"
+linkTitle: "Save Spreadsheet As"
 keywords: "Aspose.Cells Cloud, spreadsheet conversion, save as, API, XLSX to PDF, cloud storage, Excel to PDF, CSV export, cloud conversion, API v4.0"
 weight: 100
-tags: ["conversion", "api", "cloud", "excel", "rest"]
 ArticleTitle: "Save Spreadsheet As PDF, XLSX, CSV, HTML & More with Aspose.Cells Cloud API"
 ---
 

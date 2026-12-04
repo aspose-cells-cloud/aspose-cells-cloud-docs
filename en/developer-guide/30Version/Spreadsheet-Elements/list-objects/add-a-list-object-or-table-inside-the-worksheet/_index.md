@@ -1,7 +1,7 @@
 ---
 title: "Add a List Object (Table) to an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Add"
+linkTitle: "Add"
 type: docs
 url: /list-objects/add/
 aliases: [/add-a-list-object-or-table-inside-the-worksheet/, /tables/add/]

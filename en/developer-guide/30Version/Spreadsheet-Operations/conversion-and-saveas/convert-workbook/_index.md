@@ -1,7 +1,7 @@
 ---
 title: "Convert an Excel File to Different Formats"
 second_title: "Developer Guide"
-linktitle: "Convert Spreadsheet"
+linkTitle: "Convert Spreadsheet"
 type: docs
 url: /convert-a-spread-file-to-different-formats/
 keywords: "Excel conversion, spreadsheet conversion, Aspose.Cells Cloud, REST API, PDF, CSV, JSON, Markdown, file format conversion"

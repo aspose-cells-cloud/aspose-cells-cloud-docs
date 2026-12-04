@@ -1,15 +1,12 @@
 ---
 title: "Calculate Cell Formula in Excel – Aspose.Cells Cloud API"
 description: "Learn how to calculate Excel cell formulas via Aspose.Cells Cloud REST API v3.0. Includes request parameters, cURL examples, SDK code snippets (C#, Java, Python, PHP, Ruby, Node.js, Perl, Go), and calculation options."
-date: 2024-05-10
 type: docs
 url: /calculate-cells-formula/
 weight: 90
 keywords: "Aspose.Cells Cloud, calculate cell formula, Excel API, REST API, formula calculation, cell calculation, Excel cloud API"
-tags: [rest-api, excel, cloud, calculation, sdk]
-categories: [api-reference, calculation]
-articleTitle: "Calculate Cell Formula – Aspose.Cells Cloud API Documentation"
-linktitle: "Calculate Cell Formula"
+ArticleTitle: "Calculate Cell Formula – Aspose.Cells Cloud API Documentation"
+linkTitle: "Calculate Cell Formula"
 ---
 
 The **PostCellCalculate** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/{cellName}/calculate`) enables Aspose.Cells Cloud to compute the formula value of a specific cell within a worksheet, supporting complex formulas, dependent cell resolution, and customizable calculation settings such as error handling, precision, and threading for reliable enterprise-grade results.

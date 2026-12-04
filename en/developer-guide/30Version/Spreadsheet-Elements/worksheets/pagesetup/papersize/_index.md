@@ -1,7 +1,7 @@
 ---
 title: "Aspose.Cells Cloud – Complete List of Paper Size Constants"
 second_title: "Developer Guide"
-linktitle: "Paper Size"
+linkTitle: "Paper Size"
 type: docs
 url: /paper-size/
 keywords: "paper size, Aspose.Cells Cloud, REST API, spreadsheet, A4, Letter, ISO, JIS, PRC"

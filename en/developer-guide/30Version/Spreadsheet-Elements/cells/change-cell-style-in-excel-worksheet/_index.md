@@ -3,7 +3,6 @@ title: "Change Cell Style in Excel Worksheet – Aspose.Cells Cloud API Guide"
 type: docs
 url: /change-cell-style-in-excel-worksheet/
 weight: 30
-api_version: "v3.0"
 keywords:
   - Aspose.Cells
   - Aspose.Cells Cloud
@@ -15,17 +14,7 @@ keywords:
   - cell style update
   - Excel API
 description: "Change Excel cell style using Aspose.Cells Cloud API with cURL or SDKs (C#, Java, Python) and authentication examples"
-tags:
-  - cell-style
-  - excel-api
-  - rest
-  - cloud
-  - aspose.cells
-categories:
-  - cells
-  - api-reference
-article_title: "Change Cell Style in Excel Worksheet – Aspose.Cells Cloud API Guide"
-linktitle: "Update Cell Style"
+linkTitle: "Update Cell Style"
 ArticleTitle: "Update Excel Cell Style with Aspose.Cells Cloud REST API"
 ---
 

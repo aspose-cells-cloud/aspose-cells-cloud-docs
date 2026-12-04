@@ -1,7 +1,7 @@
 ---
 title: "Import String Array into Excel Worksheet – Aspose.Cells Cloud"
 second_title: "Developer Guide"
-linktitle: "Import string array"
+linkTitle: "Import string array"
 type: docs
 url: /import-string-array-into-excel-worksheet/
 aliases:

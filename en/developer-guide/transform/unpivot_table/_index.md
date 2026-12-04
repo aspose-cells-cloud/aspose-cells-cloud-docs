@@ -2,7 +2,7 @@
 title: "Unpivot Table"
 ArticleTitle: "Unpivot Table – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Unpivot Table"
+linkTitle: "Unpivot Table"
 type: docs
 url: /unpivot/table
 aliases: []

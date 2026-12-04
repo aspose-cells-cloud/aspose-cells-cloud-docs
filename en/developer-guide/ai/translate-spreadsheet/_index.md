@@ -1,7 +1,7 @@
 ---
 url: /translate-spreadsheet/
 title: "Aspose.Cells Cloud Web API – Translate Spreadsheet to Target Language"
-linktitle: "Translate Spreadsheet"
+linkTitle: "Translate Spreadsheet"
 type: docs
 description: "Translate Excel files with AI: preserve formulas, charts, and multi-sheet structure using Aspose.Cells Cloud API"
 keywords: "Aspose.Cells Cloud, translate spreadsheet API, AI translation, spreadsheet translation, multi-sheet translation, cloud spreadsheet processing, targetLanguage, neural translation"

@@ -1,7 +1,7 @@
 ---
 title: "Freeze Panes on an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Freeze"
+linkTitle: "Freeze"
 type: docs
 url: /worksheets/panes/freeze/
 aliases: [/freeze-panes-in-excel-worksheet/, /worksheets/freeze-panes/]

@@ -1,7 +1,7 @@
 ---
 title: "Hide columns on an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Hide"
+linkTitle: "Hide"
 type: docs
 url: /columns/hide/
 aliases:

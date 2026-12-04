@@ -1,8 +1,6 @@
 ---
 title: "Aspose.Cells Cloud Supported File Formats"
-date: 2024-05-20T00:00:00Z
-lastmod: 2024-06-15T00:00:00Z
-linktitle: "Supported File Formats"
+linkTitle: "Supported File Formats"
 type: docs
 url: /supported-file-formats/
 description: "Aspose.Cells Cloud supports 30+ formats including XLSX, XLS, CSV, PDF, ODS, JSON, Markdown, and 20+ image types."

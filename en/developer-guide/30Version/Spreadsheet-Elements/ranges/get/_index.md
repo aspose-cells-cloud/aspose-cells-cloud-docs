@@ -1,7 +1,7 @@
 ---
 title: "How to Get Range Content from an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Get"
+linkTitle: "Get"
 type: docs
 url: /ranges/get/
 keywords: "Aspose.Cells, Excel, API, get, range, spreadsheet, REST"

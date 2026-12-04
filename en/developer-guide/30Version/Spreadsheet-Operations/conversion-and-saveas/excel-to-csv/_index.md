@@ -1,9 +1,9 @@
 ---
 title: "Excel to CSV"
 second_title: "Developer Guide"
-linktitle: "Excel to CSV"
+linkTitle: "Excel to CSV"
 type: docs
-url: convert-excel-file-to-CSV-file/
+url: /convert-excel-file-to-csv-file/
 aliases:
   - /convert-excel-file-to-CSV-in-cloud/
   - /convert/excel-to-csv/

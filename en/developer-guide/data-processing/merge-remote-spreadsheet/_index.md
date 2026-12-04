@@ -1,7 +1,7 @@
 ---
 url: /merge-remote-spreadsheet/
 title: "Merge Excel Files in Cloud via Aspose.Cells Cloud API"
-linktitle: "Merge remote spreadsheet"
+linkTitle: "Merge remote spreadsheet"
 type: docs
 description: "Merge Excel files online via Aspose.Cells Cloud API — combine workbooks stored in AWS S3, Azure Blob, or Google Cloud Storage with output format control (XLSX, PDF, CSV). Free trial, no login required."
 keywords:
@@ -21,7 +21,7 @@ The **MergeRemoteSpreadsheet** API (`PUT https://api.aspose.cloud/v4.0/cells/{na
 
 > **Note**: Before calling this operation, ensure you have:
 >
-> - A valid **JWT access token** (see our [JWT token guide](/getting-started/authentication/)).
+> - A valid **JWT access token** (see our [JWT token guide](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/)).
 > - All source workbooks uploaded to your cloud storage (AWS S3, Azure Blob, Google Cloud Storage, or Aspose Cloud default storage).
 > - Read permissions on source folders and write permissions on target folders.
 

@@ -1,21 +1,14 @@
 ---
 title: "Set Cell Value in Worksheet – Aspose.Cells Cloud REST API v3.0"
-date: 2024-05-15
-tags:
-  - rest-api
-  - excel
-  - cell-update
-  - cells-cloud
-categories:
-  - api-reference
-  - aspose-cells
 weight: 70
 description: "Aspose.Cells Cloud REST API v3.0: Set Excel cell values via POST /cells/{name}/worksheets/{sheetName}/cells/{cellName}. Includes cURL, .NET, Java, Python, and Node.js examples."
+url: /set-value-of-a-cell-in-a-worksheet/
+type: docs
 ---
 
 The **PostWorksheetCellSetValue** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/{cellName}`) enables developers to programmatically set a cell's value, formula, or type in an Excel worksheet using Aspose.Cells Cloud, supporting strings, numbers, and formulas via simple path and query parameters.
 
-> 📝 **Note**: This documentation covers Aspose.Cells Cloud API v3.0. For the latest features, see the [v4.0 Preview](/total/getting-started/v4-preview/). Always verify SDK version compatibility before integration.
+> 📝 **Note**: This documentation covers Aspose.Cells Cloud API v3.0. For the latest features, see the [v4.0 Preview](/cells/new-features/). Always verify SDK version compatibility before integration.
 
 ## The Post Worksheet Cell Set Value Web API
 
@@ -25,7 +18,7 @@ POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/{ce
 
 ### Security and Authentication
 
-All requests require a valid [JWT token](/total/getting-started/rest-api-overview/authenticating-api-requests/) in the `Authorization` header:
+All requests require a valid [JWT token](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/) in the `Authorization` header:
 
 ```http
 Authorization: Bearer <your-jwt-token>
@@ -85,7 +78,7 @@ Content-Type: application/json
 | `folder`      | string | No       | Folder path containing the file (e.g., `/docs/`).                                                            |
 | `storageName` | string | No       | Custom storage name (e.g., `First Storage`).                                                                 |
 
-> ⚠️ **Security Note**: Replace `<jwt token>` with your actual JWT token (see [Authentication](/total/getting-started/rest-api-overview/authenticating-api-requests/)). Never commit tokens to source control, logs, or public repositories.
+> ⚠️ **Security Note**: Replace `<jwt token>` with your actual JWT token (see [Authentication](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/)). Never commit tokens to source control, logs, or public repositories.
 
 ## Request Example (cURL)
 

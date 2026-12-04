@@ -6,7 +6,7 @@ url: /batch/unlock
 keywords: "batch unlock, Aspose.Cells Cloud, Excel, REST API, spreadsheet, cloud SDK"
 description: "Unlock multiple Excel files in batch via Aspose.Cells Cloud REST API with cURL or SDKs for C#, Java, Python, and more."
 weight: 100
-linktitle: "Batch Unlock API"
+linkTitle: "Batch Unlock API"
 ArticleTitle: "Batch Unlock Excel Files with Aspose.Cells Cloud REST API"
 ---
 

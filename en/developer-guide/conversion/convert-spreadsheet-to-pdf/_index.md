@@ -1,13 +1,11 @@
 ---
 title: "Convert Spreadsheet to PDF Using Aspose.Cells Cloud API"
-secondtitle: "How to Convert a Local Spreadsheet to PDF Using Aspose.Cells Cloud API"
-linktitle: "Convert Spreadsheet to PDF"
+second_title: "How to Convert a Local Spreadsheet to PDF Using Aspose.Cells Cloud API"
+linkTitle: "Convert Spreadsheet to PDF"
 type: docs
 url: /convert-spreadsheet-to-pdf/
 keywords: "excel to pdf, aspose.cells cloud, rest api convert, spreadsheet conversion, cloud pdf generation"
 description: "Learn how to convert local spreadsheets (XLS, XLSX, CSV, etc.) to PDF using the Aspose.Cells Cloud API v4.0. Includes request syntax, parameters, authentication, error handling, use cases, and SDK examples."
-date: 2024-05-10
-lastmod: 2024-06-01
 weight: 100
 ArticleTitle: "Convert Spreadsheet to PDF with Aspose.Cells Cloud API"
 ---

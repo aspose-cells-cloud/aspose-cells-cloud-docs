@@ -1,7 +1,7 @@
 ---
 title: "Delete all pictures in an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Clear"
+linkTitle: "Clear"
 type: docs
 url: /pictures/clear/
 aliases: [/delete-all-pictures-from-excel-worksheet/]

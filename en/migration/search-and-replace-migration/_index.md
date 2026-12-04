@@ -2,12 +2,12 @@
 title: "Migrating Search & Replace to 4.0"
 second_title: "Document"
 ArticleTitle: "Migrating Search & Replace APIs from 3.0 to 4.0: Why and How"
-linktitle: "Search & Replace Migration"
+linkTitle: "Search & Replace Migration"
 type: docs
 weight: 100
 keywords: "Aspose.Cells Cloud, Excel API, migration, spreadsheet conversion, merge Excel, split Excel, protect Excel, cloud spreadsheet SDK, REST API, Excel processing"
 description: "How 4 basic 3.0 search and replace endpoints expand into 14 in 4.0, adding worksheet and range scope, broken-link detection and remote file support."
-url: /cells/migrating-search-and-replace/
+url: /migrating-search-and-replace/
 ---
 
 ## Introduction

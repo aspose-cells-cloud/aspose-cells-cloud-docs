@@ -1,7 +1,7 @@
 ---
 title: "Delete multiple rows from an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Rows"
+linkTitle: "Rows"
 type: docs
 url: /rows/delete/rows/
 keywords: "Aspose.Cells Cloud, delete rows, delete multiple rows, Excel worksheet, REST API, SDK"

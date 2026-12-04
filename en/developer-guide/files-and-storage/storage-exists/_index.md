@@ -2,7 +2,7 @@
 title: "Check if a Storage Exists – Aspose.Cells Cloud API (v4.0)"
 second_title: "Developer Guide"
 ArticleTitle: "Cloud-based Excel File Management – Check Storage Existence"
-linktitle: "Storage Exists"
+linkTitle: "Storage Exists"
 type: docs
 url: /storage-exists/
 keywords: "Aspose.Cells, storage exists, cloud storage API, REST, Excel"

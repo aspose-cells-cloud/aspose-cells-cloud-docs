@@ -1,10 +1,9 @@
 ---
 title: "Add a Pivot Field to a Pivot Table"
 second_title: "Developer Guide"
-linktitle: "Add Pivot Field"
+linkTitle: "Add Pivot Field"
 type: docs
 url: /pivot-tables/add-pivot-field/
-aliases: [/add-a-pivot-table-in-a-worksheet/]
 keywords: "Aspose.Cells Cloud, Excel, pivot table, add pivot field, REST API, SDK"
 description: "Add a pivot field to an existing pivot table via Aspose.Cells Cloud REST API, including cURL and SDK examples."
 weight: 40

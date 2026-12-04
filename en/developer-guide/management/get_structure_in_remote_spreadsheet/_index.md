@@ -2,9 +2,9 @@
 title: "Get Remote Spreadsheet Structure"
 ArticleTitle: "Get Structure In Remote Spreadsheet – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Remote Spreadsheet Structure"
+linkTitle: "Remote Spreadsheet Structure"
 type: docs
-url: /{name}/structure
+url: /get-structure-in-remote-spreadsheet/
 aliases: []
 keywords: "Aspose.Cells, GetStructure, spreadsheet, structure"
 description: "Retrieve the structural metadata of a remote Excel workbook, including worksheets, tables, pivot tables, charts, shapes, and other core information."

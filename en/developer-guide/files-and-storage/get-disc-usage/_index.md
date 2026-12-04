@@ -2,7 +2,7 @@
 title: "Get Disk Usage"
 second_title: "Developer Guide"
 ArticleTitle: "Cloud‑based Excel File Management Solution – Interface to quickly retrieve disk usage in the cloud."
-linktitle: "Get Disk Usage"
+linkTitle: "Get Disk Usage"
 type: docs
 url: /get-disk-usage/
 keywords: "Aspose Cells, Cloud API, Disk Usage, Storage Metrics, Excel, REST"

@@ -1,7 +1,7 @@
 ---
 title: "Aspose.Cells Cloud – Change Word Case (Upper, Lower, Proper, Sentence)"
 ArticleTitle: "Excel Case Converter – Uppercase, Lowercase, Proper Case & Sentence Case"
-linktitle: "Word Case"
+linkTitle: "Word Case"
 type: docs
 url: /change-word-case/
 keywords: "change word case API, Aspose.Cells, Excel case conversion, uppercase, lowercase, proper case, sentence case, text formatting"

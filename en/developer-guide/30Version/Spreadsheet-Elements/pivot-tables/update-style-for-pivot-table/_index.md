@@ -1,7 +1,7 @@
 ---
 title: "Update style for pivot table"
 second_title: "Developer Guide"
-linktitle: "Format all"
+linkTitle: "Format all"
 type: docs
 url: /pivot-tables/format-all/
 aliases: [/update-style-for-pivot-table/]

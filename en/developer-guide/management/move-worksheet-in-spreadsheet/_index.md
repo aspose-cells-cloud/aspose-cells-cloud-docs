@@ -1,14 +1,11 @@
 ---
 url: /move-worksheet-in-spreadsheet/
 title: Move Worksheet in Spreadsheet – Aspose.Cells Cloud REST API
-linktitle: Move Worksheet
+linkTitle: Move Worksheet
 type: docs
 description: Rearrange Excel worksheet order programmatically using the Aspose.Cells Cloud REST API. Includes cURL and SDK examples (C#, Java, Python, Go, PHP, Ruby, Node.js, Perl) for moving a worksheet to a specified zero-indexed position.
 keywords: move worksheet API, rearrange sheets API, change sheet order API, Excel tab management API, Aspose Cells REST API, automate sheet positioning, workbook organization API, spreadsheet structure API, cloud Excel automation, batch sheet rearrangement
 weight: 100
-date: 2024-04-23
-lastmod: 2024-04-23
-api_version: v4.0
 ArticleTitle: "Move Worksheet in Excel via Aspose.Cells Cloud REST API"
 ---
 

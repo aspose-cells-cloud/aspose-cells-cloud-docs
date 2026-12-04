@@ -2,7 +2,7 @@
 title: "Transpose Data"
 ArticleTitle: "Transpose Data – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Transpose Data"
+linkTitle: "Transpose Data"
 type: docs
 url: /transpose
 aliases: ["/cells/transpose"]

@@ -1,9 +1,7 @@
 ---
 title: "Protect Excel Files"
 second_title: "Developer Guide"
-linktitle: "Encrypt Excel files"
-date: 2024-05-22
-lastmod: 2024-05-22
+linkTitle: "Encrypt Excel files"
 type: docs
 url: /protect-excel-files/
 aliases: [/protect/without-storage/]

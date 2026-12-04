@@ -1,7 +1,7 @@
 ---
 title: "Sort Data of Range on an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Sort"
+linkTitle: "Sort"
 type: docs
 url: /worksheets/sort-data/
 aliases: [/sort-worksheet-data/]

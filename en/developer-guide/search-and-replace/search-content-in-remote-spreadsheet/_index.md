@@ -2,7 +2,7 @@
 url: /search-content-in-remote-spreadsheet/
 title: "Search Text in Remote Excel Spreadsheets – Aspose.Cells Cloud API"
 second_title: "Search Content in Remote Spreadsheet API"
-linktitle: "Search Remote Spreadsheet Content"
+linkTitle: "Search Remote Spreadsheet Content"
 type: docs
 description: "Learn how to programmatically search text, numbers, or formulas in Excel files stored in cloud storage using Aspose.Cells Cloud REST API — with case-insensitive matching, folder support, and password handling."
 keywords: "Aspose.Cells, Excel search API, cloud spreadsheet, text search, REST"

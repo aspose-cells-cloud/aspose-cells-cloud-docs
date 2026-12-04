@@ -2,7 +2,7 @@
 title: "Change Column Widths Inside a Range"
 ArticleTitle: "Change Column Widths Inside a Range – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Column width"
+linkTitle: "Column width"
 type: docs
 url: /ranges/update/column-width/
 aliases: [/change-widths-of-columns-inside-the-range/]

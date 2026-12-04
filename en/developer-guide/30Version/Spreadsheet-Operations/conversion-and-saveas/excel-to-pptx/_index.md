@@ -1,7 +1,7 @@
 ---
 title: "Convert Excel to PPTX using Aspose.Cells Cloud API v3.0"
 second_title: "Developer Guide"
-linktitle: "Excel to PPTX"
+linkTitle: "Excel to PPTX"
 type: docs
 url: /convert-excel-file-to-pptx-file/
 keywords: "Aspose, Cells, Excel, PPTX, conversion, REST API, cloud"

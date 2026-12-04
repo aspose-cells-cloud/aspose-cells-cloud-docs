@@ -1,7 +1,7 @@
 ---
 title: "Delete a Row in an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Row"
+linkTitle: "Row"
 type: docs
 url: /rows/delete/row/
 aliases: [/delete-row-from-a-worksheet/]

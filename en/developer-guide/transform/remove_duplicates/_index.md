@@ -2,7 +2,7 @@
 title: "Remove Duplicates"
 ArticleTitle: "Remove Duplicates – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Remove Duplicates"
+linkTitle: "Remove Duplicates"
 type: docs
 url: /remove/duplicates
 aliases: []

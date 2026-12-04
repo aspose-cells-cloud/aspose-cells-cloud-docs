@@ -2,7 +2,7 @@
 title: "Aspose.Cells Cloud Move File API – Interface for Fast Moving of Files in the Cloud"
 second_title: "Developer Guide"
 ArticleTitle: "Cloud-based Excel File Efficient Management Solution – Interface for Fast Moving of Files in the Cloud"
-linktitle: "Move File"
+linkTitle: "Move File"
 type: docs
 url: /move-file/
 keywords: "Aspose.Cells, Move File API, Cloud Storage, Excel API, File Management"

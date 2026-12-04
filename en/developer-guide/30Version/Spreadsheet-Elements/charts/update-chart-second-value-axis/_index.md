@@ -6,7 +6,7 @@ url: /charts/second-value-axis/update/
 weight: 160
 keywords: "Aspose.Cells, Chart API, Second Value Axis, Excel, REST, Cloud SDK"
 description: "Update Excel chart's second value axis via Aspose.Cells Cloud REST API using POST /charts/{chartIndex}/secondvalueaxis"
-linktitle: "Update Second Value Axis"
+linkTitle: "Update Second Value Axis"
 ---
 
 The **PostChartSecondValueAxis** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/charts/{chartIndex}/secondvalueaxis`) updates the second value axis of a chart in a spreadsheet via Aspose.Cells Cloud, allowing developers to programmatically modify axis properties such as scale, format, and title by sending an Axis object in the request body.

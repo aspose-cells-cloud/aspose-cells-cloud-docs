@@ -1,16 +1,13 @@
 ---
 title: "Insert a Slicer into an Excel ListObject – Aspose.Cells Cloud API"
 second_title: "Aspose.Cells Cloud Document"
-linktitle: "Insert slicer"
+linkTitle: "Insert slicer"
 type: docs
 url: /list-objects/insert-slicer/
 keywords: "slicer, ListObject, Excel, REST API, Aspose.Cells Cloud, cloud SDK"
 description: "Insert a slicer into Excel ListObject using Aspose.Cells Cloud REST API v3.0 with cURL and SDK examples"
 weight: 100
 ArticleTitle: "Insert a Slicer into an Excel ListObject – Aspose.Cells Cloud API"
-date: 2023-11-15
-categories: ["cloud-api", "excel"]
-tags: ["slicer", "listobject", "rest-api"]
 ---
 
 The **PostWorksheetListObjectInsertSlicer** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/listobjects/{listObjectIndex}/InsertSlicer`) enables users to insert a slicer for a specific list object on an Excel worksheet via Aspose.Cells Cloud, requiring the file name, worksheet name, list object index, column index, and destination cell name as parameters to position the slicer accurately.

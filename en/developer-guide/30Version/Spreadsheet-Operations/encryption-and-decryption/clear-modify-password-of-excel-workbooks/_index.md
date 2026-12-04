@@ -1,14 +1,10 @@
 ---
 title: "Remove Write‑Protection (Password) from an Excel Workbook"
 second_title: "Developer Guide"
-linktitle: "Clear Excel Files Password"
+linkTitle: "Clear Excel Files Password"
 type: docs
 url: /clear-excel-files-password/
-aliases:
-  [
-    /clear-modify-password-of-excel-workbooks/,
-    /workbook/clear-modify-password/，/workbook/password/clear/,
-  ]
+aliases: [/clear-modify-password-of-excel-workbooks/, /workbook/clear-modify-password/, /workbook/password/clear/]
 keywords: "Aspose.Cells, Excel, password removal, write‑protection, REST API, SDK examples"
 description: "Remove write-protection password from Excel workbooks using Aspose.Cells Cloud REST API, with cURL and SDK examples."
 weight: 110

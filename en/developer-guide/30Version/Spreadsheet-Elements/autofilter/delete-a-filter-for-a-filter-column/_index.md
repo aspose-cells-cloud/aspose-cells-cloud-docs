@@ -1,7 +1,7 @@
 ---
 title: "Delete a Filter from an Excel Worksheet – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Delete filter"
+linkTitle: "Delete filter"
 type: docs
 url: /delete-filter/
 aliases: [/delete-a-filter-for-a-filter-column/, /delete-auto-filter/]

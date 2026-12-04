@@ -1,7 +1,7 @@
 ---
 title: "Aspose.Cells Trim Content API – Remove Spaces & Line Breaks from Excel"
 second_title: "Developer Guide"
-linktitle: "Trim Content"
+linkTitle: "Trim Content"
 type: docs
 url: /spreadsheet-trim-content/
 keywords: "Aspose.Cells, Trim Content API, Excel clean data, remove spaces Excel, line break removal, spreadsheet data cleaning"

@@ -6,7 +6,7 @@ url: /batch/split
 keywords: "Batch Split, Aspose.Cells Cloud, REST API, Excel, PDF, CSV, JSON, Spreadsheet, Cloud SDK"
 description: "Split Excel files in batch to PDF, CSV, or JSON using Aspose.Cells Cloud REST API with cURL or SDKs."
 weight: 100
-linktitle: "Batch Split API"
+linkTitle: "Batch Split API"
 ArticleTitle: "Aspose.Cells Cloud Batch Split API: Split Excel Files to PDF, CSV, JSON"
 ---
 

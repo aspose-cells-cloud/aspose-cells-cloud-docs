@@ -2,9 +2,9 @@
 title: "Remove Duplicate Substrings In Remote Spreadsheet"
 ArticleTitle: "Remove Duplicate Substrings In Remote Spreadsheet – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Remove Duplicate Substrings In Remote Spreadsheet"
+linkTitle: "Remove Duplicate Substrings In Remote Spreadsheet"
 type: docs
-url: /{name}/worksheets/{worksheet}/range/{range}/content/remove/duplicate-substrings
+url: /remove-duplicate-substrings-in-remote-spreadsheet/
 aliases: []
 keywords: "Aspose.Cells, Remove Duplicate Substrings, API"
 description: "API to find and remove repeated substrings inside cells of a specified range in a workbook."

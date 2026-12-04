@@ -1,7 +1,7 @@
 ---
 title: "Autofit Column in Excel with Aspose.Cells Cloud API – Quick Guide"
 second_title: "Developer Guide"
-linktitle: "Column"
+linkTitle: "Column"
 type: docs
 url: /worksheets/autofit/column/
 aliases: [/autofit-single-column-of-worksheet/]

@@ -1,7 +1,7 @@
 ---
 title: "Export OLE Object – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "OLE Object"
+linkTitle: "OLE Object"
 type: docs
 url: /export-excel-ole-object/
 aliases: [/export/excel-ole-object/]

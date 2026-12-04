@@ -1,16 +1,11 @@
 ---
 title: "Merge and Split Excel Files"
 second_title: "Developer Guide"
-linktitle: "Merge and Split"
+linkTitle: "Merge and Split"
 type: docs
 url: /merge-and-split/
 keywords: "merge Excel files, split Excel workbook, Aspose.Cells Cloud, Excel API, combine workbooks, divide Excel file"
 description: "Programmatically merge multiple Excel workbooks or split a single workbook into separate files using Aspose.Cells Cloud REST API. Includes code examples for .NET, Java, Python, Node.js, and more."
-date: 2024-03-15T00:00:00Z
-lastmod: 2024-05-22T14:30:00Z
-draft: false
-tags: ["excel", "merge", "split", "cloud", "rest-api"]
-categories: ["cells", "cloud"]
 weight: 100
 ArticleTitle: "Merge and Split Excel Files – Aspose.Cells Cloud Documentation"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Find Broken Links in Remote Excel Worksheet – Aspose.Cells Cloud API"
 url: /search-broken-links-in-remote-worksheet/
-linktitle: "Search Broken Links API"
+linkTitle: "Search Broken Links API"
 type: docs
 description: "Find broken external links, invalid formulas, and missing data sources in cloud Excel files using Aspose.Cells Cloud API"
 keywords: "broken links, Excel validation, cloud API, link audit, Aspose.Cells Cloud"

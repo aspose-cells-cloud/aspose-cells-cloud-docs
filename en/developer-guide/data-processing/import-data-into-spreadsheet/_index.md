@@ -1,9 +1,9 @@
 ---
 url: /import-data-into-spreadsheet/
 title: "Aspose.Cells Cloud Data Import API: CSV, JSON, XML to Excel"
-secondtitle: "Document"
-articletitle: "Multi‑Source Data Integration Excel Platform – Aspose.Cells Cloud Automated Data Import and Transformation API."
-linktitle: "Import Data into Spreadsheet"
+second_title: "Document"
+ArticleTitle: "Multi‑Source Data Integration Excel Platform – Aspose.Cells Cloud Automated Data Import and Transformation API."
+linkTitle: "Import Data into Spreadsheet"
 type: docs
 keywords: "Aspose Cells, data import API, CSV to Excel, JSON to Excel, XML to Excel, cloud spreadsheet, REST API"
 description: "Import CSV, JSON, XML into Excel using Aspose.Cells Cloud REST API with large dataset support and flexible positioning."

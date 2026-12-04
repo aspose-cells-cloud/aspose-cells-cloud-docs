@@ -1,7 +1,7 @@
 ---
 title: "Hide pivot field item in a pivot table"
 second_title: "Developer Guide"
-linktitle: Hide
+linkTitle: Hide
 type: docs
 url: /pivot-tables/hide-pivot-field-item/
 aliases: [/hide-pivot-field-item/]

@@ -1,10 +1,8 @@
 ---
 url: /convert-worksheet-to-json/
 title: "Aspose.Cells Cloud Web API – Convert Worksheet to JSON"
-date: 2024-03-15
-lastmod: 2024-03-15
-articleTitle: "How to Convert a Spreadsheet Worksheet to JSON Using Aspose.Cells Cloud API"
-linktitle: "Convert Worksheet to JSON"
+ArticleTitle: "How to Convert a Spreadsheet Worksheet to JSON Using Aspose.Cells Cloud API"
+linkTitle: "Convert Worksheet to JSON"
 keywords: "Aspose.Cells, worksheet to JSON, Excel conversion, cloud API, API v4, data export"
 description: "Convert Excel worksheets to JSON instantly using Aspose.Cells Cloud API v4. Zero-upload workflow, password protection support, regional formatting, and SDK examples for C#, Java, Python, and more."
 weight: 100

@@ -1,7 +1,7 @@
 ---
 title: "Set Range Style – Aspose.Cells Cloud API"
 second_title: "Documentation"
-linktitle: "Set Range Style"
+linkTitle: "Set Range Style"
 type: docs
 url: /ranges/update/style/
 aliases: [/set-the-style-of-the-range/]

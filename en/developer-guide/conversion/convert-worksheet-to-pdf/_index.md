@@ -1,8 +1,7 @@
 ---
 title: "Aspose.Cells Cloud Web API – Convert a Local Excel Worksheet to a PDF File – Free Online Tool"
-date: 2024-03-15T10:00:00Z
 ArticleTitle: "How to Convert a Local Spreadsheet Worksheet to a PDF File: Step-by-Step Guide"
-linktitle: "Convert Worksheet to PDF"
+linkTitle: "Convert Worksheet to PDF"
 type: docs
 url: /convert-worksheet-to-pdf/
 keywords: "Aspose.Cells, Excel to PDF, worksheet conversion, REST API, cloud conversion, spreadsheet PDF, API endpoint, PDF generation, Excel to PDF API, cloud-based conversion, secure worksheet export"

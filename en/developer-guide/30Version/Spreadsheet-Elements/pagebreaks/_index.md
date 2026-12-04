@@ -1,7 +1,7 @@
 ---
 title: "Working with Excel Page Breaks"
 second_title: "Developer Guide"
-linktitle: "PageBreaks"
+linkTitle: "PageBreaks"
 type: docs
 url: /working-with-pagebreaks/
 aliases: [/working-with-pagebreaks/]
@@ -17,7 +17,7 @@ This guide provides quick access to the API operations for managing vertical and
 
 - [How to add a vertical page break in an Excel worksheet.](/cells/page-breaks/add-vertical-page-break/)
 - [How to add a horizontal page break in an Excel worksheet.](/cells/page-breaks/add-horizontal-page-break/)
-- [How to delete a vertical page break in an Excel worksheet.](/cells/page-breaks/delete-vertical-page-break/)
+- [How to delete a vertical page break in an Excel worksheet.](/cells/delete-vertical-page-break-inside-worksheet/)
 - [How to delete a horizontal page break in an Excel worksheet.](/cells/page-breaks/delete-horizontal-page-break/)
 - [How to get vertical page breaks in an Excel worksheet.](/cells/page-breaks/get-vertical-page-breaks/)
 - [How to get horizontal page breaks in an Excel worksheet.](/cells/page-breaks/get-horizontal-page-breaks/)

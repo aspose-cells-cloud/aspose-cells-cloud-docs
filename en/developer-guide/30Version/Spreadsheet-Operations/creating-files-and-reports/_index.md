@@ -1,13 +1,10 @@
 ---
 title: "Create Excel Files and Build Excel Reports"
 second_title: "Developer Guide"
-date: 2024-05-15
 type: docs
 url: /creating-files-and-reports/
 aliases: [/workbook/create/]
-linktitle: "Create Excel and Report"
-tags: ["excel", "cloud", "reporting"]
-categories: ["cells", "tutorials"]
+linkTitle: "Create Excel and Report"
 description: "Step-by-step guide to create Excel workbooks and build dynamic reports using Aspose.Cells Cloud API, including SmartMarker template processing and code examples."
 ArticleTitle: "Create Excel Files and Build Excel Reports – Aspose.Cells Cloud API"
 weight: 100
@@ -62,7 +59,7 @@ The SmartMarker feature processes your template file and populates it with struc
 
 For a visual overview, see the SmartMarker workflow below:
 
-![SmartMarker data assembly and template processing flow](/images/smartmarker-flow.png)
+
 
 _alt="Diagram: Template file, data source, and SmartMarker engine producing final Excel report"_
 
@@ -70,4 +67,4 @@ Related Resources:
 
 - [Aspose.Cells Cloud API Reference](https://reference.aspose.cloud/cells/)
 - [SDK Source Code & Samples](https://github.com/aspose-cells-cloud)
-- [SmartMarker Syntax Guide](/cells/smartmarker-syntax/)
+- [SmartMarker Syntax Guide](/cells/build-report-with-smart-marker/)

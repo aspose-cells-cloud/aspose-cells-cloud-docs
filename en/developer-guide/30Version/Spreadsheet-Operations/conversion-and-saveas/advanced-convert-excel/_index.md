@@ -1,10 +1,9 @@
 ---
 title: "Advanced Convert Excel File – Aspose.Cells Cloud API Guide"
 second_title: "Developer Guide"
-linktitle: "Advanced Convert"
+linkTitle: "Advanced Convert"
 type: docs
 url: /advanced-convert-excel/
-date: 2024-06-15
 keywords: "Aspose.Cells, Excel conversion, Cloud API, SDK, convert Excel to PDF, Excel to HTML, page setup Excel"
 description: "Convert Excel to PDF, HTML, CSV via PUT /cells/convert with page setup, save options, and print settings control."
 weight: 50

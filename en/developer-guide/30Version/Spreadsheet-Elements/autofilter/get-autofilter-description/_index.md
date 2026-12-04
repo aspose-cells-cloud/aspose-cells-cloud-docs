@@ -7,7 +7,7 @@ url: /autofilter/get/
 aliases:
   - /get-autofilter-description/
 weight: 50
-linktitle: "Get AutoFilter"
+linkTitle: "Get AutoFilter"
 ArticleTitle: "Retrieve AutoFilter Description from Excel Worksheet via Aspose.Cells Cloud API"
 ---
 

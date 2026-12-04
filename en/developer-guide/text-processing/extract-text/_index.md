@@ -1,7 +1,7 @@
 ---
 url: /extract-text/
 title: Extract Text from Excel Cells Using Aspose.Cells Cloud API
-linktitle: Extract Text
+linkTitle: Extract Text
 type: docs
 keywords: "extract text from Excel, Aspose.Cells Cloud API, substring extraction, left/right text, position-based extraction, REST API for Excel"
 description: "Extract substrings, numbers, or fixed-length prefixes/suffixes from Excel cells using Aspose.Cells Cloud REST API. Supports Before, After, BeforePosition, and AfterPosition modes—no formulas required."

@@ -2,9 +2,9 @@
 title: "Convert Text In Remote Spreadsheet"
 ArticleTitle: "Convert Text In Remote Spreadsheet – Aspose.Cells Cloud"
 second_title: "Developer Guide"
-linktitle: "Convert Text In Remote Spreadsheet"
+linkTitle: "Convert Text In Remote Spreadsheet"
 type: docs
-url: /{name}/worksheets/{worksheet}/range/{range}/content/convert/text
+url: /convert-text-in-remote-spreadsheet/
 aliases: []
 keywords: "Aspose.Cells, Text Conversion, API"
 description: "Converts text in a specified range of a worksheet, including number conversion, character replacement, line break handling, and accented character normalization."

@@ -1,7 +1,7 @@
 ---
 title: "Add a worksheet validation to an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Add"
+linkTitle: "Add"
 type: docs
 url: /validations/add/
 keywords: "Add worksheet validation, Excel, Aspose.Cells Cloud, REST API, Spreadsheet, Validation rule"

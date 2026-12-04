@@ -1,7 +1,7 @@
 ---
 title: "Find text in an Excel workbook"
 second_title: "Developer Guide"
-linktitle: "Find in workbook"
+linkTitle: "Find in workbook"
 type: docs
 url: /workbook/find-text/
 aliases: [/find-text-in-a-workbook/]

@@ -7,7 +7,7 @@ keywords: "Aspose.Cells Cloud, Delete Cell Area, Conditional Formatting API, Exc
 description: "Delete a cell area from conditional formatting in an Excel worksheet using the Aspose.Cells Cloud REST API."
 ArticleTitle: "Delete Cell Area – Aspose.Cells Cloud API Documentation"
 weight: 70
-linktitle: "Delete Cell Area"
+linkTitle: "Delete Cell Area"
 ---
 
 The **DeleteWorksheetConditionalFormattingArea** API (`DELETE https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/conditionalFormattings/area`) in Aspose.Cells Cloud removes a specified rectangular cell area from an existing conditional formatting rule in a worksheet, using required path parameters `name` and `sheetName` plus query parameters `startRow`, `startColumn`, `totalRows`, and `totalColumns` to define the range; this enables precise programmatic control over conditional formatting removal without modifying other rules.

@@ -6,7 +6,7 @@ weight: 160
 keywords: "Aspose.Cells, Chart, Category Axis, REST API, Excel, Cloud SDK"
 description: "Updates the category axis of a chart in an Excel worksheet using the Aspose.Cells Cloud REST API."
 ArticleTitle: "Update Chart Category Axis – Aspose.Cells Cloud API"
-linktitle: "Update Category Axis"
+linkTitle: "Update Category Axis"
 ---
 
 The **PostChartCategoryAxis** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/charts/{chartIndex}/categoryaxis`) updates the category axis of a specific chart in a worksheet using Aspose.Cells Cloud, allowing developers to programmatically modify axis properties such as scaling, formatting, and labels by sending an axis configuration object in the request body.

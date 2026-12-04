@@ -1,7 +1,7 @@
 ---
 title: "Add or Delete Worksheet Background Image – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Background"
+linkTitle: "Background"
 type: docs
 url: /worksheets/background/
 keywords: "Aspose.Cells Cloud, worksheet background, Excel API, add background image, delete worksheet background, SDK examples"

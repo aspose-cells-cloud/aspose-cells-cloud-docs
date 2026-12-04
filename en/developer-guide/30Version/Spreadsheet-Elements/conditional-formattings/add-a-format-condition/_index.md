@@ -7,7 +7,7 @@ keywords: "Aspose.Cells Cloud, Conditional Formatting API, Add Format Condition,
 description: "Add Excel conditional formatting via Aspose.Cells Cloud REST API using PUT request with cell area, type, and formulas."
 ArticleTitle: "Add Format Condition – Aspose.Cells Cloud API Documentation"
 weight: 50
-linktitle: "Add Format Condition"
+linkTitle: "Add Format Condition"
 ---
 
 The **PutWorksheetFormatCondition** API (`PUT https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/conditionalFormattings/{index}`) adds a format condition to a specified worksheet in Aspose.Cells Cloud, supporting types such as CellValue, Expression, ColorScale, DataBar, IconSet, Top10, UniqueValues, DuplicateValues, and ContainsText; it requires parameters including the cell area, condition type, operator type, and one or two formulas to define the formatting rule.

@@ -1,11 +1,12 @@
 ---
 title: "Aspose.Cells Cloud Web API - Post Access Token"
-articleTitle: "Get Access Token with Client ID and Secret"
-linktitle: "Post Access Token"
+ArticleTitle: "Get Access Token with Client ID and Secret"
+linkTitle: "Post Access Token"
 keywords: "Aspose.Cells Cloud, OAuth2, access token, REST API, JWT, authentication, Excel cloud, client credentials flow"
 description: "Obtain an OAuth2 access token for Aspose.Cells Cloud REST API using client credentials. Includes secure cURL examples, SDK integrations, error handling, and best practices for token management in Excel cloud operations."
 weight: 100
-draft: false
+url: /post-access-token/
+type: docs
 ---
 
 The **PostAccessToken** API (`POST https://api.aspose.cloud/v4.0/cells/connect/token`) enables Aspose.Cells Cloud clients to obtain an access token by securely authenticating with their registered API credentials; as a proxy service, it forwards the client’s authentication request to the Aspose Cloud authorization server and returns the issued token, allowing middleware and applications to authenticate subsequent API calls without handling OAuth flows directly.

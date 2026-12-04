@@ -1,8 +1,7 @@
 ---
 title: Convert OLE Object to Image – Aspose.Cells Cloud REST API
-date: 2023-11-15
 description: "Convert embedded OLE objects in Excel to images (PNG, JPEG, TIFF, GIF, EMF, BMP) via Aspose.Cells Cloud API"
-linktitle: Convert OLE Object to Image
+linkTitle: Convert OLE Object to Image
 type: docs
 url: /oleobjects/convert/
 aliases: [/convert-oleobject-to-image/]
@@ -23,7 +22,7 @@ keywords:
 ArticleTitle: "Convert OLE Object to Image with Aspose.Cells Cloud REST API"
 ---
 
-![OLE Object Conversion Workflow](/images/ole-object-workflow.png "OLE Object Conversion: Workbook → API → Output Image")
+
 
 Retrieve an embedded OLE object from a worksheet and return it in the requested image format.
 
@@ -72,7 +71,7 @@ The API returns raw binary image data. Examples for common use cases:
     -H "Authorization: Bearer <token>" | base64
   ```
 
-![Sample Converted OLE Object](/images/ole-object-output.png "Result: Converted OLE object as PNG")
+
 
 **HTTP Status Codes**
 

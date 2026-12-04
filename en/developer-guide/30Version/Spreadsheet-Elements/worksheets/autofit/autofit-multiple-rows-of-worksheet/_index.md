@@ -1,7 +1,7 @@
 ---
 title: "Autofit Multiple Rows in an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Rows"
+linkTitle: "Rows"
 type: docs
 url: /worksheets/autofit/rows/
 aliases: [/autofit-multiple-rows-of-worksheet/]

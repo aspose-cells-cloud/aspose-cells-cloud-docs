@@ -2,7 +2,7 @@
 title: "Aspose.Cells Cloud Web API – Sum and Count by Color in Excel"
 second_title: "Developer Guide"
 ArticleTitle: "Sum, Count, Average, Max, Min Values by Color in Spreadsheet/Excel"
-LinkTitle: "Aggregate Cells by Color"
+linkTitle: "Aggregate Cells by Color"
 type: docs
 url: /aggregate-cells-by-color/
 keywords: "Aspose, Cells, Excel, API, aggregate, color, sum, count, average, min, max"

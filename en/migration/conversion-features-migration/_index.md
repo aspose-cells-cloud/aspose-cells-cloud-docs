@@ -2,13 +2,12 @@
 title: "Migrating Conversion APIs from 3.0 to 4.0: Feature Map, Replacement Guide, and Real Gaps"
 second_title: "Document"
 ArticleTitle: "Migrating Conversion APIs from 3.0 to 4.0: Feature Map, Replacement Guide, and Real Gaps"
-linktitle: "Conversion Migration"
+linkTitle: "Conversion Migration"
 type: docs
 weight: 100
 keywords: "Aspose.Cells Cloud, Excel API, migration, spreadsheet conversion, merge Excel, split Excel, protect Excel, cloud spreadsheet SDK, REST API, Excel processing"
 description: "A verified mapping of all 14 conversion endpoints in 3.0 to their 28 counterparts in 4.0, with parameter-level changes, working replacement recipes, the formats that are genuinely missing, and a phased development plan."
-url: /cells/migrating-conversion/
-type: docs
+url: /migrating-conversion/
 ---
 
 ## Introduction

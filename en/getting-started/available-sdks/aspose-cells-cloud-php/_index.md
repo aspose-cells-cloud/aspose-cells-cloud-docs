@@ -2,7 +2,7 @@
 title: "Aspose.Cells Cloud PHP SDK – Convert, Merge, Split, Protect Excel Files"  
 second_title: "Document"  
 ArticleTitle: "Aspose.Cells Cloud PHP SDK – Convert, Merge, Split, Protect Excel Files"  
-linktitle: "Aspose.Cells Cloud PHP SDK"  
+linkTitle: "Aspose.Cells Cloud PHP SDK"  
 type: docs  
 url: /available-sdks/aspose-cells-cloud-php/  
 description: "Aspose.Cells Cloud PHP SDK v24.3: Convert, merge, split, and protect Excel files via Composer—no local Office needed."

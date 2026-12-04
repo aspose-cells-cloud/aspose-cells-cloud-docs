@@ -1,7 +1,7 @@
 ---
 title: Ungroup Columns in Excel – Aspose.Cells Cloud API
 second_title: "Aspose.Cells Cloud Documentation"
-linktitle: "Ungroup Columns"
+linkTitle: "Ungroup Columns"
 type: docs
 url: /columns/ungroup/
 aliases:
@@ -11,10 +11,7 @@ aliases:
   ]
 description: "Ungroup Excel columns via Aspose.Cells Cloud REST API: POST request, parameters, cURL, and SDK examples"
 keywords: "ungroup columns, Excel API, Aspose.Cells Cloud, REST API, column grouping, worksheet operations"
-slug: columns/ungroup
-date: 2024-06-15
 weight: 70
-draft: false
 ArticleTitle: "Ungroup Columns in Excel with Aspose.Cells Cloud REST API"
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "AutoFitterOptions – Properties & Usage Guide | Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "AutoFitterOptions"
+linkTitle: "AutoFitterOptions"
 type: docs
 url: /auto-fitter-options/
 keywords: "AutoFitterOptions, Aspense.Cells, Excel auto fit, row height, merged cells, API"

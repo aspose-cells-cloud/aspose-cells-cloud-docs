@@ -6,7 +6,7 @@ weight: 90
 keywords: "Aspose.Cells, MinDataRow, Excel API, Cloud SDK, retrieve first data row, worksheet data range"
 description: "Get first data row index in Excel worksheet using Aspose.Cells Cloud API v3.0 GetMinDataRow endpoint"
 ArticleTitle: "Get MinDataRow from Excel Worksheet – Aspose.Cells Cloud API"
-linktitle: "Get MinDataRow"
+linkTitle: "Get MinDataRow"
 ---
 
 The **GetWorksheetCell** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/{cellOrMethodName}`) in Aspose.Cells Cloud v3.0 retrieves cell data by accepting either a cell reference (e.g., "A1") or a method name (such as "mindatarow") to return specific worksheet information, including the index of the first row containing data.

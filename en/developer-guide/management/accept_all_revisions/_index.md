@@ -2,9 +2,9 @@
 title: "Accept All Revisions"
 ArticleTitle: "Accept All Revisions – Aspose.Cells Cloud"
 second_title: "Developer Guide"
-linktitle: "Accept All Revisions"
+linkTitle: "Accept All Revisions"
 type: docs
-url: /spreadsheet/accept-all-revisions
+url: /accept-all-revisions/
 aliases: []
 keywords: "Aspose.Cells, AcceptAllRevisions, spreadsheet, revisions"
 description: "Accept all revisions in a spreadsheet file using Aspose.Cells Cloud API."

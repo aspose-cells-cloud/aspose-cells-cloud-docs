@@ -2,7 +2,7 @@
 title: "Aspose.Cells Cloud Web API - Convert Excel Chart to Image - Free Online Tool"
 second_title: "Developer Guide"
 ArticleTitle: "How to Convert Spreadsheet Chart to Image: Step-by-Step Guide"
-linktitle: "Convert Chart to Image"
+linkTitle: "Convert Chart to Image"
 type: docs
 url: /convert-chart-to-image/
 keywords: "convert chart to image, Aspose.Cells, Excel chart export, PNG, SVG, JPEG, BMP, TIFF"

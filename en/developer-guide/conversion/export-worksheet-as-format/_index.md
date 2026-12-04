@@ -1,8 +1,6 @@
 ---
 title: "Export Worksheet – Aspose.Cells Cloud API v4 (PDF, PNG, SVG, CSV)"
-date: 2024-05-10T00:00:00Z
-lastmod: 2024-06-01T14:30:00Z
-linktitle: "Export Worksheet"
+linkTitle: "Export Worksheet"
 type: docs
 url: /export-worksheet-as-format/
 keywords: "Aspose Cells, export worksheet, cloud API, PDF, PNG, SVG, CSV, Excel conversion"

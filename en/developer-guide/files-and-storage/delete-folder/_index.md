@@ -1,7 +1,7 @@
 ---
 title: "Delete Folder"
 second_title: "Developer Guide"
-linktitle: "Delete folder"
+linkTitle: "Delete folder"
 type: docs
 url: /delete-folder/
 description: "Delete folders in Aspose.Cells Cloud storage using REST API with optional recursive removal."
@@ -29,7 +29,7 @@ DELETE https://api.aspose.cloud/v4.0/cells/storage/folder/{path}
 ### Security and Authentication
 
 Aspose.Cells Cloud uses **JWT token‑based authentication**.  
-Obtain an access token via the [authentication endpoint](/authentication/) and include it in the `Authorization` header as shown above.
+Obtain an access token via the [authentication endpoint](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/) and include it in the `Authorization` header as shown above.
 
 ```bash
 -H "Authorization: Bearer {access_token}"

@@ -1,15 +1,7 @@
 ---
 url: /convert-table-to-json/
 title: Convert Excel Table to JSON using Aspose.Cells Cloud API v4.0
-linktitle: "Convert Table To Json"
-summary: Step-by-step guide to convert Excel table data to JSON in one PUT request using Aspose.Cells Cloud API v4.0. Includes cURL, .NET, Java, Python, and Node.js SDK examples.
-tags:
-  - excel
-  - json
-  - conversion
-  - api
-  - cloud
-
+linkTitle: "Convert Table To Json"
 aliases:
   - /conversion/convert-table-to-json/
 weight: 100

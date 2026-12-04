@@ -2,7 +2,7 @@
 title: "Import CSV Data Into Spreadsheet"
 ArticleTitle: "Import CSV Data Into Spreadsheet – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Import CSV Data Into Spreadsheet"
+linkTitle: "Import CSV Data Into Spreadsheet"
 type: docs
 url: /import/data/csv
 aliases: []

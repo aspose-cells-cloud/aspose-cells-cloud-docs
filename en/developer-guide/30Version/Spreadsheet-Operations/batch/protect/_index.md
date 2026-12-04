@@ -6,12 +6,10 @@ keywords: "batch protect Excel files, Aspose.Cells Cloud API, Excel protection, 
 url: /batch/protect
 type: docs
 weight: 100
-lastmod: "2024-05-22"
-date: 2024-03-15
 aliases:
   - /cells/batch-protect-excel-files/
   - /cells/workbook/batch-protection/
-linktitle: "Batch Protect Excel Files"
+linkTitle: "Batch Protect Excel Files"
 ArticleTitle: "Batch Protect Excel Files with Aspose.Cells Cloud REST API"
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Delete a Picture from an Excel Worksheet – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Delete"
+linkTitle: "Delete"
 type: docs
 url: /pictures/delete/
 aliases: [/delete-a-specific-picture-from-excel-worksheet/]

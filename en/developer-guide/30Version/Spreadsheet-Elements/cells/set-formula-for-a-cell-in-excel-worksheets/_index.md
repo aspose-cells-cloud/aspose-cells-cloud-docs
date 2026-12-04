@@ -5,7 +5,7 @@ url: /set-formula-for-a-cell-in-excel-worksheets/
 weight: 80
 keywords: "Excel, Aspose.Cells, REST API, Set Formula, Worksheet, Cell, Cloud SDK, cURL"
 description: "Set Excel cell formulas using Aspose.Cells Cloud REST API with cURL or SDKs (C#, Java, Python, etc.)."
-linktitle: "Set Cell Formula"
+linkTitle: "Set Cell Formula"
 ArticleTitle: "Set Formula for a Cell in Excel Using Aspose.Cells Cloud REST API"
 ---
 

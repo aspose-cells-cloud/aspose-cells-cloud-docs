@@ -1,7 +1,5 @@
 ---
 title: Add CellArea to Conditional Formatting
-date: 2024-03-15T00:00:00Z
-lastmod: 2024-05-22T14:20:00Z
 url: /conditional-formattings/add-cell-area/
 description: "Add a CellArea like A1:C3 to an Excel conditional formatting rule using Aspose.Cells Cloud API v3.0"
 keywords: Aspose.Cells Cloud, REST API, Excel automation, conditional formatting API, cURL example, SDK for .NET, Java, Python, Go, cell range
@@ -9,7 +7,7 @@ weight: 30
 aliases:
   - /add-a-cell-area-for-format-condition/
 type: docs
-linktitle: "Add CellArea to CF"
+linkTitle: "Add CellArea to CF"
 ArticleTitle: "Add CellArea to Conditional Formatting in Aspose.Cells Cloud REST API v3.0"
 ---
 

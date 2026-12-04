@@ -1,7 +1,7 @@
 ---
 title: "Unhide an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Unhide"
+linkTitle: "Unhide"
 type: docs
 url: /worksheets/unhide/
 aliases: [/unhide-excel-worksheets/]

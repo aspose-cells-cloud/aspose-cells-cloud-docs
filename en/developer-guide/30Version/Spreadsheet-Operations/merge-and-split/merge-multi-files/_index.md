@@ -1,7 +1,7 @@
 ---
 title: "Merge Multiple Excel Files into a Single Workbook"
 second_title: "Developer Guide"
-linktitle: "Merge Multiple Excel Files"
+linkTitle: "Merge Multiple Excel Files"
 type: docs
 url: /merge-multi-files-into-excel/
 aliases: [/merge/multi-files/]

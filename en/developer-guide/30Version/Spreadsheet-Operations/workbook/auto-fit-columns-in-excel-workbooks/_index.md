@@ -1,7 +1,7 @@
 ---
 title: "Auto‑fit columns in an Excel file"
 second_title: "Developer Guide"
-linktitle: "Columns"
+linkTitle: "Columns"
 type: docs
 url: /autofit-columns-on-an-excel-file/
 aliases:

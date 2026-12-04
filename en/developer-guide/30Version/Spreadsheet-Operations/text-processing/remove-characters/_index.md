@@ -2,18 +2,12 @@
 url: /excel-remove-characters/
 title: Remove Characters from Excel – Aspose.Cells Cloud API (POST /cells/removecharacters)
 description: "Remove specific characters or substrings from Excel cells via Aspose.Cells Cloud API POST /cells/removecharacters"
-date: 2024-06-15
-lastmod: 2024-06-15
-tags:
-  - excel
-  - text-processing
-  - api
 keywords: "remove characters, Aspose.Cells, Excel API, text processing, cloud"
 aliases:
   - /text-processing/remove-characters/
 weight: 100
 type: docs
-linktitle: "Remove Characters from Excel"
+linkTitle: "Remove Characters from Excel"
 ArticleTitle: "Aspose.Cells Cloud API: Remove Characters from Excel Files"
 ---
 

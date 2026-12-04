@@ -2,14 +2,13 @@
 title: "Convert Worksheet to PDF, PNG, JPEG, SVG, TIFF & More – Aspose.Cells Cloud API"
 description: "Convert Excel worksheet to image or text formats using Aspose.Cells Cloud REST API with cURL and SDK examples"
 keywords: "worksheet conversion, Excel to image, Aspose.Cells Cloud API, convert worksheet to PNG, Excel to PDF, REST API export, SDK examples"
-date: 2024-06-15
 type: docs
 url: /convert-worksheet/
 aliases:
   - /cells/convert-worksheet-to-image/
   - /worksheets/conversion/
 weight: 130
-linktitle: "Convert Worksheet to Image"
+linkTitle: "Convert Worksheet to Image"
 ArticleTitle: "Convert Excel Worksheet to PDF, PNG, JPEG, SVG & More with Aspose.Cells Cloud API"
 ---
 

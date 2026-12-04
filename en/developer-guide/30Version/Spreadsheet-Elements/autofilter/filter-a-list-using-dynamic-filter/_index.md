@@ -6,9 +6,7 @@ aliases:
   [/filter-a-list-using-dynamic-filter/, /autofilter/add-a-dynamic-filter/]
 keywords: Aspose.Cells, dynamic filter, Excel API, REST, auto filter, cloud SDK
 weight: 65
-linktitle: "Add color filter"
-slug: add-dynamic-filter
-api_version: v3.0
+linkTitle: "Add color filter"
 type: docs
 ArticleTitle: "Apply Dynamic Filters in Excel with Aspose.Cells Cloud API"
 ---

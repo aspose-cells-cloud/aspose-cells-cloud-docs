@@ -1,7 +1,7 @@
 ---
 title: "Set Zoom for an Excel Worksheet – Aspose.Cells Cloud API v3.0"
 second_title: "Developer Guide"
-linktitle: "Zoom"
+linkTitle: "Zoom"
 type: docs
 url: /worksheets/zoom/
 aliases: [/set-zoom-in-excel-worksheet/]

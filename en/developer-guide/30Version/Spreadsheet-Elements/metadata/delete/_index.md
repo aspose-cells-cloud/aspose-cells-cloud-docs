@@ -1,7 +1,7 @@
 ---
 title: "Delete metadata from Excel files"
 second_title: "Developer Guide"
-linktitle: "Delete without using storage"
+linkTitle: "Delete without using storage"
 type: docs
 url: /metadata/delete/
 keywords: "Aspose.Cells, delete metadata, Excel API, workbook properties"

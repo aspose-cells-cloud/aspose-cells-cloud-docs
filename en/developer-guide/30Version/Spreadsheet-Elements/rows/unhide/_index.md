@@ -1,7 +1,7 @@
 ---
 title: "Unhide rows on an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Unhide"
+linkTitle: "Unhide"
 type: docs
 url: /rows/unhide/
 aliases: [/unhide-rows-in-excel-worksheet/]

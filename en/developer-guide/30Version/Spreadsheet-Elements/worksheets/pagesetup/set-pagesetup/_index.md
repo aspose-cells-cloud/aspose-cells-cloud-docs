@@ -1,7 +1,7 @@
 ---
 title: "Set page setup for a worksheet"
 second_title: "Developer Guide"
-linktitle: "Set page setup"
+linkTitle: "Set page setup"
 type: docs
 url: /set-page-setup/
 keywords: "Aspose.Cells, Excel, page setup, REST API, worksheet, cloud SDK"

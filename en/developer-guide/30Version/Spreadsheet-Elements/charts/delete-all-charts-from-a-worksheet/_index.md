@@ -7,7 +7,7 @@ weight: 30
 keywords: "Aspose.Cells, Cloud, delete, all charts, worksheet, REST API, DELETE, SDK"
 description: "Delete all charts from a worksheet via Aspose.Cells Cloud REST API v3.0: DELETE endpoint, auth, cURL, and SDK examples."
 ArticleTitle: "Delete All Charts from a Worksheet using Aspose.Cells Cloud API"
-linktitle: "Clear All Charts"
+linkTitle: "Clear All Charts"
 ---
 
 The **DeleteWorksheetCharts** API (`DELETE https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/charts`) is a REST endpoint provided by Aspose.Cells Cloud that removes all charts from a specified worksheet within a spreadsheet file, enabling developers to programmatically clean or reset chart content without manual intervention; it requires the file name and worksheet name as path parameters, with optional query parameters for folder and storage name to support flexible cloud-based file management.

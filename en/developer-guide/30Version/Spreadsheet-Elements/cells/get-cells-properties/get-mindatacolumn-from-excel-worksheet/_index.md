@@ -1,14 +1,12 @@
 ---
 title: "Get MinDataColumn – Aspose.Cells Cloud API Reference (v3.0)"
-date: 2023-11-15
-lastmod: 2024-05-22
 type: docs
 url: /get-mindatacolumn-from-excel-worksheet/
 weight: 110
 description: "Retrieve the zero-based index of the leftmost data column in an Excel worksheet via Aspose.Cells Cloud REST API v3.0."
 ArticleTitle: "Get MinDataColumn – Aspose.Cells Cloud API Reference (v3.0)"
 keywords: "mindatacolumn, leftmost data column, Excel API, REST API, Aspose.Cells, cloud spreadsheet, zero-based index, Aspose.Cells Cloud API v3.0"
-linktitle: "Get MinDataColumn"
+linkTitle: "Get MinDataColumn"
 ---
 
 The **GetWorksheetCell** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/{cellOrMethodName}`) retrieves cell data from a specified Excel worksheet using either a standard cell reference (e.g., "A1") or a method name such as "mindatacolumn" to return the zero-based index of the leftmost column containing data. Aspose.Cells Cloud supports this operation to simplify programmatic access to structured worksheet content, enabling developers to efficiently determine data boundaries without manual iteration.

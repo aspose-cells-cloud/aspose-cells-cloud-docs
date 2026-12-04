@@ -1,7 +1,7 @@
 ---
 title: "Working with Excel Charts"
 second_title: "Developer Guide"
-linktitle: "Charts"
+linkTitle: "Charts"
 type: docs
 url: /charts/
 aliases: [/working-with-charts/]
@@ -50,7 +50,7 @@ The Aspose.Cells Cloud API enables developers to programmatically work with thes
 | Get Second Category Axis    | GET         | `/cells/{file}/worksheets/{sheet}/charts/{chartIndex}/secondcategoryaxis/` | [Get Chart Second Category Axis](/cells/charts/second-category-axis/get/)                                  |
 | Get Second Value Axis       | GET         | `/cells/{file}/worksheets/{sheet}/charts/{chartIndex}/secondvalueaxis/`    | [Get Chart Second Value Axis](/cells/charts/second-value-axis/get/)                                        |
 | Update Category Axis        | POST        | `/cells/{file}/worksheets/{sheet}/charts/{chartIndex}/categoryaxis/`       | [Update Chart Category Axis](/cells/charts/category-axis/update/)                                          |
-| Update Value Axis           | POST        | `/cells/{file}/worksheets/{sheet}/charts/{chartIndex}/valueaxis/`          | [Update Chart Value Axis](/cells/charts/value-axis/update/)                                                |
+| Update Value Axis           | POST        | `/cells/{file}/worksheets/{sheet}/charts/{chartIndex}/valueaxis/`          | [Update Chart Value Axis](/cells/update-chart-value-axis/)                                                |
 | Update Second Category Axis | POST        | `/cells/{file}/worksheets/{sheet}/charts/{chartIndex}/secondcategoryaxis/` | [Update Chart Second Category Axis](/cells/charts/second-category-axis/update/)                            |
 | Update Second Value Axis    | POST        | `/cells/{file}/worksheets/{sheet}/charts/{chartIndex}/secondvalueaxis/`    | [Update Chart Second Value Axis](/cells/charts/second-value-axis/update/)                                  |
 
@@ -75,6 +75,6 @@ The Aspose.Cells Cloud API enables developers to programmatically work with thes
 - [Get Chart Second Category Axis](/cells/charts/second-category-axis/get/)
 - [Get Chart Second Value Axis](/cells/charts/second-value-axis/get/)
 - [Update Chart Category Axis](/cells/charts/category-axis/update/)
-- [Update Chart Value Axis](/cells/charts/value-axis/update/)
+- [Update Chart Value Axis](/cells/update-chart-value-axis/)
 - [Update Chart Second Category Axis](/cells/charts/second-category-axis/update/)
 - [Update Chart Second Value Axis](/cells/charts/second-value-axis/update/)

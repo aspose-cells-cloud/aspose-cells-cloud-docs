@@ -16,7 +16,7 @@ keywords:
   - "GET chart title"
 description: "Retrieve a chart title from an Excel worksheet using Aspose.Cells Cloud REST API with cURL or SDKs."
 ArticleTitle: "Get Chart Title from a Worksheet"
-linktitle: "Get Chart Title"
+linkTitle: "Get Chart Title"
 ---
 
 The **GetWorksheetChartTitle** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/charts/{chartIndex}/title`) retrieves the title description of a specific chart stored in a worksheet of an Excel workbook via Aspose.Cells Cloud, requiring the file name, worksheet name, and chart index as path parameters, and optionally supporting folder and storage name query parameters to locate the source file.

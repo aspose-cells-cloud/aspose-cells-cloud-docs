@@ -1,7 +1,7 @@
 ---
 title: "Convert Excel Range to CSV – Aspose.Cells Cloud API"
 ArticleTitle: "How to Convert a Local Spreadsheet Range to a CSV File: Step-by-Step Guide"
-linktitle: "Convert Range to CSV"
+linkTitle: "Convert Range to CSV"
 type: docs
 url: /convert-range-to-csv/
 keywords: "Aspose.Cells, Convert Range to CSV, Excel to CSV, Excel API, Cloud Spreadsheet, REST API, XLSX to CSV, Aspose.Cells Cloud"

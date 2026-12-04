@@ -2,7 +2,7 @@
 title: "How to Run Aspose.Cells Cloud Docker Container"
 second_title: "Document"
 ArticleTitle: "How to Run Aspose.Cells Cloud Docker Container"
-linktitle: "Container Run"
+linkTitle: "Container Run"
 type: docs
 url: /run-aspose-cells-cloud-docker-container/
 description: "Learn how to launch Aspose.Cells Cloud in a Docker container on Windows Server 2022. Step‑by‑step commands for trial, metered‑billing, license‑billing, storage setup, and health‑check."

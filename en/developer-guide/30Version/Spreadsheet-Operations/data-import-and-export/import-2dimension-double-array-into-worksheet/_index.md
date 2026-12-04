@@ -1,16 +1,10 @@
 ---
 title: "Import 2‑Dimension Double Array into Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Import 2‑dimension double array"
+linkTitle: "Import 2‑dimension double array"
 type: docs
-url: /import-a-2D-double-array-into-excel-worksheet/
-aliases:
-  [
-    /import-2dimension-double-array-into-excel-worksheet/,
-    /import-2dimension-double-array-into-worksheet/,
-    /import-data/2dimension-double-array/,
-    /import/2dimension-double-array/,
-  ]
+url: /import-a-2d-double-array-into-excel-worksheet/
+aliases: [/import-2dimension-double-array-into-excel-worksheet/, /import-2dimension-double-array-into-worksheet/, /import-data/2dimension-double-array/, /import/2dimension-double-array/, /import-a-2D-double-array-into-excel-worksheet/]
 keywords: "Import 2‑Dimension Double Array, Excel, Aspose Cells Cloud, REST API, Spreadsheet, Data Import"
 description: "Import a 2D double array into Excel using Aspose.Cells Cloud REST API with Import2DimensionDoubleArrayOption."
 weight: 100

@@ -6,7 +6,7 @@ aliases: [/add-hyperlinks-to-excel-worksheet/]
 keywords: "Aspose.Cells, add hyperlink, Excel REST API, cloud SDK"
 description: "Add hyperlinks to Excel worksheets using Aspose.Cells Cloud API PUT /cells/{name}/worksheets/{sheetName}/hyperlinks"
 weight: 100
-linktitle: "Add Hyperlink"
+linkTitle: "Add Hyperlink"
 ArticleTitle: "Add Hyperlink to Excel Worksheet via Aspose.Cells Cloud REST API"
 ---
 

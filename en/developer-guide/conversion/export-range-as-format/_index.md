@@ -1,9 +1,7 @@
 ---
 title: "Export Excel Range to PDF, PNG, CSV – Aspose.Cells Cloud API"
-date: 2024-05-15
-lastmod: 2024-05-15
 description: "Export Excel ranges to PDF, PNG, SVG, CSV, and more via Aspose.Cells Cloud API—no local download needed."
-linktitle: "Export Range as Format"
+linkTitle: "Export Range as Format"
 type: docs
 url: /export-range-as-format/
 keywords: "Aspose.Cells Cloud, export Excel range, PDF, PNG, CSV, SVG, cloud API, spreadsheet conversion, range to format"

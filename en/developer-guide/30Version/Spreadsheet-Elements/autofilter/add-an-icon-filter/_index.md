@@ -1,7 +1,7 @@
 ---
 title: "Add an Icon Filter to an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Add icon filter"
+linkTitle: "Add icon filter"
 type: docs
 url: /autofilter/add-icon-filter/
 aliases: [/add-an-icon-filter/, /autofilter/add-an-icon-filter/]
@@ -108,7 +108,7 @@ curl -v "https://api.aspose.cloud/v3.0/cells/Book1.xlsx/worksheets/Sheet1/autoFi
 
 {{< /tabs >}}
 
-For other AutoFilter capabilities, see the documentation on **[Add Color Filter](/autofilter/add-color-filter/)**, **[Add Date Filter](/autofilter/add-date-filter/)**, and **[Clear AutoFilter](/autofilter/clear-autofilter/)**.
+For other AutoFilter capabilities, see the documentation on **[Add Color Filter](/autofilter/add-color-filter/)**, **[Add Date Filter](/autofilter/add-date-filter/)**, and **[Clear AutoFilter](/cells/delete-filter/)**.
 
 ### Use Aspose.Cells Cloud SDKs
 

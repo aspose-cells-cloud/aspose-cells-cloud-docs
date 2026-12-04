@@ -2,7 +2,7 @@
 title: "Replace Text in Excel Without Uploading – Find & Replace API"
 description: "Replace Excel content locally using Aspose.Cells Cloud API—secure, batch find-and-replace without uploading files."
 keywords: "Excel find replace, Aspose.Cells Cloud API, local spreadsheet processing, bulk text replacement"
-linktitle: "Replace Spreadsheet Content"
+linkTitle: "Replace Spreadsheet Content"
 url: /replace-spreadsheet-content/
 type: docs
 weight: 100
@@ -106,7 +106,7 @@ Content-Disposition: attachment; filename="updated_file.xlsx"
 - **Dynamic template population**  
   Insert values into template workbooks (e.g., replacing `{{DATE}}` or `{{TOTAL}}`) without uploading.
 
-> For large-scale batch operations, see [Batch File Operations](/batch-operations/).
+> For large-scale batch operations, see [Batch File Operations](/cells/data-processing/).
 
 ## Why Use Aspose.Cells Cloud Find & Replace?
 

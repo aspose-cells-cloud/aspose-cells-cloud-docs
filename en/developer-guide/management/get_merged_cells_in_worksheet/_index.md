@@ -2,9 +2,9 @@
 title: "GetMergedCellsInWorksheet"
 ArticleTitle: "Get Merged Cells in Worksheet – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Get Merged Cells In Worksheet"
+linkTitle: "Get Merged Cells In Worksheet"
 type: docs
-url: /spreadsheet/merged-cells
+url: /get-merged-cells-in-worksheet/
 aliases: []
 keywords: "Aspose Cells, merged cells, worksheet, API"
 description: "Get all merged cell area from a local spreadsheet worksheet."

@@ -1,8 +1,6 @@
 ---
 title: "Export Excel Table to PDF, PNG, CSV via Aspose.Cells Cloud"
-lastmod: 2024-03-15
-date: 2020-01-01
-linktitle: "Export Table to Image"
+linkTitle: "Export Table to Image"
 type: docs
 url: /export-table-as-format/
 keywords: "Aspose.Cells Cloud, export table, Excel table to PDF, REST API, cloud conversion, JWT auth"

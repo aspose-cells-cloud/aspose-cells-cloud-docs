@@ -1,7 +1,7 @@
 ---
 title: Range Sort
 second_title: "Developer Guide"
-linktitle: "Sort"
+linkTitle: "Sort"
 type: docs
 keywords: "Range Sort, Aspose.Cells Cloud, REST API, Spreadsheet, Excel, API"
 url: /ranges/sort/

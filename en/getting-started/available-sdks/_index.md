@@ -1,15 +1,12 @@
 ---
 title: "Available Aspose.Cells Cloud SDKs"
 ArticleTitle: "Available Aspose.Cells Cloud SDKs: C#, Java, PHP, Python, Ruby, Node.js, Go, Perl"
-LinkTitle: "Available SDKs"
+linkTitle: "Available SDKs"
 type: docs
 url: /available-sdks/
 description: "Use Aspose.Cells Cloud SDKs for C#, Java, Python, and more to build, convert, and manage Excel files in the cloud — no local Office required. Fast, secure, and scalable for enterprise apps."
 weight: 30
 keywords: "Aspose.Cells Cloud SDKs, C#, Java, PHP, Python, Ruby, Node.js, Go, Perl, Excel, Cloud API"
-date: 2024-04-15T00:00:00Z
-lastmod: 2024-06-10T08:30:00Z
-canonical: /available-sdks/
 ---
 
 ## Why Use Aspose.Cells Cloud SDK
@@ -28,7 +25,7 @@ The SDK provides a concise, clear API that lets developers quickly integrate it 
 
 ### Reduce costs
 
-Using Aspose.Cells Cloud SDK can reduce the operating costs of your business by avoiding the need to purchase and maintain expensive on‑premise Office software or servers. Explore our flexible [Pricing Plans](/pricing/) to find the best fit for your use case.
+Using Aspose.Cells Cloud SDK can reduce the operating costs of your business by avoiding the need to purchase and maintain expensive on‑premise Office software or servers. Explore our flexible [Pricing Plans](/cells/pricing-plan/) to find the best fit for your use case.
 
 ### SDK Overview
 
@@ -124,11 +121,11 @@ convertedData, httpResponse, err := instance.ConvertSpreadsheet(&amp;ConvertSpre
 
 **Prerequisites** – .NET 6+ / Java 8+ / PHP 7.4+ / Python 3.7+ / Ruby 2.6+ / Node 12+ / Go 1.16+ / Perl 5.30+. You also need a valid Aspose Cloud client ID and client secret.
 
-All SDKs are tested against Aspose.Cells Cloud API v22.11+. For API version compatibility details, see [API Version Support](/api-version-support/).
+All SDKs are tested against Aspose.Cells Cloud API v22.11+. For API version compatibility details, see [API Version Support](/cells/new-features/).
 
 **Sample API request & response** – converting an Excel workbook to PDF:
 
-For a full reference, including authentication headers, request body structure, and example responses, see the [REST API Reference](/reference/cells-cloud-api/).
+For a full reference, including authentication headers, request body structure, and example responses, see the [REST API Reference](https://reference.aspose.cloud/cells/).
 
 ```json
 {

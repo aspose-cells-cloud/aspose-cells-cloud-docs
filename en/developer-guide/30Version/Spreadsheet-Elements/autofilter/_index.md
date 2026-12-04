@@ -1,7 +1,7 @@
 ---
 title: "Working with Excel AutoFilter"
 second_title: "Developer Guide"
-linktitle: "AutoFilter"
+linkTitle: "AutoFilter"
 type: docs
 url: /autofilter/
 aliases: [/working-with-autofilter/]
@@ -9,16 +9,6 @@ keywords: "AutoFilter, Aspose.Cells Cloud, Excel filter, color filter, date filt
 description: "Learn to add, edit, and delete Excel AutoFilters (color, date, dynamic, number, text, blank, non-blank) using Aspose.Cells Cloud REST APIs. Includes code samples in C#, Python, Java, Node.js, and more."
 weight: 100
 ArticleTitle: "Working with Excel AutoFilter – Aspose.Cells Cloud Documentation"
-date: 2024-03-15
-last_modified: 2024-06-10
-tags:
-  - autofilter
-  - excel
-  - filtering
-  - aspose.cells
-categories:
-  - cloud
-  - cells
 ---
 
 AutoFilter is the quickest way to display only the items you need from a worksheet. The AutoFilter feature lets users filter a list based on specified criteria—by text, numbers, or dates.
@@ -90,13 +80,13 @@ Aspose.Cells Cloud provides multiple APIs to apply various filter types, such as
 - [How to add a custom filter (text/number/date) in an Excel worksheet](/cells/autofilter/add-filter/) – **Method:** POST, **Endpoint:** `/cells/autofilter/add-filter/`
 - [How to add an icon filter in an Excel worksheet](/cells/autofilter/add-icon-filter/) – **Method:** POST, **Endpoint:** `/cells/autofilter/add-icon-filter/`
 - [How to delete a date filter in an Excel worksheet](/cells/autofilter/delete-a-date-filter/) – **Method:** DELETE, **Endpoint:** `/cells/autofilter/delete-a-date-filter/`
-- [How to delete a filter in an Excel worksheet](/cells/autofilter/delete/) – **Method:** DELETE, **Endpoint:** `/cells/autofilter/delete/`
+- [How to delete a filter in an Excel worksheet](/cells/delete-filter/) – **Method:** DELETE, **Endpoint:** `/cells/autofilter/delete/`
 - [How to get an AutoFilter description from an Excel worksheet](/cells/autofilter/get/) – **Method:** GET, **Endpoint:** `/cells/autofilter/get/`
 - [How to match all blank cells in an Excel worksheet](/cells/autofilter/match-all-blank/) – **Method:** POST, **Endpoint:** `/cells/autofilter/match-all-blank/`
 - [How to match all non-blank cells in an Excel worksheet](/cells/autofilter/match-all-non-blank/) – **Method:** POST, **Endpoint:** `/cells/autofilter/match-all-non-blank/`
 - [How to refresh an AutoFilter in an Excel worksheet](/cells/autofilter/refresh/) – **Method:** POST, **Endpoint:** `/cells/autofilter/refresh/`
 
-> _Note:_ Icon filters are now managed via Conditional Formatting APIs. For details, see the [Conditional Formatting Guide](/conditional-formatting/).
+> _Note:_ Icon filters are now managed via Conditional Formatting APIs. For details, see the [Conditional Formatting Guide](/cells/conditional-formattings/).
 
 **Prerequisites**
 

@@ -1,7 +1,7 @@
 ---
 title: "Convert an Excel file to another format or save it differently."
 second_title: "Developer Guide"
-linktitle: "Conversion and Save As"
+linkTitle: "Conversion and Save As"
 type: docs
 url: /conversion-and-save-as/
 aliases: [/convert-excel/, /convert/]
@@ -104,7 +104,7 @@ The following articles explain each API in detail and include additional cURL an
 - [Save an Excel file as a different format](/cells/save-an-excel-file-as-other-formats-files)
 - [Convert an Excel file to a CSV file](/cells/convert-excel-file-to-csv-file)
 - [Convert an Excel file to a DOCX file](/cells/convert-excel-file-to-docx-file)
-- [Convert an Excel file to an HTML file](/cells/convert-excel-file-to-html-file)
+- [Convert an Excel file to an HTML file](/cells/excel-to-html/)
 - [Convert an Excel file to a JSON file](/cells/convert-excel-file-to-json-file)
 - [Convert an Excel file to a Markdown file](/cells/convert-excel-file-to-markdown-file)
 - [Convert an Excel file to a PDF file](/cells/convert-excel-file-to-pdf-file)

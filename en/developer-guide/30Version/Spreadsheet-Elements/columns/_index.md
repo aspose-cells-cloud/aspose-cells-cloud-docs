@@ -1,6 +1,6 @@
 ---
 title: "Working with Excel columns"
-linktitle: "Columns"
+linkTitle: "Columns"
 type: docs
 url: /columns/
 aliases: [/working-with-columns/]
@@ -8,8 +8,6 @@ keywords: "Excel columns, Aspose.Cells Cloud API, REST API, spreadsheet automati
 description: "Aspose.Cells Cloud API: Get, add, copy, hide, unhide, group, ungroup, delete Excel worksheet columns with REST examples"
 weight: 100
 ArticleTitle: "Working with Excel Columns – Aspose.Cells Cloud Documentation"
-date: 2024-05-10
-lastmod: 2024-05-10
 ---
 
 ## Working with Columns on an Excel file
@@ -24,12 +22,12 @@ Aspose.Cells Cloud supports 8 core column operations via its REST API. Below are
 - cURL/SDK examples
 - Response schema & error codes
 
-- [How to get a column from an Excel worksheet.](/cells/columns/get/)
+- [How to get a column from an Excel worksheet.](/cells/get-column-details/)
 - [How to add an empty column to an Excel worksheet.](/cells/columns/add/)
 - [How to copy columns on an Excel worksheet.](/cells/columns/copy/)
 - [How to hide columns on an Excel worksheet.](/cells/columns/hide/)
 - [How to unhide columns on an Excel worksheet.](/cells/columns/unhide/)
-- [How to group columns on an Excel worksheet.](/cells/columns/group/)
+- [How to group columns on an Excel worksheet.](/cells/group-columns/)
 - [How to ungroup columns on an Excel worksheet.](/cells/columns/ungroup/)
 - [How to delete a column from an Excel worksheet.](/cells/columns/delete/)
 

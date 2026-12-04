@@ -2,7 +2,7 @@
 title: "Aspose.Cells Cloud Docker Core Functionality: Spreadsheet Conversion, Merging, Splitting, Protecting, Data Processing, and More."
 second_title: "Document"
 ArticleTitle: "Aspose.Cells Cloud Docker Core Functionality"
-linktitle: "Features"
+linkTitle: "Features"
 type: docs
 url: /docker-container-features/
 description: "Run the Aspose.Cells Cloud API locally with the Aspose.Cells Cloud Docker Container—a Docker‑based, containerized service that delivers full spreadsheet processing, privacy, and offline capability without using Aspose’s public cloud."

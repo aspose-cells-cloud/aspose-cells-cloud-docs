@@ -1,22 +1,15 @@
 ---
 title: "Create Folder – Aspose.Cells Cloud API"
 second_title: "Aspose.Cells Cloud Documentation"
-linktitle: "Create Folder"
+linkTitle: "Create Folder"
 type: docs
 url: /create-folder/
 keywords: "Aspose.Cells, Cloud API, Create Folder, Storage Management, Excel"
 description: "Create a new folder in Aspose.Cells Cloud storage via REST API with cURL and SDK examples for 8 languages."
 weight: 100
-date: 2024-03-15T10:00:00Z
-lastmod: 2024-05-22T14:30:00Z
-canonical_url: "https://reference.aspose.cloud/cells/create-folder/"
 aliases:
   - "/create-folder"
   - "/cells/create-folder"
-tags:
-  - storage
-  - api
-  - rest
 ArticleTitle: "Aspose.Cells Cloud API: Create Folder in Storage"
 ---
 The **CreateFolder** API (`PUT https://api.aspose.cloud/v4.0/cells/storage/folder/{path}`) in Aspose.Cells Cloud creates a new folder at the specified path within the cloud storage, enabling structured organization of Excel files and resources; it accepts an optional `storageName` query parameter to target a specific storage instance and returns no content on success.
@@ -131,8 +124,8 @@ The [OpenAPI specification](https://raw.githubusercontent.com/aspose-cells-cloud
 
 ### See Also
 
-- [Manage Storage](/storage/) — Learn about Aspose.Cells Cloud storage concepts and configuration.
-- [List Folders](/list-folders/) — Retrieve directory contents from cloud storage.
+- [Manage Storage](/cells/files-and-storage/) — Learn about Aspose.Cells Cloud storage concepts and configuration.
+- [List Folders](/cells/get-files-list/) — Retrieve directory contents from cloud storage.
 - [Delete Folder](/delete-folder/) — Remove an empty folder from storage.
 
 > _Last updated: March 2024 | API version: v4.0_

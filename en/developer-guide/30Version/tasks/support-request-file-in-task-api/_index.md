@@ -8,7 +8,7 @@ keywords: "Aspose.Cells, REST API, Excel, Cloud"
 description: "Aspose.Cells Cloud API enables task-based processing of request files for Excel workbooks."
 weight: 100
 ArticleTitle: "Support Request File in Aspose.Cells Task API"
-linktitle: "Support Request File"
+linkTitle: "Support Request File"
 ---
 The **PostRunTask** API (`POST https://api.aspose.cloud/v3.0/cells/task/runtask`) in Aspose.Cells Cloud enables users to execute predefined tasks—such as document conversion, formatting, or data extraction—by submitting a structured TaskData object in the request body, returning the processed result as a binary stream.
 

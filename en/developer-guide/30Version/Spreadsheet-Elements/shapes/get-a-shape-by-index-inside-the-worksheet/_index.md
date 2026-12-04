@@ -1,7 +1,7 @@
 ---
 title: "Get a shape by index on an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Get"
+linkTitle: "Get"
 type: docs
 url: /shapes/get/
 aliases: [/get-a-shape-by-index-inside-the-worksheet/]

@@ -1,7 +1,7 @@
 ---
 title: "Delete a shape by index on an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Delete"
+linkTitle: "Delete"
 type: docs
 url: /shapes/delete/
 aliases: [/delete-a-shape-by-index-inside-the-worksheet/]

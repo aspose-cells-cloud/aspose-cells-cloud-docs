@@ -6,7 +6,7 @@ aliases: [/get-conditional-formattings-of-worksheet/]
 keywords: "Aspose.Cells Cloud, REST API, Excel, Conditional Formatting, Worksheet, Conditional Formatting API"
 description: "Get all conditional formatting rules from a worksheet via Aspose.Cells Cloud REST API with cURL and SDK examples"
 weight: 100
-linktitle: "Get Conditional Formatting Rules"
+linkTitle: "Get Conditional Formatting Rules"
 ArticleTitle: "Get All Conditional Formatting Rules from Worksheet via Aspose.Cells Cloud API"
 ---
 

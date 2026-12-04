@@ -1,13 +1,11 @@
 ---
 title: "Copy Rows on an Excel Worksheet"
 second_title: "Aspose.Cells Cloud Document"
-linktitle: "Copy"
+linkTitle: "Copy"
 type: docs
 url: /rows/copy/
 aliases: [/copy-rows-in-excel-worksheet/]
 description: "Copy Excel rows via Aspose.Cells Cloud REST API v3.0 using source/destination indices and row count."
-api_version: "v3.0"
-method: "POST"
 weight: 30
 ArticleTitle: "Copy Rows in Excel with Aspose.Cells Cloud REST API v3.0"
 keywords: "Aspose.Cells Cloud, copy rows Excel, worksheet row copy, REST API copy rows, copy rows programmatically, Excel automation, copy entire rows, row copy API, Aspose.Cells Cloud SDK, copy rows between worksheets"

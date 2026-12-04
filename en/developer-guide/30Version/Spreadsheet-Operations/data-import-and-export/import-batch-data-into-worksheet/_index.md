@@ -1,7 +1,7 @@
 ---
 title: "Import Batch Data into Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Import batch data"
+linkTitle: "Import batch data"
 type: docs
 url: /import-batch-data-into-excel/
 aliases:

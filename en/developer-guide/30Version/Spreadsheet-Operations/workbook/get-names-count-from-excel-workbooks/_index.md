@@ -1,7 +1,7 @@
 ---
 title: "Get Names from an Excel Workbook"
 second_title: "Developer Guide"
-linktitle: "Names"
+linkTitle: "Names"
 type: docs
 url: /get-names-from-an-excel-file/
 aliases:

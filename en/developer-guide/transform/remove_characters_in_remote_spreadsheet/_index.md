@@ -2,9 +2,9 @@
 title: "Remove Characters In Remote Spreadsheet"
 ArticleTitle: "Remove Characters In Remote Spreadsheet – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Remove Characters In Remote Spreadsheet"
+linkTitle: "Remove Characters In Remote Spreadsheet"
 type: docs
-url: /{name}/worksheets/{worksheet}/range/{range}/content/remove/characters
+url: /remove-characters-in-remote-spreadsheet/
 aliases: []
 keywords: "Aspose.Cells, Remove Characters, Text Processing"
 description: "Remove specific characters, symbols, or substrings from a range in a remote Excel file using Aspose.Cells Cloud API"

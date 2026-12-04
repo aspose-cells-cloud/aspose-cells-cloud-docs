@@ -2,7 +2,7 @@
 title: "Worksheet Conversion – Aspose.Cells Cloud API Documentation"
 second_title: "Developer Guide"
 ArticleTitle: "How to Convert Local Worksheet Spreadsheet Data to an Image File: Step‑by‑Step Guide"
-linktitle: "Convert Worksheet to Image"
+linkTitle: "Convert Worksheet to Image"
 type: docs
 url: /convert-worksheet-to-image/
 keywords: "Aspose.Cells Cloud, worksheet to image, convert worksheet to image, Excel to PNG, Excel to SVG, Excel to TIFF, Excel to JPEG, Excel to BMP, image conversion API, REST API, spreadsheet image export, SDK examples"

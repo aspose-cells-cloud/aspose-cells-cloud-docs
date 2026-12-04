@@ -1,7 +1,7 @@
 ---
 title: "Get a Specific Document Property"
 second_title: "Developer Guide"
-linktitle: "Get"
+linkTitle: "Get"
 type: docs
 url: /document-properties/get/
 aliases: [/get-a-particular-document-property/]

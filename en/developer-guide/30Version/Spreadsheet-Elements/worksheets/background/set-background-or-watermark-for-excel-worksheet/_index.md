@@ -2,7 +2,7 @@
 title: "Set background on an Excel worksheet"
 ArticleTitle: "Set background on an Excel worksheet – Aspose.Cells Cloud API Guide"
 second_title: "Developer Guide"
-linktitle: "Add"
+linkTitle: "Add"
 type: docs
 url: /worksheets/background/add/
 aliases: [/set-background-or-watermark-for-excel-worksheet/]

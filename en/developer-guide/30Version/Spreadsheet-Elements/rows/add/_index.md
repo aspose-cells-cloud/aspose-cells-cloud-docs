@@ -1,7 +1,7 @@
 ---
 title: "How to Add Rows to an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Add"
+linkTitle: "Add"
 type: docs
 url: /rows/add/
 keywords: "Aspose.Cells, add rows, Excel API, REST, C#, Java, Python, Node.js"

@@ -2,7 +2,7 @@
 title: "Add Top 10 Filter to an Excel Worksheet (Aspose.Cells Cloud)"
 ArticleTitle: "Add Top 10 Filter to an Excel Worksheet – Aspose.Cells Cloud"
 second_title: "Developer Guide"
-linktitle: "Add top 10 filter"
+linkTitle: "Add top 10 filter"
 type: docs
 url: /autofilter/add-top-10-filter/
 aliases:

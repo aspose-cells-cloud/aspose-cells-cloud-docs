@@ -1,7 +1,7 @@
 ---
 title: "Group Columns on an Excel Worksheet"
-secondtitle: "Aspose.Cells Cloud API Documentation"
-linktitle: "Group Columns"
+second_title: "Aspose.Cells Cloud API Documentation"
+linkTitle: "Group Columns"
 url: /group-columns/
 description: "Group Excel columns programmatically using Aspose.Cells Cloud API v3.0 PostGroupWorksheetColumns operation"
 keywords:
@@ -16,7 +16,6 @@ keywords:
   ]
 weight: 100
 type: docs
-date: 2023-11-15
 aliases:
   - /cells/group-columns/
   - /excel/group-columns/

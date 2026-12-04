@@ -2,9 +2,9 @@
 title: "Aspose.Cells Cloud – Migration from v3.0 to v4.0"
 second_title: "Document"
 ArticleTitle: "Migrating to Aspose.Cells Cloud 4.0: The Complete Migration Series at a Glance"
-linktitle: "Migration"
+linkTitle: "Migration"
 type: docs
-url: /
+url: /migration/
 description: "Aspose.Cells Cloud – Migration from v3.0 to v4.0: convert, merge, split, encrypt Excel files in the cloud. Free 150 calls/month, 8 SDKs, RESTful."
 weight: 80
 keywords: "Aspose.Cells Cloud, Excel API, migration, spreadsheet conversion, merge Excel, split Excel, protect Excel, cloud spreadsheet SDK, REST API, Excel processing"
@@ -65,12 +65,12 @@ The conversion guide is the definitive treatment of this shift, including the pa
 
 | Guide                                                                    | Controller                  | Endpoints 3.0 → 4.0 | Character of the change                           | Risk                          |
 | ------------------------------------------------------------------------ | --------------------------- | ------------------- | ------------------------------------------------- | ----------------------------- |
-| [Text Processing](text-processing-migration/_index.md)                   | Text Processing             | 8 → 16              | Superset; two new operations; route restructure   | 🟢 Low, one 🟡 step           |
-| [Search & Replace](search-and-replace-migration/_index.md)               | Search                      | 4 → 14              | Category expansion; broken links; all text items  | 🟢 Low                        |
-| [Data Processing](migrating-data-processing-to-4-0.md)                   | Data Processing / Transform | 13 → 10             | Consolidation plus merge, split and CSV import    | 🟡 Medium                     |
-| [Conversion](migrating-conversion-apis-to-4-0.md)                        | Conversion                  | 14 → 28             | Granularity plus request-shape rewrite; real gaps | 🟡–🔴 Medium-high             |
-| [Protection & Encryption](protection-and-encryption-migration/_index.md) | Protection                  | 10 → 3              | Pure consolidation; controls removed              | 🟡 Medium                     |
-| [APIs Not Migratable](apis-not-migratable-to-4-0.md)                     | 25 controllers              | 291 → 0             | No 4.0 implementation                             | 🔴 Blocker for some workloads |
+| [Text Processing](/cells/migrating-text-processing/)                   | Text Processing             | 8 → 16              | Superset; two new operations; route restructure   | 🟢 Low, one 🟡 step           |
+| [Search & Replace](/cells/migrating-search-and-replace/)               | Search                      | 4 → 14              | Category expansion; broken links; all text items  | 🟢 Low                        |
+| [Data Processing](/cells/migrating-data-processing/)                   | Data Processing / Transform | 13 → 10             | Consolidation plus merge, split and CSV import    | 🟡 Medium                     |
+| [Conversion](/cells/migrating-conversion/)                        | Conversion                  | 14 → 28             | Granularity plus request-shape rewrite; real gaps | 🟡–🔴 Medium-high             |
+| [Protection & Encryption](/cells/migrating-protection/) | Protection                  | 10 → 3              | Pure consolidation; controls removed              | 🟡 Medium                     |
+| [APIs Not Migratable](/cells/migration/#the-six-guides-at-a-glance)                     | 25 controllers              | 291 → 0             | No 4.0 implementation                             | 🔴 Blocker for some workloads |
 
 ### Text Processing — 8 to 16 endpoints
 
@@ -134,10 +134,9 @@ Read the guide that matches your controller, verify the behaviour that the mappi
 
 ## Related Resources
 
-- [API Version Migration Guide](../../docs/API-Version-Migration.md)
-- [Text Processing: 3.0 → 4.0](text-processing-migration/_index.md)
-- [Search & Replace: 3.0 → 4.0](search-and-replace-migration/_index.md)
-- [Data Processing: 3.0 → 4.0](migrating-data-processing-to-4-0.md)
-- [Conversion: 3.0 → 4.0](migrating-conversion-apis-to-4-0.md)
-- [Protection & Encryption: 3.0 → 4.0](protection-and-encryption-migration/_index.md)
-- [APIs Not Migratable to 4.0](apis-not-migratable-to-4-0.md)
+- [Text Processing: 3.0 → 4.0](/cells/migrating-text-processing/)
+- [Search & Replace: 3.0 → 4.0](/cells/migrating-search-and-replace/)
+- [Data Processing: 3.0 → 4.0](/cells/migrating-data-processing/)
+- [Conversion: 3.0 → 4.0](/cells/migrating-conversion/)
+- [Protection & Encryption: 3.0 → 4.0](/cells/migrating-protection/)
+- [APIs Not Migratable to 4.0](/cells/migration/#the-six-guides-at-a-glance)

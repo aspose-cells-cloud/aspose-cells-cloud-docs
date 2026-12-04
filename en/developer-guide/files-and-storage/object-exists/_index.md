@@ -2,7 +2,7 @@
 title: "Object Exists API – Check File/Folder Presence in Aspose.Cells Cloud"
 second_title: "Developer Guide"
 ArticleTitle: "Object Exists API – Verify File or Folder Presence in Aspose.Cells Cloud"
-linktitle: "Object Exists"
+linkTitle: "Object Exists"
 type: docs
 url: /object-exists/
 keywords: "Aspose.Cells, cloud storage, object exists, file existence, folder existence, API"

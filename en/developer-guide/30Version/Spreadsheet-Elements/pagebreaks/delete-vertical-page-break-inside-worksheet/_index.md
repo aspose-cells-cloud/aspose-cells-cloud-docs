@@ -1,19 +1,9 @@
 ---
 title: "Delete Vertical Page Break | Aspose.Cells Cloud REST API"
-date: 2024-03-15
-lastmod: 2024-03-15
 description: "Learn how to delete a vertical page break from an Excel worksheet using the Aspose.Cells Cloud REST API v3.0. Includes cURL examples, error codes, and SDK snippets in C#, Java, Python, Node.js, and Go."
-tags:
-  - "page-break"
-  - "excel-api"
-  - "rest-api"
-categories:
-  - "cells"
-  - "api-reference"
 weight: 100
-draft: false
-slug: delete-vertical-page-break
-api_version: v3.0
+url: /delete-vertical-page-break-inside-worksheet/
+type: docs
 ---
 
 The **DeleteVerticalPageBreak** API (`DELETE https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/verticalpagebreaks/{index}`) enables developers to remove a specific vertical page break from a worksheet in an Excel workbook via the Aspose.Cells Cloud REST API, using the workbook name, worksheet name, and zero-based index of the page break as required path parameters.

@@ -2,13 +2,10 @@
 title: "Getting Started with Aspose.Cells Cloud API – Process Excel Files in 3 Steps"
 second_title: "Document"
 ArticleTitle: "Aspose.Cells Cloud Getting Started"
-linktitle: "Getting Started"
+linkTitle: "Getting Started"
 type: docs
 url: /getting-started/
 description: "Upload, convert to PDF, download Excel files using Aspose.Cells Cloud REST API with cURL in 3 steps"
-draft: false
-tags: ["excel", "cloud", "api", "curl", "pdf-conversion"]
-categories: ["cells", "getting-started"]
 weight: 20
 keywords: "Aspose.Cells Cloud, Excel API, spreadsheet conversion, Excel to PDF, cloud spreadsheet, Aspose.Cells Cloud API, excel api, convert excel to pdf online, cloud spreadsheet automation"
 ---

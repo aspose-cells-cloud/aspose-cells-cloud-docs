@@ -1,11 +1,9 @@
 ---
 title: "Save Options"
 second_title: "Developer Guide"
-linktitle: "Save options"
+linkTitle: "Save options"
 type: docs
 url: /save-options/
-date: 2024-03-15T10:00:00Z
-lastmod: 2024-05-22T14:30:00Z
 keywords: "Aspose.Cells Cloud, SaveOptions, REST API, Excel save, PDF export, HTTP compression"
 description: "Configure workbook saving behavior in Aspose.Cells Cloud REST API using SaveOptions — including HTTP compression, chart refresh, and directory creation. Full parameter reference with examples."
 weight: 79
@@ -60,4 +58,4 @@ SaveOptions allow you to control how a workbook is saved when using the Aspose.C
 
 - When **CreateDirectory** is set to `true`, the API will automatically create the target folder if it does not already exist.
 - Enabling **EnableHTTPCompression** can reduce payload size for large workbooks, but the client must support gzip/deflate decoding ([RFC 7694](https://datatracker.ietf.org/doc/html/rfc7694)).
-- **RefreshChartCache** should be used when charts rely on dynamic data that may have changed since the workbook was generated. For more information, see [Learn more about file formats](/supported-formats).
+- **RefreshChartCache** should be used when charts rely on dynamic data that may have changed since the workbook was generated. For more information, see [Learn more about file formats](/cells/supported-file-formats/).

@@ -2,7 +2,7 @@
 title: "Flip Data"
 ArticleTitle: "Flip Data – Aspose.Cells Cloud"
 second_title: "Developer Guide"
-linktitle: "Flip Data"
+linkTitle: "Flip Data"
 type: docs
 url: /flip
 aliases: []

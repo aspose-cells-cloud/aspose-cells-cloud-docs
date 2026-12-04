@@ -1,13 +1,10 @@
 ---
 title: "How to convert spreadsheet file formats with Aspose.Cells Cloud"
-linktitle: "How to convert spreadsheet file formats"
+linkTitle: "How to convert spreadsheet file formats"
 type: docs
 url: /how-to-convert-file-formats
 description: "Convert Excel, PDF, CSV, HTML, and 20+ formats using Aspose.Cells Cloud REST API in local, cloud, and save-as modes."
-date: 2023-11-15
-draft: false
 weight: 100
-tags: ["excel", "rest-api", "conversion", "pdf", "csv"]
 ArticleTitle: "Convert Excel, PDF, CSV, and 20+ Formats with Aspose.Cells Cloud API"
 keywords: "Aspose.Cells Cloud, Excel to PDF conversion, spreadsheet format conversion, CSV to XLSX, local file conversion, cloud file conversion, save-as conversion, HTML export, JSON conversion, SVG chart export"
 ---
@@ -18,7 +15,7 @@ Aspose.Cells Cloud Spreadsheet API provides a set of dual-channel interfaces for
 
 ### Three Conversion Modes · Unified Object Model · Full Format Coverage
 
-![Three conversion modes: local (Workbook/Worksheet/Table/Range/Chart), cloud (Export), and save-as (SaveSpreadsheetAs)](https://docs.aspose.cloud/image.png)
+![Three conversion modes: local (Workbook/Worksheet/Table/Range/Chart), cloud (Export), and save-as (SaveSpreadsheetAs)](image.png)
 
 ## **Core Conversion Matrix**
 
@@ -157,7 +154,7 @@ Aspose Cells Cloud API delivers enterprise-grade **spreadsheet conversion** capa
    Transform raw data into analyzable workbooks
 4. **Custom Format Transcoding**  
     Convert between 20+ formats (XLS, XLSB, ODS, FODS, TSV)  
-   ![Input-to-output format conversion matrix: 20+ formats supported including Excel, CSV, PDF, HTML, JSON, SVG, and ODS](https://docs.aspose.cloud/image-1.png)
+   ![Input-to-output format conversion matrix: 20+ formats supported including Excel, CSV, PDF, HTML, JSON, SVG, and ODS](image-1.png)
 
 > “Used by Fortune 500 companies to automate financial reporting (Excel → PDF) and embed live dashboards (Spreadsheets → HTML) with sub-200ms conversion latency.”
 

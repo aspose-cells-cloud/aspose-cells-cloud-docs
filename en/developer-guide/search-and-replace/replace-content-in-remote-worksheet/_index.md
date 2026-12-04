@@ -1,7 +1,7 @@
 ---
 title: "Replace Text in Remote Excel Worksheet | Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Replace Content in Remote Worksheet"
+linkTitle: "Replace Content in Remote Worksheet"
 url: /replace-content-in-remote-worksheet/
 keywords: "Aspose.Cells, replace text, remote worksheet, Excel API, cloud spreadsheet, find and replace, REST API"
 description: "Use Aspose.Cells Cloud API to find and replace text in remote Excel worksheets. Supports password-protected files, region settings, and bulk updates via REST."

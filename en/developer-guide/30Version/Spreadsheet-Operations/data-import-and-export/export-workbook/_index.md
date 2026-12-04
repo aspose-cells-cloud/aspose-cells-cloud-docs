@@ -1,7 +1,7 @@
 ---
 title: "Export Workbook"
 second_title: "Developer Guide"
-linktitle: "Workbook"
+linkTitle: "Workbook"
 type: docs
 url: /export-excel-to-different-formats/
 aliases: [/export/excel-to-different-formats/]

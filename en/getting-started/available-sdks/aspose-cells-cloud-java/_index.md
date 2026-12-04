@@ -2,7 +2,7 @@
 title: "Aspose.Cells Cloud SDK for Java: Convert, merge, split, protect, search, replace, and more"
 second_title: "Document"
 ArticleTitle: "Aspose.Cells Cloud SDK for Java: Convert, merge, split, protect, search, replace, and more"
-linktitle: "Aspose.Cells Cloud SDK for Java"
+linkTitle: "Aspose.Cells Cloud SDK for Java"
 type: docs
 url: /available-sdks/aspose-cells-cloud-java/
 description: "Aspose.Cells Cloud SDK for Java: Convert, merge, split, and protect Excel files in the cloud using Java."

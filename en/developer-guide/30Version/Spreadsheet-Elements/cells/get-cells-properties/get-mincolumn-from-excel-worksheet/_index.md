@@ -3,12 +3,10 @@ title: "Get MinColumn from Excel Worksheet"
 type: docs
 url: /get-mincolumn-from-excel-worksheet/
 weight: 100
-date: 2024-05-10
 keywords: "Excel API, REST API tutorial, cloud spreadsheet SDK, Aspose.Cells Cloud, Get MinColumn, Worksheet, SDK, Cloud API"
 description: "Get minimum column index with data in Excel worksheet using Aspose.Cells Cloud REST API mincolumn operation"
 ArticleTitle: "Get MinColumn from Excel Worksheet - Aspose.Cells Cloud API"
-robots: index, follow
-linktitle: "Get MinColumn"
+linkTitle: "Get MinColumn"
 ---
 
 The **GetWorksheetCell** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/{cellOrMethodName}`) retrieves cell data from an Excel worksheet by specifying either a cell reference (e.g., "A1") or a method name such as `mincolumn`, enabling developers to programmatically determine structural properties like the minimum column index containing data in the worksheet.

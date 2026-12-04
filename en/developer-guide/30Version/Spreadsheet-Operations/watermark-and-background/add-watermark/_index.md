@@ -1,7 +1,7 @@
 ---
 title: "Add watermark to Excel files"
 second_title: "Developer Guide"
-linktitle: "Add Watermark to Excel Files"
+linkTitle: "Add Watermark to Excel Files"
 type: docs
 url: /add-watermark-into-excel-files/
 aliases: [/watermark/]

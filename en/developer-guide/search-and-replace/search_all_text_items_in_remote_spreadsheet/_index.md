@@ -2,9 +2,9 @@
 title: "SearchAllTextItemsInRemoteSpreadsheet"
 ArticleTitle: "SearchAllTextItemsInRemoteSpreadsheet – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "SearchAllTextItemsInRemoteSpreadsheet"
+linkTitle: "SearchAllTextItemsInRemoteSpreadsheet"
 type: docs
-url: /{name}/search/content/all-textitems
+url: /search-all-text-items-in-remote-spreadsheet/
 aliases: []
 keywords: "search, text items, Aspose.Cells"
 description: "Search all text items in a remote spreadsheet using Aspose.Cells Cloud."

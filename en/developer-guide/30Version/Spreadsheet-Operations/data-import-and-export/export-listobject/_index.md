@@ -1,7 +1,7 @@
 ---
 title: "Export List Object"
 second_title: "Developer Guide"
-linktitle: "List Object"
+linkTitle: "List Object"
 type: docs
 url: /export-excel-listobject-to-different-formats/
 aliases: [/export/excel-listobject-to-different-formats/]

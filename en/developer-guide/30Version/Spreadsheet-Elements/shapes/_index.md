@@ -1,13 +1,12 @@
 ---
 title: "Working with Excel Shapes – Aspose.Cells Cloud Documentation"
 second_title: "Developer Guide"
-linktitle: "Shapes"
+linkTitle: "Shapes"
 type: docs
 url: /shapes/
 aliases: ["/working-with-shapes/"]
 keywords: "Excel shapes, Aspose.Cells Cloud, API, worksheet, shape operations, programmatic shapes, worksheet graphics, Aspose.Cells REST API"
 description: "Manage Excel shapes programmatically: add, retrieve, delete, and convert shapes to images using Aspose.Cells Cloud API."
-date: 2024-03-15
 weight: 100
 ArticleTitle: "Working with Excel Shapes – Aspose.Cells Cloud Documentation"
 ---
@@ -30,7 +29,7 @@ Shapes represent drawing objects such as lines, rectangles, text boxes, and imag
 - [How to add a shape on an Excel worksheet.](/cells/shapes/add/) – Inserts a new shape (e.g., rectangle, line, or image) into the worksheet.
 - [How to delete all shapes on an Excel worksheet.](/cells/shapes/clear/) – Removes every shape from the worksheet in a single operation.
 - [How to delete a shape by index on an Excel worksheet.](/cells/shapes/delete/) – Deletes the shape at the given index.
-- [How to convert a shape to an image on an Excel worksheet.](/cells/shapes/conversion/) – Converts a selected shape into an image file (PNG, JPEG, etc.) for external use.
+- [How to convert a shape to an image on an Excel worksheet.](/cells/shapes/) – Converts a selected shape into an image file (PNG, JPEG, etc.) for external use.
 
 ### Prerequisites
 
@@ -64,7 +63,7 @@ Remove unwanted shapes efficiently:
 
 Export shapes for external use or integration:
 
-- [Convert a shape to an image](/cells/shapes/conversion/)
+- [Convert a shape to an image](/cells/shapes/)
 
-![Excel shape types: rectangles, text boxes, lines, and images](/images/shapes-overview.png)  
+  
 _Figure 1: Common shape types supported by Aspose.Cells Cloud_

@@ -1,11 +1,10 @@
 ---
 title: "Split Text API – Segment Excel Cells into Columns | Aspose.Cells Cloud"
-secondtitle: "Developer Guide"
-linktitle: "Split Text"
+second_title: "Developer Guide"
+linkTitle: "Split Text"
 url: /split-text/
 keywords: "Aspose, Cells, Split Text API, Excel, delimiter, text segmentation, cloud API"
 description: "Split Excel cell text by delimiter, mask, or line break into columns or rows using Aspose.Cells Cloud REST API."
-summary: "Use the Split Text API to segment Excel cell content by custom delimiters, masks, or line breaks. Ideal for cleaning ERP/CRM imports, legacy data exports, and semi-structured logs."
 type: docs
 weight: 100
 ArticleTitle: "Split Excel Text by Delimiter, Mask, or Line Break | Aspose.Cells Cloud API"

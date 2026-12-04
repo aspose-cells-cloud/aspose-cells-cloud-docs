@@ -2,7 +2,7 @@
 title: "Convert List Object to Range – Aspose.Cells Cloud API"
 ArticleTitle: "Convert List Object to Range using Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Conversion"
+linkTitle: "Conversion"
 type: docs
 url: /list-objects/to-range/
 aliases:

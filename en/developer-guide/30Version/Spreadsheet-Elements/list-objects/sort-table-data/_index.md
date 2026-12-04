@@ -1,10 +1,10 @@
 ---
 title: "Sort ListObject Data in an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Sort"
+linkTitle: "Sort"
 type: docs
 url: /list-objects/sort-data/
-aliases: [/get-a-list-object-or-table-inside-the-worksheet/, /tables/sort-data/]
+aliases: [/tables/sort-data/]
 keywords: "Aspose.Cells Cloud, Excel, ListObject, Sort Data, REST API, Worksheet"
 description: "Sort Excel table data using Aspose.Cells Cloud API via POSTWorksheetListObjectSortTable with dataSorter JSON body"
 weight: 40

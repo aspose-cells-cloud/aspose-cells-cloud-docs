@@ -6,7 +6,7 @@ weight: 60
 keywords: Aspose.Cells, chart second value axis, Excel, REST API, cloud, API, Excel chart axis
 description: Retrieves the second value axis of a specified chart in an Excel worksheet using the Aspose.Cells Cloud REST API.
 ArticleTitle: "Get Chart Second Value Axis – Aspose.Cells Cloud API"
-linktitle: "Get Second Value Axis"
+linkTitle: "Get Second Value Axis"
 ---
 
 The **GetChartSecondValueAxis** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/charts/{chartIndex}/secondvalueaxis`) retrieves the second value axis of a chart in Aspose.Cells Cloud, enabling developers to programmatically access axis properties such as scale, format, and title for advanced chart analysis and customization using standard REST conventions and supported SDKs for .NET, Java, Python, and other languages.

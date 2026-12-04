@@ -2,7 +2,7 @@
 title: "Aspose.Cells Cloud SDK for Go: Convert, merge, split, protect, search, replace, and more"  
 second_title: "Document"  
 ArticleTitle: "Aspose.Cells Cloud SDK for Go: Convert, merge, split, protect, search, replace, and more"  
-linktitle: "Aspose.Cells Cloud SDK for Go"  
+linkTitle: "Aspose.Cells Cloud SDK for Go"  
 type: docs  
 url: /available-sdks/aspose-cells-cloud-go/  
 description: "Aspose.Cells Cloud SDK for Go: create, edit, and convert Excel files in the cloud with installation, auth, and examples."

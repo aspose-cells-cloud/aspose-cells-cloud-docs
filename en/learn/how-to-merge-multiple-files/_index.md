@@ -1,11 +1,9 @@
 ---
 title: "How to merge multiple Spreadsheet files with Aspose.Cells Cloud"
-linktitle: "How to merge multiple Spreadsheet files"
+linkTitle: "How to merge multiple Spreadsheet files"
 type: docs
 url: /how-to-merge-multiple-files
 description: "Merge Excel, CSV, PDF, and other formats using Aspose.Cells Cloud REST API with C#, Python, Node.js, and SDKs."
-date: 2024-05-15
-last_modified: 2024-06-20
 weight: 100
 keywords: "Excel merge, cloud spreadsheet API, REST API merge, C# merge Excel, Aspose.Cells Cloud"
 ArticleTitle: "Merge Multiple Excel, CSV, PDF Files with Aspose.Cells Cloud REST API"

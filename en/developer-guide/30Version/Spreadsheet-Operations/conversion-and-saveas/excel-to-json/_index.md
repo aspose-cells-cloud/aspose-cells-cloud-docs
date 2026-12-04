@@ -1,7 +1,7 @@
 ---
 title: "Excel to JSON"
 second_title: "Developer Guide"
-linktitle: "Excel to JSON"
+linkTitle: "Excel to JSON"
 type: docs
 url: /convert-excel-file-to-json-file/
 keywords: "Aspose.Cells, Excel to JSON, Cloud API, spreadsheet conversion, REST API"

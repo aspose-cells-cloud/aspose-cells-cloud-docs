@@ -1,7 +1,7 @@
 ---
 url: /translate-text-file/
 title: Translate Text File with AI-Powered Language Conversion
-linktitle: "Translate Text File"
+linkTitle: "Translate Text File"
 type: docs
 description: Use Aspose.Cells Cloud's AI-powered TranslateTextFile API to convert text files into any supported language via REST. Supports file upload or raw text input, preserves formatting, and integrates with major SDKs.
 keywords: AI text translation, Aspose.Cells Cloud API, REST API translate file, multilingual spreadsheet, neural machine translation

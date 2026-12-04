@@ -1,7 +1,7 @@
 ---
 title: "Refresh an Auto Filter in an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Refresh auto filter"
+linkTitle: "Refresh auto filter"
 type: docs
 url: /autofilter/refresh/
 aliases: [/refresh-an-autofilter/]

@@ -1,13 +1,11 @@
 ---
 title: "Working with Excel OLE Objects – Aspose.Cells Cloud REST API Guide"
-linktitle: "OleObjects"
+linkTitle: "OleObjects"
 type: docs
 url: /oleobjects/
 aliases: ["/working-with-oleobjects/"]
 keywords: ["OLE object", "Excel", "Aspose.Cells", "REST API", "cloud"]
 description: "Aspose.Cells Cloud API: manage Excel OLE objects—add, get, update, delete, convert—with code examples and SDKs"
-date: 2024-03-15
-lastmod: 2024-06-10
 weight: 100
 ArticleTitle: "Working with Excel OLE Objects – Guide to Retrieve, Add, Update, Delete, and Convert OLE Objects"
 ---
@@ -70,5 +68,5 @@ The Aspose.Cells Cloud REST API provides a complete set of operations to manage 
   - **Note:** Use this endpoint to remove a **specific** OLE object by index.
   - **Sample response:** `204 No Content` confirming the object was deleted.
 
-For background on Excel OLE objects, see [Understanding OLE Objects in Excel](/cells/oleobjects/understanding/).  
-To manage worksheet images, also check [Working with Images](/cells/images/).
+For background on Excel OLE objects, see [Understanding OLE Objects in Excel](/cells/oleobjects/).  
+To manage worksheet images, also check [Working with Images](/cells/pictures/).

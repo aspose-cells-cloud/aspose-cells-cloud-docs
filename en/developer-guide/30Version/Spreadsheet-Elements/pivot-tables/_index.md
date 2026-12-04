@@ -1,7 +1,7 @@
 ---
 title: "Working with Excel PivotTables"
 second_title: "Developer Guide"
-linktitle: "PivotTables"
+linkTitle: "PivotTables"
 type: docs
 url: /pivottables/
 aliases: [/working-with-pivot-tables/]

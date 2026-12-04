@@ -1,7 +1,7 @@
 ---
 title: "Delete All Worksheet Validations – Aspose.Cells Cloud API"
 second_title: "Documentation"
-linktitle: "Delete"
+linkTitle: "Delete"
 type: docs
 url: /validations/clear/
 keywords: "Aspose.Cells Cloud, Delete worksheet validations, Excel, REST API, Spreadsheet validation, API"

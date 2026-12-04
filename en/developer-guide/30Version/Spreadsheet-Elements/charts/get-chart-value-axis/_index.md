@@ -6,7 +6,7 @@ weight: 60
 keywords: Aspose.Cells, Chart Value Axis, REST API, Excel, Cloud SDK, Get Chart Value Axis
 description: "Aspose.Cells Cloud REST API - Retrieve the value axis of a chart in an Excel worksheet."
 ArticleTitle: "Get Chart Value Axis - Aspose.Cells Cloud REST API"
-linktitle: "Get Chart Value Axis"
+linkTitle: "Get Chart Value Axis"
 ---
 
 The **GetChartValueAxis** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/charts/{chartIndex}/valueaxis`) retrieves the value axis properties of a chart from a worksheet in an Excel file stored in the cloud, using Aspose.Cells Cloud REST API; it accepts required path parameters `name`, `sheetName`, and `chartIndex`, and optional query parameters `folder` and `storageName`, returning an AxisResponse that enables developers to programmatically access and analyze chart axis configuration without local Excel installation.

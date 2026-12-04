@@ -1,12 +1,11 @@
 ---
 title: "Working with Excel Worksheets – Aspose.Cells Cloud Documentation"
-linktitle: "Worksheets"
+linkTitle: "Worksheets"
 type: docs
 url: /worksheets/
 aliases: [/cells/worksheets/, /working-with-worksheets/]
 keywords: "REST API endpoint, Aspose.Cells Cloud SDK Python, Excel worksheet automation, HCL formula calculation, Excel worksheet operations, workbook manipulation, Aspose.Cells Cloud REST API"
 description: "Aspose.Cells Cloud REST API: Excel worksheet operations—add, delete, rename, freeze, hide, sort, calculate, export"
-date: 2024-03-15T10:00:00Z
 weight: 100
 ArticleTitle: "Working with Excel Worksheets – Aspose.Cells Cloud Documentation"
 ---
@@ -24,7 +23,7 @@ All operations described below are performed via the Aspose.Cells Cloud REST API
 
 - [List all worksheets in a workbook](/cells/worksheets/get-all/)
 - [Retrieve a specific worksheet by name](/cells/worksheets/get/)
-- [Export worksheet area to image](/cells/worksheets/to-image/)
+- [Export worksheet area to image](/cells/convert-worksheet/)
 - [Export worksheet area to different formats](/cells/worksheets/area-to-different-formats/)
 - [Export a specific worksheet page to different formats](/cells/get-worksheet-for-page-index/)
 
@@ -55,6 +54,6 @@ All operations described below are performed via the Aspose.Cells Cloud REST API
 
 ## See Also
 
-- [Working with Excel workbooks](/cells/workbooks/)
-- [Working with cells and ranges](/cells/cells/)
+- [Working with Excel workbooks](/cells/workbook/)
+- [Working with cells and ranges](/cells/working-with-cells/)
 - [Aspose.Cells Cloud SDKs repository](https://github.com/aspose-cells-cloud)

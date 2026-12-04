@@ -1,7 +1,7 @@
 ---
 title: "Get a worksheet validation by index from an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Get"
+linkTitle: "Get"
 type: docs
 url: /validations/get/
 aliases: [/get-validation-from-a-worksheet/]

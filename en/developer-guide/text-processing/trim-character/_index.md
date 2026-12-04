@@ -1,7 +1,7 @@
 ---
 url: /trim-character/
 title: "Aspose.Cells Cloud Trim Character API - Clean Excel Cell Data"
-linktitle: Trim Character
+linkTitle: Trim Character
 description: "Remove extra spaces, line breaks, and non-breaking spaces from Excel cells using Aspose.Cells Cloud TrimCharacter API."
 keywords: "excel, text-trimming, aspose.cells, cloud-api, data-cleaning"
 type: docs
@@ -102,7 +102,7 @@ Content-Disposition: attachment; filename="result"
 | 413  | Payload Too Large     | The uploaded file exceeds the allowed size limit.                        |
 | 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-> **Note**: This documentation applies to Aspose.Cells Cloud API v4.0. For migration guidance to v5.0, see [Aspose.Cells Cloud API Versioning](/cells/working-with-api-versions/).
+> **Note**: This documentation applies to Aspose.Cells Cloud API v4.0. For migration guidance to v5.0, see [Aspose.Cells Cloud API Versioning](/cells/new-features/).
 
 ## Example Request
 

@@ -1,7 +1,7 @@
 ---
 title: "Get Horizontal Page Breaks"
 second_title: "Developer Guide"
-linktitle: "Get Horizontal Page Breaks"
+linkTitle: "Get Horizontal Page Breaks"
 type: docs
 url: /page-breaks/get-horizontal-page-breaks/
 aliases: [/get-horizontal-page-breaks-inside-worksheet/]

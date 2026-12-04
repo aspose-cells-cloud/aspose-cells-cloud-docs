@@ -1,7 +1,7 @@
 ---
 url: /replace-content-in-remote-spreadsheet/
 title: "Bulk Text Replacement in Remote Excel Files – Find & Replace API"
-linktitle: "Replace content in Remote Spreadsheet"
+linkTitle: "Replace content in Remote Spreadsheet"
 type: docs
 keywords: "Aspose.Cells Cloud, replace content, remote spreadsheet, find and replace API, cloud Excel, bulk text replacement"
 description: "Replace text in remote Excel ranges via Aspose.Cells Cloud REST API with OAuth2 authentication"

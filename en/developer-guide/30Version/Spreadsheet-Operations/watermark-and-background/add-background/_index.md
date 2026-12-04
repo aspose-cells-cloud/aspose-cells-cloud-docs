@@ -1,7 +1,7 @@
 ---
 title: "Add Background Image to Workbook"
 second_title: "Developer Guide"
-linktitle: "Add"
+linkTitle: "Add"
 type: docs
 url: /add-background-in-excel-file/
 aliases:

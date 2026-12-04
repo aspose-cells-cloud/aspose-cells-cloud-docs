@@ -1,24 +1,13 @@
 ---
 title: "Update a Hyperlink in an Excel Worksheet – Aspose.Cells Cloud API Guide"
 description: "Update Excel hyperlinks via Aspose.Cells Cloud API v3.0 using PostWorksheetHyperlink with cURL or SDKs."
-tags:
-  - aspose.cells
-  - hyperlink
-  - excel-api
-  - rest-api
-  - cloud-spreadsheet
-  - v3.0
-categories:
-  - api-guides
-  - cells
-  - hyperlinks
 weight: 30
 aliases:
   - /hyperlinks/update/
   - /update-hyperlinks-in-excel-worksheet/
 url: /hyperlinks/update/
 type: docs
-linktitle: "Update Hyperlink"
+linkTitle: "Update Hyperlink"
 ArticleTitle: "Update Excel Hyperlink via Aspose.Cells Cloud REST API v3.0"
 keywords: "Aspose.Cells Cloud, update hyperlink, Excel hyperlink API, PostWorksheetHyperlink, REST API v3.0, Excel worksheet hyperlink, cURL example, SDK example, API documentation, hyperlink update example"
 ---

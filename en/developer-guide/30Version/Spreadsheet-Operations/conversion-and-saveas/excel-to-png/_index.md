@@ -1,9 +1,9 @@
 ---
 title: "Excel to PNG"
 second_title: "Developer Guide"
-linktitle: "Excel to PNG"
+linkTitle: "Excel to PNG"
 type: docs
-url: convert-excel-file-to-png-file/
+url: /convert-excel-file-to-png-file/
 keywords: "Excel to PNG, Aspose.Cells Cloud, REST API, spreadsheet conversion, PNG format"
 description: "Convert Excel to PNG using Aspose.Cells Cloud REST API with JWT auth, SDKs, and cURL examples"
 weight: 90

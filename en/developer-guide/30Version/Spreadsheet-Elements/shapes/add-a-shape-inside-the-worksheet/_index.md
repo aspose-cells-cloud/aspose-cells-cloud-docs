@@ -1,7 +1,7 @@
 ---
 title: "Add a Shape to an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Add"
+linkTitle: "Add"
 type: docs
 url: /shapes/add/
 aliases: [/add-a-shape-inside-the-worksheet/]

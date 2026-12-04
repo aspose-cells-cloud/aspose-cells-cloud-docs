@@ -1,7 +1,7 @@
 ---
 title: "Add a color filter in an Excel worksheet"
 second_title: "Developer Guide"
-linktitle: "Add color filter"
+linkTitle: "Add color filter"
 type: docs
 url: /autofilter/add-color-filter/
 aliases: [/filter-a-list-using-a-color-filter/, /autofilter/add-a-color-filter/]

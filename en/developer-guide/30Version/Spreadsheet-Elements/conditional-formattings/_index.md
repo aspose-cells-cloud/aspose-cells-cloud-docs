@@ -1,12 +1,10 @@
 ---
 title: "Working with Excel Conditional Formatting"
 description: "Use the Aspose.Cells Cloud API to programmatically manage Excel conditional formatting rules — including add, get, clear, and remove operations with full cURL & JSON examples."
-tags: ["excel", "conditional-formatting", "api", "cloud"]
-categories: ["api", "tutorials"]
 weight: 100
-date: 2024-03-15
-canonical: "/conditional-formattings/"
 aliases: [/working-with-conditional-formatting/]
+url: /conditional-formattings/
+type: docs
 ---
 
 Conditional formatting in Excel enables you to highlight cells with a specific color, depending on the cell’s value.
@@ -116,7 +114,7 @@ These examples illustrate the required HTTP method, URL pattern, key parameters,
 
 > **See also:**
 >
-> - [Working with Excel Styles](/working-with-styles/)
-> - [API Authentication Guide](/api-authentication/)
+> - [Working with Excel Styles](/cells/change-cell-style-in-excel-worksheet/)
+> - [API Authentication Guide](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/)
 
 _Last updated: March 15, 2024 | API version: v3.0_

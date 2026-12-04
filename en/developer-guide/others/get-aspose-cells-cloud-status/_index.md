@@ -1,13 +1,10 @@
 ---
 title: "Get Aspose.Cells Cloud Status"
 description: "Real-time health status endpoint for Aspose.Cells Cloud REST API. Returns service availability, status codes (200/503), and response schema for proactive monitoring and pre-flight checks."
-linktitle: "Cells Cloud Status"
-tags:
-  - "REST API"
-  - "health check"
-  - "Aspose.Cells Cloud"
+linkTitle: "Cells Cloud Status"
 weight: 100
-draft: false
+url: /get-aspose-cells-cloud-status/
+type: docs
 ---
 
 The **GetAsposeCellsCloudStatus** API (`GET https://api.aspose.cloud/v4.0/cells`) checks the real-time health status of the Aspose.Cells Cloud service, returning a string response that indicates service availability and operational conditions such as connectivity, latency, and error rates—enabling developers to perform pre-flight checks before executing critical operations or integrate with monitoring systems for SLA compliance.

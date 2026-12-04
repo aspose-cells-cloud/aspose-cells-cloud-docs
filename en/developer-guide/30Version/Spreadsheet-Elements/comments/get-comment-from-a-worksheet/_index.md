@@ -7,7 +7,7 @@ keywords: "Aspose.Cells, worksheet comment, API, GET, Excel"
 description: "Get worksheet comment by cell name using Aspose.Cells Cloud REST API with JWT auth, cURL, and SDK examples"
 weight: 100
 ArticleTitle: "Get Worksheet Comment – Aspose.Cells Cloud API Documentation"
-linktitle: "Get Worksheet Comment"
+linkTitle: "Get Worksheet Comment"
 ---
 
 The **GetWorksheetComment** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/comments/{cellName}`) retrieves the description of a comment attached to a specific cell in a worksheet using Aspose.Cells Cloud, supporting path parameters for the file name, worksheet name, and cell name to precisely target the desired comment.

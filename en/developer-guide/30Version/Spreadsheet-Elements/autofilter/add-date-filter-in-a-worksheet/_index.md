@@ -1,7 +1,7 @@
 ---
 title: "Add Date Filter to an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Add date filter"
+linkTitle: "Add date filter"
 type: docs
 url: /autofilter/add-date-filter/
 aliases:

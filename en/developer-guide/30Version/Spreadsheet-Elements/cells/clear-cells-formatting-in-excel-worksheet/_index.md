@@ -6,7 +6,7 @@ weight: 100
 keywords: "Aspose.Cells Cloud, Excel, Clear Cell Formatting, REST API, C#, Java, PHP, Ruby, Node.js, Python, Perl, Go"
 description: "Use Aspose.Cells Cloud REST API to clear cell formatting in an Excel worksheet. Includes request details, a cURL example, and SDK code snippets for multiple languages."
 ArticleTitle: "Clear Cell Formatting in an Excel Worksheet - Aspose.Cells Cloud API"
-linktitle: "Clear Cell Formatting"
+linkTitle: "Clear Cell Formatting"
 ---
 
 The **PostClearFormats** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/clearformats`) in Aspose.Cells Cloud enables developers to programmatically clear cell formatting in a specified Excel worksheet, supporting targeted clearing via optional range or row/column index parameters such as `startRow`, `endColumn`, or `range`.

@@ -1,8 +1,7 @@
 ---
 title: "Batch Processing of Excel Files – Convert, Lock, Protect, Split, Unlock with Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Batch Excel files"
-date: 2024-06-15
+linkTitle: "Batch Excel files"
 url: /batch/
 keywords: "batch processing, Excel API, bulk convert, workbook lock, workbook unlock, Aspose.Cells Cloud"
 description: "Aspose.Cells Cloud Batch API: Convert, lock, protect, split, and unlock multiple Excel files in one REST request"

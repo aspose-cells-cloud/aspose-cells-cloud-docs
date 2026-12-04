@@ -2,7 +2,7 @@
 title: "Convert Excel to PDF – Aspose.Cells Cloud API"
 ArticleTitle: "Convert Excel to PDF – Aspose.Cells Cloud API"
 second_title: "Developer Guide"
-linktitle: "Convert Excel to PDF"
+linkTitle: "Convert Excel to PDF"
 type: docs
 url: /convert-excel-file-to-pdf-file/
 aliases: [/convert-excel-file-to-pdf-in-cloud/, /convert/excel-to-pdf/]

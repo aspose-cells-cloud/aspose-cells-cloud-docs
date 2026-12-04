@@ -1,13 +1,11 @@
 ---
 title: "Retrieve a Single Row from an Excel Worksheet using Aspose.Cells Cloud API"
 second_title: "Aspose.Cells Cloud Document"
-linktitle: "Get"
+linkTitle: "Get"
 type: docs
 url: /rows/get/
 description: "Learn how to retrieve a specific row from an Excel worksheet stored in Aspose Cloud Storage using the Aspose.Cells Cloud REST API. Includes request syntax, parameters, response schema, sample cURL, and SDK code (C#, Java, Python)."
 keywords: "Aspose.Cells Cloud, get row, Excel API, spreadsheet REST, C# SDK, Java SDK, Python SDK"
-date: 2026-07-30
-api_version: "v3.0"
 weight: 100
 ArticleTitle: "Get Row from Excel Worksheet via Aspose.Cells Cloud REST API"
 ---

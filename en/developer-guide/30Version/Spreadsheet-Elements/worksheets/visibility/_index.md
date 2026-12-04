@@ -1,9 +1,9 @@
 ---
 title: "How to Work with Visibility on an Excel Worksheet"
 second_title: "Developer Guide"
-linktitle: "Visibility"
+linkTitle: "Visibility"
 type: docs
-url: /worksheets/panes/
+url: /worksheets/visibility/
 keywords: "Aspose.Cells Cloud, hide worksheet API, unhide worksheet API, Excel worksheet visibility, REST API Excel, Aspose.Cells v3.0"
 description: "Hide or unhide Excel worksheets using Aspose.Cells Cloud API: PUT /cells/{fileName}/worksheets/{sheetName}/visibility"
 weight: 100

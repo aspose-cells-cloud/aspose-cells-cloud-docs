@@ -14,7 +14,7 @@ keywords:
   - "GetChartArea"
 description: "Retrieve chart-area properties from a worksheet using Aspose.Cells Cloud REST API with cURL or SDK examples."
 ArticleTitle: "Get Chart Area from a Worksheet - Aspose.Cells Cloud API"
-linktitle: "Get Chart Area"
+linkTitle: "Get Chart Area"
 ---
 
 The **GetChartArea** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/charts/{chartIndex}/chartArea`) retrieves detailed chart area description for a specific chart in a worksheet using Aspose.Cells Cloud, enabling developers to programmatically access layout and formatting properties such as position, size, and fill style without manual spreadsheet processing.

@@ -1,7 +1,7 @@
 ---
 title: "Replace text in an Excel workbook"
 second_title: "Developer Guide"
-linktitle: "Replace in workbook"
+linkTitle: "Replace in workbook"
 type: docs
 url: /workbook/replace-text/
 aliases: [/replace-text-in-a-workbook/]
