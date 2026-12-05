@@ -6,7 +6,6 @@ weight: 100
 url: /get-aspose-cells-cloud-status/
 type: docs
 ---
-
 The **GetAsposeCellsCloudStatus** API (`GET https://api.aspose.cloud/v4.0/cells`) checks the real-time health status of the Aspose.Cells Cloud service, returning a string response that indicates service availability and operational conditions such as connectivity, latency, and error rates—enabling developers to perform pre-flight checks before executing critical operations or integrate with monitoring systems for SLA compliance.
 
 ## Overview
@@ -36,6 +35,10 @@ GET https://api.aspose.cloud/v4.0/cells
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer" target="_blank">JWT token-based authentication</a>.
 
 ### Request Parameters
+
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| (none) | - | - | This operation does not require request parameters. |
 
 This operation does not require request parameters.
 
@@ -69,7 +72,7 @@ Content-Type: application/json
 
 The endpoint uses the HTTP **GET** method and does not require a request body.
 
-### HTTP Status Codes
+### Error Responses
 
 | Code                      | Description                                                           |
 | ------------------------- | --------------------------------------------------------------------- |
@@ -81,10 +84,11 @@ The endpoint uses the HTTP **GET** method and does not require a request body.
 
 The [OpenAPI Specification](https://reference.aspose.cloud/cells/#/CellsStatusController/GetAsposeCellsCloudStatus) defines a publicly accessible programming interface that allows you to carry out REST interactions directly from a web browser.
 
-### Use Aspose.Cells Cloud SDKs
+## How to Use the Get Aspose Cells Cloud Status API with SDKs?
 
-Using the SDK is the fastest way to develop, as it abstracts away the low‑level details, allowing you to use the API with short code.  
-Please check out the <a href="https://github.com/aspose-cells-cloud" rel="noopener noreferrer">GitHub repository</a> for a complete list of Aspose.Cells Cloud SDKs.
+### Get Aspose Cells Cloud Status API Specification
+
+The <a href="https://reference.aspose.cloud/cells/?urls.primaryName=API+v4#/CellsStatus/GetAsposeCellsCloudStatus" rel="noopener noreferrer">Get Aspose Cells Cloud Status API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 
 ```csharp
 using Aspose.Cells.Cloud.SDK.Api;
@@ -94,3 +98,8 @@ var cellsApi = new CellsApi("your_client_id", "your_client_secret");
 var status = await cellsApi.GetAsposeCellsCloudStatusAsync();
 Console.WriteLine($"Service Status: {status.Status}");
 ```
+
+### Use Aspose.Cells Cloud SDKs
+
+Using the SDK is the fastest way to develop, as it abstracts away the low‑level details, allowing you to use the API with short code.  
+Please check out the <a href="https://github.com/aspose-cells-cloud" rel="noopener noreferrer">GitHub repository</a> for a complete list of Aspose.Cells Cloud SDKs.

@@ -13,7 +13,6 @@ description: "Delete background image from Excel workbook using Aspose.Cells Clo
 weight: 170
 ArticleTitle: "Delete Background Image from Excel Workbook using Aspose.Cells Cloud API"
 ---
-
 The **DeleteWorkbookBackground** API (`DELETE https://api.aspose.cloud/v3.0/cells/{name}/background`) enables developers to remove the background image from an Excel workbook using Aspose.Cells Cloud, a robust cloud-based solution for spreadsheet operations. The API requires only the workbook filename as a path parameter, with optional `folder` and `storageName` query parameters for specifying location and storage, and returns a `CellsCloudResponse` confirming successful deletion.
 
 ## The Delete Workbook Background Web API
@@ -26,14 +25,13 @@ DELETE https://api.aspose.cloud/v3.0/cells/{name}/background
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
-### **Query Parameters**
+### Request Parameters
 
-| Parameter Name | Type   | Path/Query String/HTTPBody | Description                                  |
-| -------------- | ------ | -------------------------- | -------------------------------------------- |
-| name           | String | Path                       | The file name.                               |
-| folder         | String | Query                      | The folder where the file is situated.       |
-| storageName    | String | Query                      | The storage name where the file is situated. |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -55,7 +53,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |

@@ -10,7 +10,6 @@ description: "Add an Excel list object (table) to a worksheet via Aspose.Cells C
 weight: 100
 ArticleTitle: "Add a List Object (Table) to an Excel Worksheet – Aspose.Cells Cloud Documentation"
 ---
-
 The **PutWorksheetListObject** API (`PUT https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/listobjects`) enables developers to add a list object (table) to a specific worksheet in an Excel file stored in the cloud using Aspose.Cells Cloud. It supports optional query parameters such as `startRow`, `startColumn`, `endRow`, `endColumn`, `hasHeaders`, `displayName`, and `showTotals` to define the table’s range and formatting behavior.
 
 Before using this endpoint, ensure you have a valid JWT token, the workbook is stored in a supported cloud storage, and the worksheet exists.
@@ -27,21 +26,20 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | Type    | Path/Query String/HTTPBody | Description                                  |
-| -------------- | ------- | -------------------------- | -------------------------------------------- |
-| name           | String  | Path                       | The file name.                               |
-| sheetName      | String  | Path                       | The worksheet name.                          |
-| startRow       | Integer | Query                      | The start row of the list range.             |
-| startColumn    | Integer | Query                      | The start column of the list range.          |
-| endRow         | Integer | Query                      | The start row of the list range.             |
-| endColumn      | Integer | Query                      | The start column of the list range.          |
-| folder         | String  | Query                      | The folder where the file is situated.       |
-| hasHeaders     | Boolean | Query                      | Indicate whether the range has headers.      |
-| displayName    | String  | Query                      | Indicate whether display name.               |
-| showTotals     | Boolean | Query                      | Indicate whether show totals.                |
-| storageName    | String  | Query                      | The storage name where the file is situated. |
-
-### Example response
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| sheetName | path | String | The worksheet name. |
+| startRow | query | Integer | The start row of the list range. |
+| startColumn | query | Integer | The start column of the list range. |
+| endRow | query | Integer | The start row of the list range. |
+| endColumn | query | Integer | The start column of the list range. |
+| folder | query | String | The folder where the file is situated. |
+| hasHeaders | query | Boolean | Indicate whether the range has headers. |
+| displayName | query | String | Indicate whether display name. |
+| showTotals | query | Boolean | Indicate whether show totals. |
+| storageName | query | String | The storage name where the file is situated. |
+### Response
 
 ```json
 [
@@ -62,7 +60,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |

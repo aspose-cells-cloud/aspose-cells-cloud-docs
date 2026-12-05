@@ -13,7 +13,6 @@ description: "Convert Excel spreadsheets to CSV using the Aspose.Cells Cloud RES
 weight: 90
 ArticleTitle: "Convert Excel to CSV using Aspose.Cells Cloud REST API"
 ---
-
 The **PostConvertWorkbookToCSV** API (`POST https://api.aspose.cloud/v3.0/cells/convert/csv`) converts Excel files to CSV format using Aspose.Cells Cloud, supporting password-protected workbooks and optional parameters such as regional settings and Excel restriction checks; it accepts a file upload via multipart form data and returns detailed file information upon successful conversion.
 
 ## The Post Convert Workbook to CSV Web API
@@ -26,15 +25,15 @@ POST https://api.aspose.cloud/v3.0/cells/convert/csv
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
-### Query Parameters
+### Request Parameters
 
-| Parameter Name        | Type    | Path/Query String/HTTPBody | Description                                                                     |
-| --------------------- | ------- | -------------------------- | ------------------------------------------------------------------------------- |
-| File                  | File    | FormData                   | File to upload                                                                  |
-| password              | String  | Query                      | The password needed to open an Excel file.                                      |
-| checkExcelRestriction | Boolean | Query                      | Whether check restriction of excel file when user modify cells related objects. |
-| region                | String  | Query                      | The regional settings for workbook.                                             |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| File | formdata | File | File to upload |
+| password | query | String | The password needed to open an Excel file. |
+| checkExcelRestriction | query | Boolean | Whether check restriction of excel file when user modify cells related objects. |
+| region | query | String | The regional settings for workbook. |
+| datafile | body | data file | The data file included in the first part of the multipart request body. |
 ### Response
 
 ```json
@@ -56,7 +55,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |
@@ -76,12 +75,6 @@ The API returns a **FileInfo** object that contains the generated CSV file.
 | **FileContent** | string | Base64‑encoded content of the CSV file.     |
 
 [FileInfo](/cells/file-info/)
-
-### Request Body Parameter
-
-| Parameter Name | Type      | Description                                                             |
-| -------------- | --------- | ----------------------------------------------------------------------- |
-| `datafile`     | data file | The data file included in the first part of the multipart request body. |
 
 ## How to Use the Post Convert Workbook to CSV API with SDKs?
 

@@ -9,7 +9,6 @@ url: /protect-excel-file/
 aliases: [/protect-excel-workbooks/, /workbook/protect/]
 keywords: "Aspose.Cells Cloud, protect Excel workbook, Excel password protection, WorkbookProtectionRequest, PostProtectDocument API, restrict Excel editing, structure protection, windows protection, contents protection, Aspose.Cells Cloud SDK"
 ---
-
 The **PostProtectWorkbook** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/protection`) enables developers to securely protect Excel workbooks by applying password-based or option-based protection via Aspose.Cells Cloud, supporting key operations such as restricting editing, structure, or window visibility as specified in the `protectWorkbookRequest` body.
 
 ### Security Notice
@@ -25,28 +24,17 @@ POST https://api.aspose.cloud/v3.0/cells/{name}/protection
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
-### Query Parameters
+### Request Parameters
 
-| Parameter Name | Type | Path/Query String/HTTPBody | Description |
+| Parameter Name | In | Type | Description |
 |---|---|---|---|
-| name | String | Path | The file name. |
-| protectWorkbookRequest | class:protectworkbookrequest | HTTPBody | The protection settings. |
-| folder | String | Query | The folder where the file is situated. |
-| storageName | String | Query | The storage name where the file is situated. |
-
-### Request Body Parameters
-
-| Parameter Name | Type                      | Description                                                   |
-| -------------- | ------------------------- | ------------------------------------------------------------- |
-| protection     | WorkbookProtectionRequest | Object that defines the protection settings for the workbook. |
-
-#### WorkbookProtectionRequest
-
-| Parameter Name | Type   | Description                                                                                                                                              |
-| -------------- | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ProtectionType | string | Type of protection to apply. Allowed values (case‑insensitive): **ALL**, **CONTENTS**, **NONE**, **OBJECTS**, **SCENARIOS**, **STRUCTURE**, **WINDOWS**. |
-| Password       | string | Optional password to set for the protection.                                                                                                             |
-
+| name | path | String | The file name. |
+| protectWorkbookRequest | httpbody | Class | The protection settings. |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
+| protection | body | WorkbookProtectionRequest | Object that defines the protection settings for the workbook. |
+| ProtectionType | body | string | Type of protection to apply. Allowed values (case‑insensitive): **ALL**, **CONTENTS**, **NONE**, **OBJECTS**, **SCENARIOS**, **STRUCTURE**, **WINDOWS**. |
+| Password | body | string | Optional password to set for the protection. |
 ### Response
 
 ```json
@@ -68,7 +56,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning | Description |
 |---|---|---|
@@ -78,7 +66,6 @@ Content-Type: application/json
 | 404 | Not Found | The requested workbook, worksheet, or resource was not found. |
 | 413 | Payload Too Large | The uploaded file exceeds the allowed size limit. |
 | 500 | Internal Server Error | The server encountered an unexpected error while processing the request. |
-
 
 ## How to Use the Post Protect Workbook API with SDKs?
 

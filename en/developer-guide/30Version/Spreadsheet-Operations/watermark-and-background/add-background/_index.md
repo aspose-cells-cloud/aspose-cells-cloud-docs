@@ -13,7 +13,6 @@ description: "Add background image to Excel workbook via Aspose.Cells Cloud API 
 weight: 160
 ArticleTitle: "Add Background Image to Excel Workbook Using Aspose.Cells Cloud API"
 ---
-
 The **PutWorkbookBackground** API (`PUT https://api.aspose.cloud/v3.0/cells/{name}/background`) enables developers to set a background image for an Excel workbook using Aspose.Cells Cloud, supporting both local file upload via form data and remote image references via the `picPath` query parameter; this operation simplifies adding consistent visual branding or watermarks across all worksheets in a workbook through a single REST call.
 
 ## The Put Workbook Background Web API
@@ -26,17 +25,19 @@ PUT https://api.aspose.cloud/v3.0/cells/{name}/background
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
-### Query Parameters
+### Request Parameters
 
-| Parameter Name   | Type   | Path/Query String/HTTPBody | Description                                  |
-| ---------------- | ------ | -------------------------- | -------------------------------------------- |
-| name             | String | Path                       | The file name.                               |
-| picPath          | String | Query                      | The picture full path.                       |
-| imageAdaptOption | String | Query                      | -                                            |
-| folder           | String | Query                      | The folder where the file is situated.       |
-| storageName      | String | Query                      | The storage name where the file is situated. |
-| File             | File   | FormData                   | File to upload                               |
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| picPath | query | String | The picture full path. |
+| imageAdaptOption | query | String | - |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
+| File | formdata | File | File to upload |
+| datafile | body | file | The workbook file to which the background will be applied. |
 
+**Path Parameter** – `{name}` in the URL represents the **workbook file name** (e.g., `Book1.xlsx`).
 ### Response
 
 ```json
@@ -58,7 +59,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |
@@ -70,14 +71,6 @@ Content-Type: application/json
 | 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
 This REST API adds a **background image** to an Excel workbook.
-
-### Request Body Parameter
-
-| Parameter Name | Type | Description                                                |
-| -------------- | ---- | ---------------------------------------------------------- |
-| `datafile`     | file | The workbook file to which the background will be applied. |
-
-**Path Parameter** – `{name}` in the URL represents the **workbook file name** (e.g., `Book1.xlsx`).
 
 ## How to Use the Put Workbook Background API with SDKs?
 

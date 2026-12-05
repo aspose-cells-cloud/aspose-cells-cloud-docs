@@ -17,7 +17,6 @@ description: "Change Excel cell style using Aspose.Cells Cloud API with cURL or 
 linkTitle: "Update Cell Style"
 ArticleTitle: "Update Excel Cell Style with Aspose.Cells Cloud REST API"
 ---
-
 The **PostUpdateWorksheetCellStyle** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/{cellName}/style`) enables developers to update the style of a specific cell in an Excel worksheet by specifying the workbook name, worksheet name, and cell name, with the style configuration sent in the request body; Aspose.Cells Cloud supports this operation via REST API and SDKs for .NET, Java, Python, Node.js, Go, and other languages, allowing precise, programmatic control over cell formatting without altering other worksheet content.
 
 ## The Post Update Worksheet Cell Style Web API
@@ -36,16 +35,15 @@ Authorization: Bearer {access_token}
 
 ### Request Parameters
 
-| Parameter Name | Type        | Path/Query String/HTTPBody | Description                                  |
-| -------------- | ----------- | -------------------------- | -------------------------------------------- |
-| name           | String      | Path                       | The file name.                               |
-| sheetName      | String      | Path                       | The worksheet name.                          |
-| cellName       | String      | Path                       | The cell name.                               |
-| style          | class:style | HTTPBody                   | Style with update style settings.            |
-| folder         | String      | Query                      | The folder where the file is situated.       |
-| storageName    | String      | Query                      | The storage name where the file is situated. |
-
-### Example Response
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| sheetName | path | String | The worksheet name. |
+| cellName | path | String | The cell name. |
+| style | httpbody | Class | Style with update style settings. |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
+### Response
 
 ```json
 [
@@ -83,7 +81,7 @@ curl -v "https://api.aspose.cloud/v3.0/cells/test_cells.xlsx/worksheets/Sheet3/c
   }'
 ```
 
-### HTTP Status Codes
+### Error Responses
 
 | Code  | Meaning               | Description                                                  |
 | ----- | --------------------- | ------------------------------------------------------------ |

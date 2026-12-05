@@ -5,28 +5,61 @@ weight: 100
 url: /excel-to-html/
 type: docs
 ---
-
 Aspose.Cells Cloud provides a robust REST endpoint that converts Excel workbooks (XLS, XLSX, CSV, etc.) into HTML documents. The operation returns a **FileInfo** object containing the generated HTML file (name, size, and Base64‑encoded content).
 
-## Convert Excel Workbooks to HTML Web API
+## The Post Convert Workbook to HTML Web API
 
-```
+```http
 POST https://api.aspose.cloud/v3.0/cells/convert/html
 ```
 
+### Security and Authentication
+
+The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer" target="_blank">JWT token-based authentication</a>.
+
+### Request Parameters
+
+| Parameter Name | In | Type | Required | Description |
+|---|---|---|---|---|
+| File | formdata | File |  | File to upload |
+| password | query | String |  | The password needed to open an Excel file. |
+| checkExcelRestriction | query | Boolean |  | Whether check restriction of excel file when user modify cells related objects. |
+| region | query | String |  | The regional settings for workbook. |
+| FontsLocation | query | String |  | Use Custom fonts. |
+| storageName | query | string | No | Name of the storage where the source file resides. |
+### Response
+
+```json
+[
+  {
+    "Name": "FileInfo",
+    "DataType": {
+      "Identifier": "Class",
+      "Reference": "FileInfo"
+    }
+  }
+]
+```
+
+**Sample response headers**
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+```
+
+### Error Responses
+
+| Code | Meaning | Description |
+|---|---|---|
+| 200 | OK | The request completed successfully. |
+| 400 | Bad Request | The request is malformed or one or more parameters are invalid. |
+| 401 | Unauthorized | Authentication failed, or the JWT token is missing or expired. |
+| 404 | Not Found | The requested workbook, worksheet, or resource was not found. |
+| 413 | Payload Too Large | The uploaded file exceeds the allowed size limit. |
+| 500 | Internal Server Error | The server encountered an unexpected error while processing the request. |
+
 > **Note**: The request must be sent as `multipart/form-data`. The Excel file is the first part of the multipart body.
-
-## Request Parameters
-
-### Query Parameters
-
-| Name                    | Type    | Required | Default | Description                                                                              |
-| ----------------------- | ------- | -------- | ------- | ---------------------------------------------------------------------------------------- |
-| `password`              | string  | No       | –       | Password to open a protected workbook.                                                   |
-| `storageName`           | string  | No       | –       | Name of the storage where the source file resides.                                       |
-| `checkExcelRestriction` | boolean | No       | `true`  | When `true`, the service validates Excel‑specific restrictions (e.g., protected sheets). |
-| `region`                | string  | No       | –       | Regional settings for the workbook (e.g., `en-US`).                                      |
-| `FontsLocation`         | string  | No       | –       | URL or path to a folder that contains custom fonts required for rendering.               |
 
 ### Form‑Data (Multipart)
 
@@ -66,7 +99,7 @@ curl -X POST "https://api.aspose.cloud/v3.0/cells/convert/html?checkExcelRestric
 
 The response schema is defined by the **FileInfo** model: [/cells/file-info](/cells/file-info/).
 
-## Error Responses
+### Error Responses
 
 | Code  | Meaning                                                    | Example Payload                                                                                   |
 | ----- | ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
@@ -96,149 +129,24 @@ The response schema is defined by the **FileInfo** model: [/cells/file-info](/ce
 | `POST /cells/{name}/saveAs` | Save an existing Excel file as HTML (or other formats) directly to storage.                   |
 | `GET /cells/{name}`         | Retrieve a workbook already stored as HTML (or other formats) with optional query parameters. |
 
-### SDK Examples
+## How to Use the Post Convert Workbook to HTML API with SDKs?
 
-#### C#
+### Post Convert Workbook to HTML API Specification
 
-```csharp
-using Aspose.Cells.Cloud.SDK.Api;
-using Aspose.Cells.Cloud.SDK.Model;
+The <a href="https://reference.aspose.cloud/cells/#/Conversion/PostConvertWorkbookToHtml" rel="noopener noreferrer">Post Convert Workbook to HTML API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 
-var apiInstance = new ConversionApi();
-var file = File.ReadAllBytes("your.xlsx");
-var result = apiInstance.PostConvertWorkbookToHtml(
-    file,
-    password: null,
-    checkExcelRestriction: true,
-    region: "en-US",
-    fontsLocation: "/fonts"
-);
-Console.WriteLine(result.Filename);
-```
+### Use Aspose.Cells Cloud SDKs
 
-#### Java
+Using the SDK is the fastest way to develop, as it abstracts away the low‑level details, allowing you to use the API with short code.  
+Please check out the <a href="https://github.com/aspose-cells-cloud" rel="noopener noreferrer">GitHub repository</a> for a complete list of Aspose.Cells Cloud SDKs.
 
-```java
-ConversionApi api = new ConversionApi();
-File file = new File("your.xlsx");
-FileInfo info = api.postConvertWorkbookToHtml(
-    file,
-    null,
-    true,
-    "en-US",
-    "/fonts"
-);
-System.out.println(info.getFilename());
-```
+The following code examples demonstrate how to make calls to Aspose.Cells web services using various SDKs:
 
-#### Python
-
-```python
-from asposecellscloud import ConversionApi
-
-api = ConversionApi()
-with open('your.xlsx', 'rb') as f:
-    file_info = api.post_convert_workbook_to_html(
-        file=f.read(),
-        password=None,
-        check_excel_restriction=True,
-        region="en-US",
-        fonts_location="/fonts"
-    )
-print(file_info.filename)
-```
-
-#### Node.js
-
-```javascript
-const { ConversionApi } = require("asposecellscloud");
-const fs = require("fs");
-
-const api = new ConversionApi();
-api
-  .postConvertWorkbookToHtml({
-    File: fs.createReadStream("your.xlsx"),
-    password: null,
-    checkExcelRestriction: true,
-    region: "en-US",
-    fontsLocation: "/fonts",
-  })
-  .then((info) => console.log(info.Filename));
-```
-
-#### Go
-
-```go
-import (
-    "fmt"
-    "os"
-
-    "asposecellscloud"
-)
-
-func main() {
-    api := asposecellscloud.NewConversionApi()
-    f, _ := os.Open("your.xlsx")
-    info, _ := api.PostConvertWorkbookToHtml(
-        f,
-        nil,
-        true,
-        "en-US",
-        "/fonts"
-    )
-    fmt.Println(info.Filename)
-}
-```
-
-#### PHP
-
-```php
-use Aspose\Cells\ConversionApi;
-
-$api = new ConversionApi();
-$file = fopen('your.xlsx', 'r');
-$info = $api->postConvertWorkbookToHtml(
-    $file,
-    null,
-    true,
-    "en-US",
-    "/fonts"
-);
-echo $info->getFilename();
-```
-
-#### Ruby
-
-```ruby
-require 'aspose_cells_cloud'
-
-api = AsposeCellsCloud::ConversionApi.new
-file = File.open('your.xlsx')
-info = api.post_convert_workbook_to_html(
-  file: file,
-  password: nil,
-  check_excel_restriction: true,
-  region: 'en-US',
-  fonts_location: '/fonts'
-)
-puts info.filename
-```
-
-#### Perl
-
-```perl
-use Aspose::Cells::ConversionApi;
-
-my $api = Aspose::Cells::ConversionApi->new();
-open my $fh, '<', 'your.xlsx' or die $!;
-my $info = $api->post_convert_workbook_to_html(
-  file => $fh,
-  password => undef,
-  check_excel_restriction => 1,
-  region => 'en-US',
-  fonts_location => '/fonts'
-);
-print $info->{Filename};
-```
-
-> **Tip**: For full SDK installation instructions, see the [Aspose.Cells Cloud SDKs repository](https://github.com/aspose-cells-cloud).
+{{<tabs tabTotal="2" tabID="1" tabName1="C#" tabName2="Java" >}}
+{{<tab tabNum="1" >}}
+{{<gist "aspose-cells-cloud-gists" "8a5b324fdf3e574dbd747c1a1e24b05d" "Example_PostConvertWorkbookToHtml.cs" >}}
+{{</tab>}}
+{{<tab tabNum="2" >}}
+{{<gist "aspose-cells-cloud-gists" "c59aa5c02f735466a5e34751cee73f5f" "Example_PostConvertWorkbookToHtml.java" >}}
+{{</tab>}}
+{{< /tabs >}}

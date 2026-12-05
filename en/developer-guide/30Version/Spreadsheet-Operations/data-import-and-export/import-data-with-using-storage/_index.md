@@ -33,14 +33,14 @@ Ensure the target workbook exists in the specified storage location before impor
 
 ### Request Parameters
 
-| Parameter Name | Type | Path/Query String/HTTPBody | Description |
+| Parameter Name | In | Type | Description |
 |---|---|---|---|
-| name | String | Path | The file name. |
-| importOption | class:importoption | HTTPBody | Import option. They are include of ImportCSVDataOption, ImportBatchDataOption, ImportPictureOption, ImportStringArrayOption, Import2DimensionStringArrayOption, and so on. |
-| folder | String | Query | The folder where the file is situated. |
-| storageName | String | Query | The storage name where the file is situated. |
-| region | String | Query | The regional settings for workbook. |
-| FontsLocation | String | Query | Use Custom fonts. |
+| name | path | String | The file name. |
+| importOption | httpbody | Class | Import option. They are include of ImportCSVDataOption, ImportBatchDataOption, ImportPictureOption, ImportStringArrayOption, Import2DimensionStringArrayOption, and so on. |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
+| region | query | String | The regional settings for workbook. |
+| FontsLocation | query | String | Use Custom fonts. |
 
 > **Note**: The `importOption` parameter defines the data format and import behavior. Supported options include:
 >
@@ -50,7 +50,6 @@ Ensure the target workbook exists in the specified storage location before impor
 > - `Import2DimensionStringArrayOption`
 > - `ImportPictureOption`
 > - `ImportIntArrayOption`
-
 ### Response
 
 ```json
@@ -72,7 +71,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning | Description |
 |---|---|---|
@@ -132,7 +131,7 @@ curl -v "https://api.aspose.cloud/v3.0/cells/Book1.xlsx/importdata?folder=Temp&s
 }
 ```
 
-## HTTP Status Codes
+### Error Responses
 
 | Code | Meaning               | Description                                                                                 |
 | ---- | --------------------- | ------------------------------------------------------------------------------------------- |
@@ -144,7 +143,10 @@ curl -v "https://api.aspose.cloud/v3.0/cells/Book1.xlsx/importdata?folder=Temp&s
 | 413  | Payload Too Large     | Request body exceeds size limits.                                                           |
 | 500  | Internal Server Error | Unexpected server error.                                                                    |
 
-## SDK Integration
+## How to Use the Post Import Data API with SDKs?
+
+### Post Import Data API Specification
+
 
 Using an SDK simplifies authentication, request formatting, and error handling. Aspose.Cells Cloud provides official SDKs for:
 
@@ -195,3 +197,7 @@ try {
 - [Export Excel to PDF](/cells/export-excel-to-different-formats/)
 - [Working with Cloud Storage](/cells/files-and-storage/)
 
+
+### Use Aspose.Cells Cloud SDKs
+
+Using the SDK is the fastest way to develop, as it abstracts away the low‑level details, allowing you to use the API with short code.

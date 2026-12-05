@@ -10,7 +10,6 @@ description: "Copy Excel worksheet with formats using Aspose.Cells Cloud API: PO
 weight: 100
 ArticleTitle: "Copy Excel Worksheet Using Aspose.Cells Cloud REST API"
 ---
-
 The **PostCopyWorksheet** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/copy`) enables copying contents and formats from a source worksheet to a new sheet within the same or a different workbook using Aspose.Cells Cloud, requiring the target workbook name, target worksheet name, source worksheet identifier, and copy options, with optional support for specifying source workbook, folder, and storage.
 
 ## The Post Copy Worksheet Web API
@@ -25,17 +24,16 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | Type              | Path/Query String/HTTPBody | Description                                  |
-| -------------- | ----------------- | -------------------------- | -------------------------------------------- |
-| name           | String            | Path                       | The file name.                               |
-| sheetName      | String            | Path                       | The worksheet name.                          |
-| sourceSheet    | String            | Query                      | Source worksheet.                            |
-| options        | class:copyoptions | HTTPBody                   | Represents the copy options.                 |
-| sourceWorkbook | String            | Query                      | source Workbook.                             |
-| sourceFolder   | String            | Query                      | Original workbook folder.                    |
-| folder         | String            | Query                      | The folder where the file is situated.       |
-| storageName    | String            | Query                      | The storage name where the file is situated. |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| sheetName | path | String | The worksheet name. |
+| sourceSheet | query | String | Source worksheet. |
+| options | httpbody | Class | Represents the copy options. |
+| sourceWorkbook | query | String | source Workbook. |
+| sourceFolder | query | String | Original workbook folder. |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
 ### Request & Response Examples
 
 ```json
@@ -57,15 +55,30 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Response
 
-| Code | Meaning               | Description                                                              |
-| ---- | --------------------- | ------------------------------------------------------------------------ |
-| 200  | OK                    | The request completed successfully.                                      |
-| 400  | Bad Request           | The request is malformed or one or more parameters are invalid.          |
-| 401  | Unauthorized          | Authentication failed, or the JWT token is missing or expired.           |
-| 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
-| 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
+```json
+[
+  {
+    "Name": "CellsCloudResponse",
+    "DataType": {
+      "Identifier": "Class",
+      "Reference": "CellsCloudResponse"
+    }
+  }
+]
+```
+
+### Error Responses
+
+| Code | Meaning | Description |
+|---|---|---|
+| 200 | OK | The request completed successfully. |
+| 400 | Bad Request | The request is malformed or one or more parameters are invalid. |
+| 401 | Unauthorized | Authentication failed, or the JWT token is missing or expired. |
+| 404 | Not Found | The requested workbook, worksheet, or resource was not found. |
+| 413 | Payload Too Large | The uploaded file exceeds the allowed size limit. |
+| 500 | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
 ## How to Use the Post Copy Worksheet API with SDKs?
 
@@ -103,7 +116,7 @@ Please check out the <a href="https://github.com/aspose-cells-cloud" rel="noopen
 
 The following code examples demonstrate how to make calls to Aspose.Cells web services using various SDKs:
 
-{{<tabs tabTotal="8" tabID="4" tabName1="C#" tabName2="Java" tabName3="PHP" tabName4="Ruby" tabName5="Node.js" tabName6="Python" tabName7="Perl" tabName8="Go" >}}
+{{<tabs tabTotal="8" tabID="1" tabName1="C#" tabName2="Java" tabName3="PHP" tabName4="Ruby" tabName5="Node.js" tabName6="Python" tabName7="Perl" tabName8="Go" >}}
 {{<tab tabNum="1" >}}
 {{<gist "aspose-cells-cloud-gists" "8a5b324fdf3e574dbd747c1a1e24b05d" "ExamplePostCopyWorksheet.cs" >}}
 {{</tab>}}

@@ -10,7 +10,6 @@ description: "Freeze rows and columns in an Excel worksheet using Aspose.Cells C
 weight: 190
 ArticleTitle: "Freeze Panes in Excel Worksheet using Aspose.Cells Cloud REST API"
 ---
-
 The **PutWorksheetFreezePanes** API (`PUT https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/freezepanes`) enables developers to set freeze panes in an Excel worksheet using Aspose.Cells Cloud, specifying the top-left frozen cell via `row` and `column` indices along with the number of visible rows (`freezedRows`) and columns (`freezedColumns`) in the top and left panes, respectively; this supports precise control over worksheet navigation for large datasets without requiring manual Excel interaction.
 
 ## The Put Worksheet Freeze Panes Web API
@@ -25,17 +24,16 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | Type    | Path/Query String/HTTPBody | Description                                                        |
-| -------------- | ------- | -------------------------- | ------------------------------------------------------------------ |
-| name           | String  | Path                       | The file name.                                                     |
-| sheetName      | String  | Path                       | The worksheet name.                                                |
-| row            | Integer | Query                      | Row index.                                                         |
-| column         | Integer | Query                      | Column index.                                                      |
-| freezedRows    | Integer | Query                      | Number of visible rows in top pane, no more than row index.        |
-| freezedColumns | Integer | Query                      | Number of visible columns in left pane, no more than column index. |
-| folder         | String  | Query                      | The folder where the file is situated.                             |
-| storageName    | String  | Query                      | The storage name where the file is situated.                       |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| sheetName | path | String | The worksheet name. |
+| row | query | Integer | Row index. |
+| column | query | Integer | Column index. |
+| freezedRows | query | Integer | Number of visible rows in top pane, no more than row index. |
+| freezedColumns | query | Integer | Number of visible columns in left pane, no more than column index. |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -57,7 +55,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-### Error‑Response
+### Error Responses
 
 | HTTP Status               | Code | Message                         | Example                                                  |
 | ------------------------- | ---- | ------------------------------- | -------------------------------------------------------- |
@@ -121,7 +119,7 @@ Please check out the <a href="https://github.com/aspose-cells-cloud" rel="noopen
 
 The following code examples demonstrate how to make calls to Aspose.Cells web services using various SDKs:
 
-{{<tabs tabTotal="8" tabID="4" tabName1="C#" tabName2="Java" tabName3="PHP" tabName4="Ruby" tabName5="Node.js" tabName6="Python" tabName7="Perl" tabName8="Go" >}}
+{{<tabs tabTotal="8" tabID="1" tabName1="C#" tabName2="Java" tabName3="PHP" tabName4="Ruby" tabName5="Node.js" tabName6="Python" tabName7="Perl" tabName8="Go" >}}
 {{<tab tabNum="1" >}}
 {{<gist "aspose-cells-cloud-gists" "8a5b324fdf3e574dbd747c1a1e24b05d" "ExamplePutWorksheetFreezePanes.cs" >}}
 {{</tab>}}

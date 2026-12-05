@@ -9,7 +9,6 @@ ArticleTitle: "Add Format Condition – Aspose.Cells Cloud API Documentation"
 weight: 50
 linkTitle: "Add Format Condition"
 ---
-
 The **PutWorksheetFormatCondition** API (`PUT https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/conditionalFormattings/{index}`) adds a format condition to a specified worksheet in Aspose.Cells Cloud, supporting types such as CellValue, Expression, ColorScale, DataBar, IconSet, Top10, UniqueValues, DuplicateValues, and ContainsText; it requires parameters including the cell area, condition type, operator type, and one or two formulas to define the formatting rule.
 
 ## The Put Worksheet Format Condition Web API
@@ -24,19 +23,18 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | Type    | Path/Query String/HTTPBody | Description                                                                                                                                                                                                                                           |
-| -------------- | ------- | -------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| name           | String  | Path                       | The file name.                                                                                                                                                                                                                                        |
-| sheetName      | String  | Path                       | The worksheet name.                                                                                                                                                                                                                                   |
-| index          | Integer | Path                       | Gets the Conditional Formatting element at the specified index.                                                                                                                                                                                       |
-| cellArea       | String  | Query                      | Adds a conditional formatted cell range.                                                                                                                                                                                                              |
-| type           | String  | Query                      | Format condition type(CellValue/Expression/ColorScale/DataBar/IconSet/Top10/UniqueValues/DuplicateValues/ContainsText/NotContainsText/BeginsWith/EndsWith/ContainsBlanks/NotContainsBlanks/ContainsErrors/NotContainsErrors/TimePeriod/AboveAverage). |
-| operatorType   | String  | Query                      | Represents the operator type of conditional format and data validation(Between/Equal/GreaterThan/GreaterOrEqual/LessThan/None/NotBetween/NotEqual).                                                                                                   |
-| formula1       | String  | Query                      | The value or expression associated with conditional formatting.                                                                                                                                                                                       |
-| formula2       | String  | Query                      | The value or expression associated with conditional formatting.                                                                                                                                                                                       |
-| folder         | String  | Query                      | The folder where the file is situated.                                                                                                                                                                                                                |
-| storageName    | String  | Query                      | The storage name where the file is situated.                                                                                                                                                                                                          |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| sheetName | path | String | The worksheet name. |
+| index | path | Integer | Gets the Conditional Formatting element at the specified index. |
+| cellArea | query | String | Adds a conditional formatted cell range. |
+| type | query | String | Format condition type(CellValue/Expression/ColorScale/DataBar/IconSet/Top10/UniqueValues/DuplicateValues/ContainsText/NotContainsText/BeginsWith/EndsWith/ContainsBlanks/NotContainsBlanks/ContainsErrors/NotContainsErrors/TimePeriod/AboveAverage). |
+| operatorType | query | String | Represents the operator type of conditional format and data validation(Between/Equal/GreaterThan/GreaterOrEqual/LessThan/None/NotBetween/NotEqual). |
+| formula1 | query | String | The value or expression associated with conditional formatting. |
+| formula2 | query | String | The value or expression associated with conditional formatting. |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -57,6 +55,16 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 HTTP/1.1 200 OK
 Content-Type: application/json
 ```
+
+### Error Responses
+
+| Code | Meaning | Description |
+|---|---|---|
+| 200 | OK | The request completed successfully. |
+| 400 | Bad Request | The request is malformed or one or more parameters are invalid. |
+| 401 | Unauthorized | Authentication failed, or the JWT token is missing or expired. |
+| 404 | Not Found | The requested workbook, worksheet, or resource was not found. |
+| 500 | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
 ## How to Use the Put Worksheet Format Condition API with SDKs?
 

@@ -10,7 +10,6 @@ type: docs
 linkTitle: "Add CellArea to CF"
 ArticleTitle: "Add CellArea to Conditional Formatting in Aspose.Cells Cloud REST API v3.0"
 ---
-
 The **PutWorksheetFormatConditionArea** API (`PUT https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/conditionalFormattings/{index}/area`) enables developers to assign a specific cell range—defined by the `cellArea` query parameter—to an existing conditional formatting rule in a worksheet via Aspose.Cells Cloud. This operation supports precise control over where formatting is applied, ensuring dynamic reports and data visualizations remain accurate and relevant to the intended data subset.
 
 ## Why This Matters
@@ -31,17 +30,16 @@ PUT https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/conditiona
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer" target="_blank">JWT token-based authentication</a>.
 
-### Path Parameters
+### Request Parameters
 
-| Parameter Name | Type    | Path/Query String/HTTPBody | Description                                                     |
-| -------------- | ------- | -------------------------- | --------------------------------------------------------------- |
-| name           | String  | Path                       | The file name.                                                  |
-| sheetName      | String  | Path                       | The worksheet name.                                             |
-| index          | Integer | Path                       | Gets the Conditional Formatting element at the specified index. |
-| cellArea       | String  | Query                      | Adds a conditional formatted cell range.                        |
-| folder         | String  | Query                      | The folder where the file is situated.                          |
-| storageName    | String  | Query                      | The storage name where the file is situated.                    |
-
+| Parameter Name | In | Type | Required | Description |
+|---|---|---|---|---|
+| name | path | String |  | The file name. |
+| sheetName | path | String |  | The worksheet name. |
+| index | path | Integer |  | Gets the Conditional Formatting element at the specified index. |
+| cellArea | query | String |  | Adds a conditional formatted cell range. |
+| folder | query | String |  | The folder where the file is situated. |
+| storageName | query | String |  | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -63,7 +61,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |
@@ -73,15 +71,7 @@ Content-Type: application/json
 | 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
 | 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-### Query Parameters
-
-| Name          | Type   | Required | Description                                        |
-| ------------- | ------ | -------- | -------------------------------------------------- |
-| `cellArea`    | string | Yes      | Cell range to add, in A1 notation (e.g., `A1:C3`). |
-| `folder`      | string | No       | Folder path where the file is stored.              |
-| `storageName` | string | No       | Storage service name.                              |
-
-## HTTP Status Codes
+### Error Responses
 
 | Code | Meaning               | Description                                                     |
 | ---- | --------------------- | --------------------------------------------------------------- |

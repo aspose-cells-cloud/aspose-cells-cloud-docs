@@ -11,7 +11,6 @@ ArticleTitle: "Copy Columns in an Excel Worksheet using Aspose.Cells Cloud API"
 type: docs
 keywords: "Aspose.Cells Cloud, copy columns, Excel column duplication, REST API v3.0, PostCopyWorksheetColumns, cURL example, SDK integration, conditional formatting copy, worksheet column operations, authentication JWT"
 ---
-
 The **PostCopyWorksheetColumns** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/columns/copy`) in Aspose.Cells Cloud REST API v3.0 enables copying a specified number of columns from a source index to a destination index within the same or a different worksheet, preserving values, styles, formulas, and conditional formatting; this operation supports tasks like template duplication and structural reorganization in large Excel workbooks.
 
 ## Overview
@@ -30,19 +29,24 @@ POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/col
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer" target="_blank">JWT token-based authentication</a>.
 
-### Path Parameters
+### Request Parameters
 
-| Parameter Name         | Type    | Path/Query String/HTTPBody | Description                                  |
-| ---------------------- | ------- | -------------------------- | -------------------------------------------- |
-| name                   | String  | Path                       | The file name.                               |
-| sheetName              | String  | Path                       | The worksheet name.                          |
-| sourceColumnIndex      | Integer | Query                      | Source column index                          |
-| destinationColumnIndex | Integer | Query                      | Destination column index                     |
-| columnNumber           | Integer | Query                      | The copied column number                     |
-| worksheet              | String  | Query                      | The destination worksheet name.              |
-| folder                 | String  | Query                      | The folder where the file is situated.       |
-| storageName            | String  | Query                      | The storage name where the file is situated. |
+| Parameter Name | In | Type | Required | Description |
+|---|---|---|---|---|
+| name | path | String |  | The file name. |
+| sheetName | path | String |  | The worksheet name. |
+| sourceColumnIndex | query | Integer |  | Source column index |
+| destinationColumnIndex | query | Integer |  | Destination column index |
+| columnNumber | query | Integer |  | The copied column number |
+| worksheet | query | String |  | The destination worksheet name. |
+| folder | query | String |  | The folder where the file is situated. |
+| storageName | query | String |  | The storage name where the file is situated. |
 
+> **Important**:
+>
+> - All indices are **0-based**.
+> - The `destinationColumnIndex` must be ≥ 0 and ≤ total columns in the worksheet.
+> - Copying columns may shift existing columns to the right.
 ### Response
 
 ```json
@@ -64,7 +68,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |
@@ -74,22 +78,17 @@ Content-Type: application/json
 | 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
 | 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-### Query Parameters
+### Error Responses
 
-| Parameter                | Type    | Required | Description                                                                                       |
-| ------------------------ | ------- | -------- | ------------------------------------------------------------------------------------------------- |
-| `sourceColumnIndex`      | integer | Yes      | 0-based index of the first column to copy (e.g., `1` for column B).                               |
-| `destinationColumnIndex` | integer | Yes      | 0-based index where the copied column(s) will be inserted.                                        |
-| `columnNumber`           | integer | Yes      | Number of consecutive columns to copy.                                                            |
-| `worksheet`              | string  | No       | **Optional**: Target worksheet name for cross-worksheet copy. Defaults to `sheetName` if omitted. |
-| `folder`                 | string  | No       | Path to the folder in Aspose Cloud storage (e.g., `/docs/sheets`).                                |
-| `storageName`            | string  | No       | Name of the cloud storage (e.g., `FirstStorage`). Defaults to the account’s primary storage.      |
+The API returns standard HTTP status codes with a JSON body containing error details.
 
-> **Important**:
->
-> - All indices are **0-based**.
-> - The `destinationColumnIndex` must be ≥ 0 and ≤ total columns in the worksheet.
-> - Copying columns may shift existing columns to the right.
+| Status Code | Meaning                                                | Example Response Body                                             |
+| ----------- | ------------------------------------------------------ | ----------------------------------------------------------------- |
+| `200`       | Success                                                | `{"Code": 200, "Status": "OK"}`                                   |
+| `400`       | Bad Request – invalid column indices or missing params | `{"Code": 400, "Message": "Column index is out of range."}`       |
+| `401`       | Unauthorized – invalid/expired token                   | `{"Code": 401, "Message": "Access token is invalid or expired."}` |
+| `404`       | Not Found – workbook/worksheet does not exist          | `{"Code": 404, "Message": "Workbook 'test.xlsx' not found."}`     |
+| `500`       | Internal Server Error                                  | `{"Code": 500, "Message": "An internal server error occurred."}`  |
 
 ### Response
 
@@ -105,18 +104,6 @@ On success, the API returns a `200 OK` status with a minimal JSON response:
 The workbook is updated in-place in cloud storage. To retrieve the updated file, use the [DownloadFile](/cells/download-file/) API.
 
 ---
-
-## Error Handling
-
-The API returns standard HTTP status codes with a JSON body containing error details.
-
-| Status Code | Meaning                                                | Example Response Body                                             |
-| ----------- | ------------------------------------------------------ | ----------------------------------------------------------------- |
-| `200`       | Success                                                | `{"Code": 200, "Status": "OK"}`                                   |
-| `400`       | Bad Request – invalid column indices or missing params | `{"Code": 400, "Message": "Column index is out of range."}`       |
-| `401`       | Unauthorized – invalid/expired token                   | `{"Code": 401, "Message": "Access token is invalid or expired."}` |
-| `404`       | Not Found – workbook/worksheet does not exist          | `{"Code": 404, "Message": "Workbook 'test.xlsx' not found."}`     |
-| `500`       | Internal Server Error                                  | `{"Code": 500, "Message": "An internal server error occurred."}`  |
 
 ## How to Use the Post Copy Worksheet Columns API with SDKs?
 

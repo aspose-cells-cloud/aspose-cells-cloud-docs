@@ -9,7 +9,6 @@ description: "Get Excel metadata via Aspose.Cells Cloud API—built-in and custo
 weight: 23
 ArticleTitle: "Get metadata from Excel files - Aspose.Cells Cloud API"
 ---
-
 The **GetMetadata** API (`POST https://api.aspose.cloud/v3.0/cells/metadata/get`) retrieves document properties—such as title, author, or custom built-in metadata—from one or more Excel files uploaded via form-data. Using Aspose.Cells Cloud, this operation supports extracting structured metadata without requiring local Excel installation, enabling programmatic analysis of workbook properties across cloud-based workflows.
 
 ## The Get Metadata Web API
@@ -22,15 +21,14 @@ POST https://api.aspose.cloud/v3.0/cells/metadata/get
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer" target="_blank">JWT token-based authentication</a>.
 
-### Query Parameter
+### Request Parameters
 
-| Parameter Name        | Type    | Path/Query String/HTTPBody | Description                                                                     |
-| --------------------- | ------- | -------------------------- | ------------------------------------------------------------------------------- |
-| File                  | File    | FormData                   | File to upload                                                                  |
-| type                  | String  | Query                      | Cells document property name.                                                   |
-| password              | String  | Query                      | The password needed to open an Excel file.                                      |
-| checkExcelRestriction | Boolean | Query                      | Whether check restriction of excel file when user modify cells related objects. |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| File | formdata | File | File to upload |
+| type | query | String | Cells document property name. |
+| password | query | String | The password needed to open an Excel file. |
+| checkExcelRestriction | query | Boolean | Whether check restriction of excel file when user modify cells related objects. |
 ### Response
 
 ```json
@@ -52,7 +50,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |

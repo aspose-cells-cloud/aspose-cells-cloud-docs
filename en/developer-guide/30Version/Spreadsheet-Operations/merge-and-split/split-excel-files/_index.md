@@ -10,77 +10,69 @@ keywords: "Excel, Aspose.Cells Cloud, REST API, split workbook, multiple files, 
 description: "Split Excel workbooks into multiple files using Aspose.Cells Cloud REST API with cURL or SDKs for C#, Java, Python"
 weight: 130
 ---
-
 This REST API splits an Excel **workbook** into multiple files in different formats.
 
-> **Prerequisites** – To use this API you must obtain a valid JWT token, ensure you are using a supported SDK version, and verify that your workbook is stored in a supported storage location. The API also enforces file‑size limits that are documented in the platform guidelines.
-
-## PostWorkbookSplit API
+## The Post Workbook Split Web API
 
 ```http
-PUT https://api.aspose.cloud/v3.0/cells/{name}/split
+POST https://api.aspose.cloud/v3.0/cells/{name}/split
 ```
 
 ### **Security and Authentication**
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
-### Request parameters
+### Request Parameters
 
-| Parameter Name       | Type    | Location | Description                                                                          | Required |
-| -------------------- | ------- | -------- | ------------------------------------------------------------------------------------ | -------- |
-| files[]              | file    | formData | One or more Excel workbooks to be **split**. Use `file1`, `file2`, … in the request. | Yes      |
-| format               | string  | Query    | Desired output format for the split files.                                           | No       |
-| from                 | integer | Query    | Starting worksheet index.                                                            | No       |
-| to                   | integer | Query    | Ending worksheet index.                                                              | No       |
-| horizontalResolution | integer | Query    | Image horizontal resolution.                                                         | No       |
-| verticalResolution   | integer | Query    | Image vertical resolution.                                                           | No       |
-| outFolder            | string  | Query    | Output folder for the split files.                                                   | No       |
-| splitNameRule        | string  | Query    | Naming rule applied to split files.                                                  | No       |
-| folder               | string  | Query    | Folder containing the original workbook.                                             | No       |
-| storageName          | string  | Query    | Name of the storage to use.                                                          | No       |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| format | query | String | Split format. |
+| outFolder | query | String | - |
+| from | query | Integer | Start worksheet index. |
+| to | query | Integer | End worksheet index. |
+| horizontalResolution | query | Integer | Image horizontal resolution. |
+| verticalResolution | query | Integer | Image vertical resolution. |
+| splitNameRule | query | String | rule name : sheetname  newguid |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
+| outStorageName | query | String | - |
 ### **Response**
 
 ```json
-{
-    "Status":"OK",
-    "Code":200,
-    "Files": [
-      {
-        "Filename" : "[file1 name]",
-        "Filesize" : [file size],
-        "FileContent" : "[Base64String]"
-      },
-      {
-        "Filename" : "[file2 name]",
-        "Filesize" : [file size],
-        "FileContent" : "[Base64String]"
-      },
-      {
-        "Filename" : "[file3 name]",
-        "Filesize" : [file size],
-        "FileContent" : "[Base64String]"
-      }
-    ]
-}
+[
+  {
+    "Name": "SplitResultResponse",
+    "DataType": {
+      "Identifier": "Class",
+      "Reference": "SplitResultResponse"
+    }
+  }
+]
 ```
 
-**HTTP Status Codes**
+**Sample response headers**
 
-| Code | Meaning               | Description                                                       |
-| ---- | --------------------- | ----------------------------------------------------------------- |
-| 200  | OK                    | Filter applied successfully; response contains operation details. |
-| 400  | Bad Request           | Missing or invalid parameters (e.g., unsupported file type).      |
-| 401  | Unauthorized          | Invalid or missing JWT token.                                     |
-| 413  | Payload Too Large     | Uploaded file exceeds size limit.                                 |
-| 500  | Internal Server Error | Unexpected server error.                                          |
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+```
 
-## How to Use the PostWorkbookSplit API with SDKs
+### Error Responses
 
-### PostWorkbookSplit API Specification
+| Code | Meaning | Description |
+|---|---|---|
+| 200 | OK | The request completed successfully. |
+| 400 | Bad Request | The request is malformed or one or more parameters are invalid. |
+| 401 | Unauthorized | Authentication failed, or the JWT token is missing or expired. |
+| 404 | Not Found | The requested workbook, worksheet, or resource was not found. |
+| 500 | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-The [OpenAPI Specification](https://apireference.aspose.cloud/cells/#/Workbook/PostWorkbookSplit) defines a publicly accessible programming interface and lets you carry out REST interactions directly from a web browser.
+## How to Use the Post Workbook Split API with SDKs?
+
+### Post Workbook Split API Specification
+
+The <a href="https://reference.aspose.cloud/cells/#/Workbook/PostWorkbookSplit" rel="noopener noreferrer">Post Workbook Split API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 
 You can use the **cURL** command‑line tool to access Aspose.Cells web services easily. The following example shows how to make calls to the Cloud API with cURL.
 
@@ -122,58 +114,34 @@ curl -X PUT "https://api.aspose.cloud/v3.0/cells/test.xlsx/split?format=jpeg&fro
 
 ### Use Aspose.Cells Cloud SDKs
 
-Using an SDK is the best way to speed up development. An SDK handles low‑level details so you can focus on your project tasks. Please check out the [GitHub repository](https://github.com/aspose-cells-cloud) for a complete list of Aspose.Cells Cloud SDKs.
+Using the SDK is the fastest way to develop, as it abstracts away the low‑level details, allowing you to use the API with short code.  
+Please check out the <a href="https://github.com/aspose-cells-cloud" rel="noopener noreferrer">GitHub repository</a> for a complete list of Aspose.Cells Cloud SDKs.
 
 The following code examples demonstrate how to make calls to Aspose.Cells web services using various SDKs:
 
-{{< tabs tabTotal="8" tabID="4" tabName1="C#" tabName2="Java" tabName3="PHP" tabName4="Ruby" tabName5="Node.js" tabName6="Python" tabName7="Perl" tabName8="Go" >}}
-
-{{< tab tabNum="1" >}}
-
-{{< gist "aspose-cells-cloud-gists" "8a5b324fdf3e574dbd747c1a1e24b05d" "ExamplePostWorkbookSplit.cs" >}}
-
-{{< /tab >}}
-
-{{< tab tabNum="2" >}}
-
-{{< gist "aspose-cells-cloud-gists" "c59aa5c02f735466a5e34751cee73f5f" "Example_PostWorkbookSplit.java" >}}
-
-{{< /tab >}}
-
-{{< tab tabNum="3" >}}
-
-{{< gist "aspose-cells-cloud-gists" "84283c8ba766ed815f47e6dfb0891152" "Example_PostWorkbookSplit.php" >}}
-
-{{< /tab >}}
-
-{{< tab tabNum="4" >}}
-
-{{< gist "aspose-cells-cloud-gists" "36ed8b8727561b92692939513d365fca" "Example_PostWorkbookSplit.rb" >}}
-
-{{< /tab >}}
-
-{{< tab tabNum="5" >}}
-
-{{< gist "aspose-cells-cloud-gists" "e82de2e4189bc27ae92abf73c36b4df0" "Example_PostWorkbookSplit.ts" >}}
-
-{{< /tab >}}
-
-{{< tab tabNum="6" >}}
-
-{{< gist "aspose-cells-cloud-gists" "61e922de11e6e7144db88adcad6501c1" "Example_PostWorkbookSplit.py" >}}
-
-{{< /tab >}}
-
-{{< tab tabNum="7" >}}
-
-{{< gist "aspose-cells-cloud-gists" "f82a3a00251e34ff8766116282c8c9ca" "Example_PostWorkbookSplit.pl" >}}
-
-{{< /tab >}}
-
-{{< tab tabNum="8" >}}
-
-{{< gist "aspose-cells-cloud-gists" "2b824d4e13644368d12682856aa49185" "Example_PostWorkbookSplit.go" >}}
-
-{{< /tab >}}
-
+{{<tabs tabTotal="8" tabID="1" tabName1="C#" tabName2="Java" tabName3="PHP" tabName4="Ruby" tabName5="Node.js" tabName6="Python" tabName7="Perl" tabName8="Go" >}}
+{{<tab tabNum="1" >}}
+{{<gist "aspose-cells-cloud-gists" "8a5b324fdf3e574dbd747c1a1e24b05d" "ExamplePostWorkbookSplit.cs" >}}
+{{</tab>}}
+{{<tab tabNum="2" >}}
+{{<gist "aspose-cells-cloud-gists" "c59aa5c02f735466a5e34751cee73f5f" "Example_PostWorkbookSplit.java" >}}
+{{</tab>}}
+{{<tab tabNum="3" >}}
+{{<gist "aspose-cells-cloud-gists" "84283c8ba766ed815f47e6dfb0891152" "Example_PostWorkbookSplit.php" >}}
+{{</tab>}}
+{{<tab tabNum="4" >}}
+{{<gist "aspose-cells-cloud-gists" "36ed8b8727561b92692939513d365fca" "Example_PostWorkbookSplit.rb" >}}
+{{</tab>}}
+{{<tab tabNum="5" >}}
+{{<gist "aspose-cells-cloud-gists" "e82de2e4189bc27ae92abf73c36b4df0" "Example_PostWorkbookSplit.ts" >}}
+{{</tab>}}
+{{<tab tabNum="6" >}}
+{{<gist "aspose-cells-cloud-gists" "61e922de11e6e7144db88adcad6501c1" "Example_PostWorkbookSplit.py" >}}
+{{</tab>}}
+{{<tab tabNum="7" >}}
+{{<gist "aspose-cells-cloud-gists" "f82a3a00251e34ff8766116282c8c9ca" "Example_PostWorkbookSplit.pl" >}}
+{{</tab>}}
+{{<tab tabNum="8" >}}
+{{<gist "aspose-cells-cloud-gists" "2b824d4e13644368d12682856aa49185" "Example_PostWorkbookSplit.go" >}}
+{{</tab>}}
 {{< /tabs >}}

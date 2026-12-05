@@ -10,7 +10,6 @@ type: docs
 linkTitle: "Clear All Comments"
 ArticleTitle: "Delete All Comments in Worksheet via Aspose.Cells Cloud API"
 ---
-
 The **DeleteWorksheetComments** API (`DELETE https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/comments`) provided by Aspose.Cells Cloud removes all comments from a specified worksheet in a cloud-based spreadsheet file. This operation accepts the workbook file name and worksheet name as required path parameters, with optional folder and storage parameters for file location flexibility. As a destructive action, it permanently deletes all comments without recovery, enabling developers to programmatically clean up worksheets when preparing reports or resetting templates.
 
 Aspose.Cells Cloud provides a robust REST endpoint that removes **all** comments from a specified worksheet. This operation is irreversible; once executed, the comments cannot be recovered.
@@ -27,15 +26,14 @@ DELETE https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/comment
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer" target="_blank">JWT token-based authentication</a>.
 
-### Path Parameters
+### Request Parameters
 
-| Parameter Name | Type   | Path/Query String/HTTPBody | Description                                  |
-| -------------- | ------ | -------------------------- | -------------------------------------------- |
-| name           | String | Path                       | The file name.                               |
-| sheetName      | String | Path                       | The worksheet name.                          |
-| folder         | String | Query                      | The folder where the file is situated.       |
-| storageName    | String | Query                      | The storage name where the file is situated. |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| sheetName | path | String | The worksheet name. |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -57,7 +55,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |

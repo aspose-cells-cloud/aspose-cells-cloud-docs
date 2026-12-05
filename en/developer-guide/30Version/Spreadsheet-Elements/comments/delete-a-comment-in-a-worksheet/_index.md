@@ -8,7 +8,6 @@ weight: 100
 linkTitle: "Delete Comment"
 ArticleTitle: "Delete Worksheet Comment via Aspose.Cells Cloud REST API"
 ---
-
 The **DeleteWorksheetComment** API (`DELETE https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/comments/{cellName}`) removes a cell comment from a specified worksheet in an Excel file stored in the cloud, preserving the cell's content. Aspose.Cells Cloud provides robust support for this operation, enabling developers to programmatically clean up annotations using its REST API or SDKs for .NET, Java, Python, Node.js, and Go.
 
 > **Page last updated:** May 15, 2024
@@ -31,16 +30,15 @@ DELETE https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/comment
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer" target="_blank">JWT token-based authentication</a>.
 
-### Path Parameters
+### Request Parameters
 
-| Parameter Name | Type   | Path/Query String/HTTPBody | Description                                  |
-| -------------- | ------ | -------------------------- | -------------------------------------------- |
-| name           | String | Path                       | The file name.                               |
-| sheetName      | String | Path                       | The worksheet name.                          |
-| cellName       | String | Path                       | The cell name.                               |
-| folder         | String | Query                      | The folder where the file is situated.       |
-| storageName    | String | Query                      | The storage name where the file is situated. |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| sheetName | path | String | The worksheet name. |
+| cellName | path | String | The cell name. |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -62,7 +60,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |

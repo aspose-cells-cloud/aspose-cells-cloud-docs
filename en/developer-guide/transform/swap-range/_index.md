@@ -38,18 +38,17 @@ Authorization: Bearer {access_token}
 
 ### Request Parameters
 
-| Parameter Name | Type   | Path/Query String/HTTPBody | Description                                                                                                                             |
-| -------------- | ------ | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Spreadsheet    | File   | FormData                   | Upload spreadsheet file.                                                                                                                |
-| worksheet1     | String | Query                      | Specify the worksheet that is the source of the exchange data area.                                                                     |
-| range1         | String | Query                      | Specify exchange data source.                                                                                                           |
-| worksheet2     | String | Query                      | Specify the worksheet that is the target of the exchange data area.                                                                     |
-| range2         | String | Query                      | Specify exchange data target.                                                                                                           |
-| outPath        | String | Query                      | (Optional) The folder path where the workbook is stored. The default is null.                                                           |
-| outStorageName | String | Query                      | Output file Storage Name.                                                                                                               |
-| region         | String | Query                      | Spreadsheet region/language setting (e.g., `en-US`, `fr-FR`). Influences number formatting, date parsing, and locale‑specific behavior. |
-| password       | String | Query                      | The password for opening spreadsheet file.                                                                                              |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| Spreadsheet | formdata | File | Upload spreadsheet file. |
+| worksheet1 | query | String | Specify the worksheet that is the source of the exchange data area. |
+| range1 | query | String | Specify exchange data source. |
+| worksheet2 | query | String | Specify the worksheet that is the target of the exchange data area. |
+| range2 | query | String | Specify exchange data target. |
+| outPath | query | String | (Optional) The folder path where the workbook is stored. The default is null. |
+| outStorageName | query | String | Output file Storage Name. |
+| region | query | String | Spreadsheet region/language setting (e.g., `en-US`, `fr-FR`). Influences number formatting, date parsing, and locale‑specific behavior. |
+| password | query | String | The password for opening spreadsheet file. |
 ### Response
 
 ```json
@@ -72,12 +71,7 @@ Content-Type: application/octet-stream
 Content-Disposition: attachment; filename="result"
 ```
 
-The API returns the modified Excel file as a binary stream.
-
-- If `outPath` is specified, the file is saved to cloud storage _and_ returned in the response.
-- If omitted, only the file stream is returned.
-
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning           | Description                                                   |
 | ---- | ----------------- | ------------------------------------------------------------- |
@@ -87,6 +81,11 @@ The API returns the modified Excel file as a binary stream.
 | 404  | Not Found         | Source file not accessible.                                   |
 | 413  | Payload Too Large | The uploaded file exceeds the allowed size limit.             |
 | 500  | Server Error      | The spreadsheet has encountered an anomaly in obtaining data. |
+
+The API returns the modified Excel file as a binary stream.
+
+- If `outPath` is specified, the file is saved to cloud storage _and_ returned in the response.
+- If omitted, only the file stream is returned.
 
 ### Notes on Parameters
 
@@ -112,7 +111,10 @@ curl -X PUT "https://api.aspose.cloud/v4.0/cells/swap/range?worksheet1=Sheet1&ra
 | **ETL Data Staging**              | Exchange raw data ranges with cleaned/transformed ranges in a staging sheet. |
 | **Error Correction**              | Fix misaligned data imports by swapping misplaced ranges in bulk.            |
 
-## SDK Integration
+## How to Use the Swap Range API with SDKs?
+
+### Swap Range API Specification
+
 
 Aspose.Cells Cloud provides SDKs for major languages. The following examples swap `A1:D10` and `F1:I10` on `Sheet1`:
 
@@ -142,3 +144,8 @@ Aspose.Cells Cloud provides SDKs for major languages. The following examples swa
 {{<gist "aspose-cells-cloud-gists" "2b824d4e13644368d12682856aa49185" "Example40_SwapRange.go">}}
 {{</tab>}}
 {{< /tabs >}}
+
+
+### Use Aspose.Cells Cloud SDKs
+
+Using the SDK is the fastest way to develop, as it abstracts away the low‑level details, allowing you to use the API with short code.

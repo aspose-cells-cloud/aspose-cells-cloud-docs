@@ -22,25 +22,33 @@ POST https://api.aspose.cloud/v3.0/cells/{name}/SaveAs
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
-### **Path Parameter**
+### Request Parameters
 
-| Parameter Name | Type | Path/Query String/HTTPBody | Description |
+| Parameter Name | In | Type | Description |
 |---|---|---|---|
-| name | String | Path | The workbook name. |
-| newfilename | String | Query | newfilename to save the result.The `newfilename` should encompass both the filename and extension. |
-| saveOptions | class:saveoptions | HTTPBody | - |
-| isAutoFitRows | Boolean | Query | Indicates if Autofit rows in workbook. |
-| isAutoFitColumns | Boolean | Query | Indicates if Autofit columns in workbook. |
-| folder | String | Query | The folder where the file is situated. |
-| storageName | String | Query | The storage name where the file is situated. |
-| outStorageName | String | Query | The storage name where the output file is situated. |
-| checkExcelRestriction | Boolean | Query | Whether check restriction of excel file when user modify cells related objects. |
-| region | String | Query | The regional settings for workbook. |
-| pageWideFitOnPerSheet | Boolean | Query | The page wide fit on worksheet. |
-| pageTallFitOnPerSheet | Boolean | Query | The page tall fit on worksheet. |
-| onePagePerSheet | Boolean | Query | - |
-| FontsLocation | String | Query | Use Custom fonts. |
+| name | path | String | The workbook name. |
+| newfilename | query | String | newfilename to save the result.The `newfilename` should encompass both the filename and extension. |
+| saveOptions | httpbody | Class | - |
+| isAutoFitRows | query | Boolean | Indicates if Autofit rows in workbook. |
+| isAutoFitColumns | query | Boolean | Indicates if Autofit columns in workbook. |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
+| outStorageName | query | String | The storage name where the output file is situated. |
+| checkExcelRestriction | query | Boolean | Whether check restriction of excel file when user modify cells related objects. |
+| region | query | String | The regional settings for workbook. |
+| pageWideFitOnPerSheet | query | Boolean | The page wide fit on worksheet. |
+| pageTallFitOnPerSheet | query | Boolean | The page tall fit on worksheet. |
+| onePagePerSheet | query | Boolean | - |
+| FontsLocation | query | String | Use Custom fonts. |
+| sheetName | query | string | Name of the worksheet to convert. |
+| pageIndex | query | string | Index of the page to convert within the specified worksheet (requires `sheetName`). |
 
+**Sample request body (JSON part of multipart request)**
+{
+"SaveOptions": {
+"SaveFormat": "pdf",
+"CompressionLevel": 9
+}
 ### Response
 
 ```json
@@ -62,7 +70,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning | Description |
 |---|---|---|
@@ -74,41 +82,6 @@ Content-Type: application/json
 | 500 | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
 The API returns a `SaveResponse` object.
-
-### **Query Parameter**
-
-| Parameter Name        | Type   | Description                                                                              |
-| --------------------- | ------ | ---------------------------------------------------------------------------------------- |
-| newfilename           | string | New file name for the saved document.                                                    |
-| isAutoFitRows         | string | If true, automatically fits all rows in the workbook. Default is `false`.                |
-| isAutoFitColumns      | string | If true, automatically fits column widths in the workbook. Default is `false`.           |
-| folder                | string | Folder containing the original workbook.                                                 |
-| storageName           | string | Name of the storage where the source file is located.                                    |
-| outStorageName        | string | Name of the storage where the output file will be saved.                                 |
-| checkExcelRestriction | bool   | Specifies whether to enforce Excel restrictions when modifying cells or related objects. |
-| region                | string | Regional settings applied to the workbook.                                               |
-| pageWideFitOnPerSheet | bool   | Fit the page width to each worksheet when converting.                                    |
-| pageTallFitOnPerSheet | bool   | Fit the page height to each worksheet when converting.                                   |
-| sheetName             | string | Name of the worksheet to convert.                                                        |
-| pageIndex             | string | Index of the page to convert within the specified worksheet (requires `sheetName`).      |
-| onePagePerSheet       | bool   | When converting to PDF, generate one page per worksheet.                                 |
-
-### **Request Body Parameter**
-
-| Parameter Name | Type   | Description                                                        |
-| -------------- | ------ | ------------------------------------------------------------------ |
-| SaveOptions    | Object | Save options supplied in the second part of the multipart request. |
-
-**Sample request body (JSON part of multipart request)**
-
-```json
-{
-  "SaveOptions": {
-    "SaveFormat": "pdf",
-    "CompressionLevel": 9
-  }
-}
-```
 
 ## How to Use the Post Workbook Save as API with SDKs?
 

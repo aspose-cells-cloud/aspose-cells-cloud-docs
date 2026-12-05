@@ -15,7 +15,6 @@ description: "Learn how to create an empty Excel workbook using Aspose.Cells Clo
 weight: 100
 ArticleTitle: "Create an Empty Excel Workbook using Aspose.Cells Cloud API"
 ---
-
 The **PutWorkbookCreate** API (`PUT https://api.aspose.cloud/v3.0/cells/{name}`) creates a new Excel workbook in Aspose.Cells Cloud, supporting multiple methods such as generating a blank workbook, using a template file via the `templateFile` query parameter, or populating from smart marker data. This RESTful operation accepts the new document name as a required path parameter and optional parameters like `folder` and `storageName` to specify cloud storage locations, enabling flexible, programmatic workbook creation across supported SDKs for .NET, Java, Python, and other languages.
 
 ## The Put Workbook Create Web API
@@ -28,18 +27,18 @@ PUT https://api.aspose.cloud/v3.0/cells/{name}
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
-### Query Parameters
+### Request Parameters
 
-| Parameter Name        | Type    | Path/Query String/HTTPBody | Description                                                                                   |
-| --------------------- | ------- | -------------------------- | --------------------------------------------------------------------------------------------- |
-| name                  | String  | Path                       | The new document name.                                                                        |
-| templateFile          | String  | Query                      | The template file, if the data not provided default workbook is created.                      |
-| dataFile              | String  | Query                      | Smart marker data file, if the data not provided the request content is checked for the data. |
-| isWriteOver           | Boolean | Query                      | Specifies whether to write over targer file.                                                  |
-| folder                | String  | Query                      | The folder where the file is situated.                                                        |
-| storageName           | String  | Query                      | The storage name where the file is situated.                                                  |
-| checkExcelRestriction | Boolean | Query                      | -                                                                                             |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The new document name. |
+| templateFile | query | String | The template file, if the data not provided default workbook is created. |
+| dataFile | query | String | Smart marker data file, if the data not provided the request content is checked for the data. |
+| isWriteOver | query | Boolean | Specifies whether to write over targer file. |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
+| checkExcelRestriction | query | Boolean | - |
+| data | body | file | Binary content of the workbook file to create. |
 ### Response
 
 ```json
@@ -61,7 +60,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |
@@ -70,12 +69,6 @@ Content-Type: application/json
 | 401  | Unauthorized          | Authentication failed, or the JWT token is missing or expired.           |
 | 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
 | 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
-
-### Request Body Parameter
-
-| Parameter Name | Type | Description                                    |
-| -------------- | ---- | ---------------------------------------------- |
-| data           | file | Binary content of the workbook file to create. |
 
 ## How to Use the Put Workbook Create API with SDKs?
 

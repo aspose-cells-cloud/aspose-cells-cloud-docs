@@ -8,7 +8,6 @@ keywords: "Aspose.Cells Cloud, calculate cell formula, Excel API, REST API, form
 ArticleTitle: "Calculate Cell Formula – Aspose.Cells Cloud API Documentation"
 linkTitle: "Calculate Cell Formula"
 ---
-
 The **PostCellCalculate** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/{cellName}/calculate`) enables Aspose.Cells Cloud to compute the formula value of a specific cell within a worksheet, supporting complex formulas, dependent cell resolution, and customizable calculation settings such as error handling, precision, and threading for reliable enterprise-grade results.
 
 ## The Post Cell Calculate Web API
@@ -21,29 +20,16 @@ POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/{ce
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer" target="_blank">JWT token-based authentication</a>.
 
-### Path Parameters
+### Request Parameters
 
-| Parameter Name | Type                     | Path/Query String/HTTPBody | Description                                  |
-| -------------- | ------------------------ | -------------------------- | -------------------------------------------- |
-| name           | String                   | Path                       | The file name.                               |
-| sheetName      | String                   | Path                       | The worksheet name.                          |
-| cellName       | String                   | Path                       | The cell name.                               |
-| options        | class:calculationoptions | HTTPBody                   | Calculation Options                          |
-| folder         | String                   | Query                      | The folder where the file is situated.       |
-| storageName    | String                   | Query                      | The storage name where the file is situated. |
-
-### Request Body: `CalculationOptions`
-
-| Field           | Type    | Required | Default | Description                                                             |
-| --------------- | ------- | -------- | ------- | ----------------------------------------------------------------------- |
-| `CalcStackSize` | string  | No       | `"1"`   | Maximum stack size for recursive calculation.                           |
-| `IgnoreError`   | boolean | No       | `false` | If `true`, suppresses calculation errors and returns `#N/A`.            |
-| `Recursive`     | boolean | No       | `false` | If `true`, calculates all dependent cells recursively.                  |
-| `Precision`     | string  | No       | `"15"`  | Number of decimal places for numeric results (0–15).                    |
-| `UseThreading`  | boolean | No       | `false` | If `true`, enables multi-threaded calculation for improved performance. |
-
-> **Note**: Omit `options` or set to `{}` to use default settings.
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| sheetName | path | String | The worksheet name. |
+| cellName | path | String | The cell name. |
+| options | httpbody | Class | Calculation Options |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -65,7 +51,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |
@@ -75,6 +61,18 @@ Content-Type: application/json
 | 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
 | 413  | Payload Too Large     | The uploaded file exceeds the allowed size limit.                        |
 | 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
+
+### Request Body: `CalculationOptions`
+
+| Field           | Type    | Required | Default | Description                                                             |
+| --------------- | ------- | -------- | ------- | ----------------------------------------------------------------------- |
+| `CalcStackSize` | string  | No       | `"1"`   | Maximum stack size for recursive calculation.                           |
+| `IgnoreError`   | boolean | No       | `false` | If `true`, suppresses calculation errors and returns `#N/A`.            |
+| `Recursive`     | boolean | No       | `false` | If `true`, calculates all dependent cells recursively.                  |
+| `Precision`     | string  | No       | `"15"`  | Number of decimal places for numeric results (0–15).                    |
+| `UseThreading`  | boolean | No       | `false` | If `true`, enables multi-threaded calculation for improved performance. |
+
+> **Note**: Omit `options` or set to `{}` to use default settings.
 
 ## Calculation Options Reference
 

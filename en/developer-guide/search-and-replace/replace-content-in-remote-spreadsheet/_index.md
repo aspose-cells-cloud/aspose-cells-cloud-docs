@@ -8,7 +8,6 @@ description: "Replace text in remote Excel ranges via Aspose.Cells Cloud REST AP
 weight: 100
 ArticleTitle: "Aspose.Cells Cloud API: Bulk Replace Text in Remote Excel Ranges"
 ---
-
 Perform bulk text replacement across remote Excel files stored in cloud storage such as AWS S3 or Azure Blob. Use this REST API endpoint to efficiently locate and update text across an entire workbook or specific ranges—without downloading or manually editing files.
 
 ## The Replace Content in Remote Spreadsheet Web API
@@ -23,19 +22,63 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ---
 
-## Request Parameters
+### Request Parameters
 
-| Parameter     | Type   | Location | Description                                                                                                                          |
-| ------------- | ------ | -------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| `name`        | String | Path     | The name of the workbook file stored in cloud storage (e.g., `"report.xlsx"`).                                                       |
-| `searchText`  | String | Query    | The text string to locate. Search is case-sensitive unless modified by locale settings.                                              |
-| `replaceText` | String | Query    | The replacement text.                                                                                                                |
-| `folder`      | String | Query    | Cloud storage folder path containing the workbook (e.g., `"/documents/quarterly/"`).                                                 |
-| `storageName` | String | Query    | _(Optional)_ Custom cloud storage name (e.g., `"MyS3Bucket"`). Omit to use the default storage.                                      |
-| `region`      | String | Query    | _(Optional)_ Locale identifier (e.g., `"en-US"`, `"fr-FR"`). Affects number/date formatting and language-specific matching behavior. |
-| `password`    | String | Query    | _(Optional)_ Password to open a protected workbook.                                                                                  |
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The name of the workbook file to be replace. |
+| searchText | query | String | Specify the search content. |
+| replaceText | query | String | Specify the replace content. |
+| folder | query | String | The folder path where the workbook is stored. |
+| storageName | query | String | (Optional) The name of the storage if using custom cloud storage. Use default storage if omitted. |
+| region | query | String | Spreadsheet region/language setting (e.g., `en-US`, `fr-FR`). Influences number formatting, date parsing, and locale‑specific behavior. |
+| password | query | String | The password for opening spreadsheet file. |
 
 ---
+### Response
+
+```json
+[
+  {
+    "Name": "CellsCloudResponse",
+    "DataType": {
+      "Identifier": "Class",
+      "Reference": "CellsCloudResponse"
+    }
+  }
+]
+```
+
+**Sample response headers**
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+```
+
+### Response
+
+```json
+[
+  {
+    "Name": "CellsCloudResponse",
+    "DataType": {
+      "Identifier": "Class",
+      "Reference": "CellsCloudResponse"
+    }
+  }
+]
+```
+
+### Error Responses
+
+| Code | Meaning | Description |
+|---|---|---|
+| 200 | OK | The request completed successfully. |
+| 400 | Bad Request | Invalid url. |
+| 401 | Unauthorized | Authentication has failed, or no credentials were provided. |
+| 404 | Not Found | Source file not accessible. |
+| 500 | Server Error | The spreadsheet has encountered an anomaly in obtaining data. |
 
 ## Example Request
 
@@ -68,7 +111,7 @@ A successful response returns the `CellsCloudResponse` object with operation sta
 | `ReplacedCount`  | Integer | Total number of text replacements performed.           |
 | `ReplacedRanges` | Array   | Array of cell coordinates where replacements occurred. |
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning           | Description                                                   |
 | ---- | ----------------- | ------------------------------------------------------------- |
@@ -139,3 +182,14 @@ const response = await cellsApi.cellsReplaceContent("report.xlsx", "Q1", "Q2", {
 
 console.log(`Replaced ${response.body.replacedCount} occurrences.`);
 ```
+
+## How to Use the Replace Content in Remote Spreadsheet API with SDKs?
+
+### Replace Content in Remote Spreadsheet API Specification
+
+The <a href="https://reference.aspose.cloud/cells/?urls.primaryName=API+v4#/Search/ReplaceContentInRemoteSpreadsheet" rel="noopener noreferrer">Replace Content in Remote Spreadsheet API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
+
+### Use Aspose.Cells Cloud SDKs
+
+Using the SDK is the fastest way to develop, as it abstracts away the low‑level details, allowing you to use the API with short code.  
+Please check out the <a href="https://github.com/aspose-cells-cloud" rel="noopener noreferrer">GitHub repository</a> for a complete list of Aspose.Cells Cloud SDKs.

@@ -12,7 +12,6 @@ description: "Convert Excel files to PDF, CSV, HTML, images via Aspose.Cells Clo
 weight: 100
 ArticleTitle: "Aspose.Cells Cloud – Convert Excel Workbook to PDF, CSV, HTML, and More (GET /cells/{name})"
 ---
-
 The **GetWorkbook** API (`GET https://api.aspose.cloud/v3.0/cells/{name}`) retrieves an Excel workbook from Aspose.Cells Cloud in various output formats, supporting conversions to PDF, CSV, HTML, XLSX, PNG, JPG, and over 20 other formats via the optional `format` query parameter.
 
 ## The Get Workbook Web API
@@ -25,27 +24,26 @@ GET https://api.aspose.cloud/v3.0/cells/{name}
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
-### **Query Parameters**
+### Request Parameters
 
-| Parameter Name        | Type    | Path/Query String/HTTPBody | Description                                                                                                                                                                                  |
-| --------------------- | ------- | -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| name                  | String  | Path                       | The file name.                                                                                                                                                                               |
-| format                | String  | Query                      | The conversion format(CSV/XLS/HTML/MHTML/ODS/PDF/XML/TXT/TIFF/XLSB/XLSM/XLSX/XLTM/XLTX/XPS/PNG/JPG/JPEG/GIF/EMF/BMP/MD[Markdown]/Numbers).                                                   |
-| password              | String  | Query                      | The password needed to open an Excel file.                                                                                                                                                   |
-| isAutoFit             | Boolean | Query                      | Specifies whether set workbook rows to be autofit.                                                                                                                                           |
-| onlySaveTable         | Boolean | Query                      | Specifies whether only save table data.Only use pdf to excel.                                                                                                                                |
-| folder                | String  | Query                      | The folder where the file is situated.                                                                                                                                                       |
-| outPath               | String  | Query                      | Path to save the result. If it's a single file, the `outPath` should encompass both the filename and extension. In the case of multiple files, the `outPath` should only include the folder. |
-| storageName           | String  | Query                      | The storage name where the file is situated.                                                                                                                                                 |
-| outStorageName        | String  | Query                      | The storage name where the output file is situated.                                                                                                                                          |
-| checkExcelRestriction | Boolean | Query                      | Whether check restriction of excel file when user modify cells related objects.                                                                                                              |
-| region                | String  | Query                      | The regional settings for workbook.                                                                                                                                                          |
-| pageWideFitOnPerSheet | Boolean | Query                      | The page wide fit on worksheet.                                                                                                                                                              |
-| pageTallFitOnPerSheet | Boolean | Query                      | The page tall fit on worksheet.                                                                                                                                                              |
-| onePagePerSheet       | Boolean | Query                      | When converting to PDF format, one page per sheet.                                                                                                                                           |
-| onlyAutofitTable      | Boolean | Query                      | -                                                                                                                                                                                            |
-| FontsLocation         | String  | Query                      | Use Custom fonts.                                                                                                                                                                            |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| format | query | String | The conversion format(CSV/XLS/HTML/MHTML/ODS/PDF/XML/TXT/TIFF/XLSB/XLSM/XLSX/XLTM/XLTX/XPS/PNG/JPG/JPEG/GIF/EMF/BMP/MD[Markdown]/Numbers). |
+| password | query | String | The password needed to open an Excel file. |
+| isAutoFit | query | Boolean | Specifies whether set workbook rows to be autofit. |
+| onlySaveTable | query | Boolean | Specifies whether only save table data.Only use pdf to excel. |
+| folder | query | String | The folder where the file is situated. |
+| outPath | query | String | Path to save the result. If it's a single file, the `outPath` should encompass both the filename and extension. In the case of multiple files, the `outPath` should only include the folder. |
+| storageName | query | String | The storage name where the file is situated. |
+| outStorageName | query | String | The storage name where the output file is situated. |
+| checkExcelRestriction | query | Boolean | Whether check restriction of excel file when user modify cells related objects. |
+| region | query | String | The regional settings for workbook. |
+| pageWideFitOnPerSheet | query | Boolean | The page wide fit on worksheet. |
+| pageTallFitOnPerSheet | query | Boolean | The page tall fit on worksheet. |
+| onePagePerSheet | query | Boolean | When converting to PDF format, one page per sheet. |
+| onlyAutofitTable | query | Boolean | - |
+| FontsLocation | query | String | Use Custom fonts. |
 ### Response
 
 ```json
@@ -70,7 +68,7 @@ Content-Length: 123456
 (binary PDF data)
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |

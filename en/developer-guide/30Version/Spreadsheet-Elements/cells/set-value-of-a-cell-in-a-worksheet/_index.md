@@ -5,7 +5,6 @@ description: "Aspose.Cells Cloud REST API v3.0: Set Excel cell values via POST /
 url: /set-value-of-a-cell-in-a-worksheet/
 type: docs
 ---
-
 The **PostWorksheetCellSetValue** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/{cellName}`) enables developers to programmatically set a cell's value, formula, or type in an Excel worksheet using Aspose.Cells Cloud, supporting strings, numbers, and formulas via simple path and query parameters.
 
 > 📝 **Note**: This documentation covers Aspose.Cells Cloud API v3.0. For the latest features, see the [v4.0 Preview](/cells/new-features/). Always verify SDK version compatibility before integration.
@@ -24,19 +23,20 @@ All requests require a valid [JWT token](https://docs.aspose.cloud/total/getting
 Authorization: Bearer <your-jwt-token>
 ```
 
-### Path Parameters
+### Request Parameters
 
-| Parameter Name | Type   | Path/Query String/HTTPBody | Description                                  |
-| -------------- | ------ | -------------------------- | -------------------------------------------- |
-| name           | String | Path                       | The file name.                               |
-| sheetName      | String | Path                       | The worksheet name.                          |
-| cellName       | String | Path                       | The cell name.                               |
-| value          | String | Query                      | The cell value.                              |
-| type           | String | Query                      | The value type.                              |
-| formula        | String | Query                      | Formula for cell                             |
-| folder         | String | Query                      | The folder where the file is situated.       |
-| storageName    | String | Query                      | The storage name where the file is situated. |
+| Parameter Name | In | Type | Required | Description |
+|---|---|---|---|---|
+| name | path | String |  | The file name. |
+| sheetName | path | String |  | The worksheet name. |
+| cellName | path | String |  | The cell name. |
+| value | query | String |  | The cell value. |
+| type | query | String |  | The value type. |
+| formula | query | String |  | Formula for cell |
+| folder | query | String |  | The folder where the file is situated. |
+| storageName | query | String |  | The storage name where the file is situated. |
 
+> ⚠️ **Security Note**: Replace `<jwt token>` with your actual JWT token (see [Authentication](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/)). Never commit tokens to source control, logs, or public repositories.
 ### Response
 
 ```json
@@ -58,7 +58,21 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Response
+
+```json
+[
+  {
+    "Name": "CellResponse",
+    "DataType": {
+      "Identifier": "Class",
+      "Reference": "CellResponse"
+    }
+  }
+]
+```
+
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |
@@ -67,18 +81,6 @@ Content-Type: application/json
 | 401  | Unauthorized          | Authentication failed, or the JWT token is missing or expired.           |
 | 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
 | 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
-
-### Query Parameters
-
-| Parameter     | Type   | Required | Description                                                                                                  |
-| ------------- | ------ | -------- | ------------------------------------------------------------------------------------------------------------ |
-| `value`       | string | No       | The value to assign to the cell.                                                                             |
-| `type`        | string | No       | Data type of `value`: `int`, `string`, `float`, `bool`, `date`, `duration`. Defaults to `string` if omitted. |
-| `formula`     | string | No       | A formula to assign (e.g., `=SUM(A2:A15)`). Overrides `value` if both provided.                              |
-| `folder`      | string | No       | Folder path containing the file (e.g., `/docs/`).                                                            |
-| `storageName` | string | No       | Custom storage name (e.g., `First Storage`).                                                                 |
-
-> ⚠️ **Security Note**: Replace `<jwt token>` with your actual JWT token (see [Authentication](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/)). Never commit tokens to source control, logs, or public repositories.
 
 ## Request Example (cURL)
 

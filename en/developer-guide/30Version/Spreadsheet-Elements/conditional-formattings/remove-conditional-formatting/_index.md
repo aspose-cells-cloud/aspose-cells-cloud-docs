@@ -10,7 +10,6 @@ weight: 60
 linkTitle: "Delete Conditional Formatting"
 ArticleTitle: "Delete Conditional Formatting in Excel via Aspose.Cells Cloud REST API"
 ---
-
 The **DeleteWorksheetConditionalFormatting** API (`DELETE https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/conditionalFormattings/{index}`) removes a specific conditional formatting rule from a worksheet in an Excel workbook stored in Aspose.Cells Cloud storage, using the zero-based index of the rule; this operation supports automation workflows by enabling developers to programmatically delete formatting rules—such as those highlighting values above a threshold—without manually editing the workbook.
 
 ## Background
@@ -27,16 +26,15 @@ DELETE https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/conditi
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer" target="_blank">JWT token-based authentication</a>.
 
-### Path Parameters
+### Request Parameters
 
-| Parameter Name | Type    | Path/Query String/HTTPBody | Description                                                     |
-| -------------- | ------- | -------------------------- | --------------------------------------------------------------- |
-| name           | String  | Path                       | The file name.                                                  |
-| sheetName      | String  | Path                       | The worksheet name.                                             |
-| index          | Integer | Path                       | Gets the Conditional Formatting element at the specified index. |
-| folder         | String  | Query                      | The folder where the file is situated.                          |
-| storageName    | String  | Query                      | The storage name where the file is situated.                    |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| sheetName | path | String | The worksheet name. |
+| index | path | Integer | Gets the Conditional Formatting element at the specified index. |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -58,7 +56,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |

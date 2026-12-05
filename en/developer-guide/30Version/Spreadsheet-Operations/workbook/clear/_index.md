@@ -19,7 +19,6 @@ weight: 39
 type: docs
 ArticleTitle: "Clear Excel Objects with Aspose.Cells Cloud REST API"
 ---
-
 The **PostClearObjects** API (`POST https://api.aspose.cloud/v3.0/cells/clearobjects`) enables developers to clear specific internal elements—such as charts, comments, shapes, pivot tables, hyperlinks, or validation rules—from Excel workbooks via Aspose.Cells Cloud, returning a cleaned workbook in a requested output format like XLSX, PDF, or CSV, with optional scope control via sheet name and support for password-protected files.
 
 ## The Post Clear Objects Web API
@@ -34,19 +33,18 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name        | Type    | Path/Query String/HTTPBody | Description                                                                                                                                      |
-| --------------------- | ------- | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| File                  | File    | FormData                   | File to upload                                                                                                                                   |
-| objecttype            | String  | Query                      | chart/comment/picture/shape/listobject/hyperlink/oleobject/pivottable/validation/Background                                                      |
-| sheetname             | String  | Query                      | The worksheet name, specify the scope of the deletion.                                                                                           |
-| outFormat             | String  | Query                      | The output data file format.(CSV/XLS/HTML/MHTML/ODS/PDF/XML/TXT/TIFF/XLSB/XLSM/XLSX/XLTM/XLTX/XPS/PNG/JPG/JPEG/GIF/EMF/BMP/MD[Markdown]/Numbers) |
-| password              | String  | Query                      | The password needed to open an Excel file.                                                                                                       |
-| checkExcelRestriction | Boolean | Query                      | Whether check restriction of excel file when user modify cells related objects.                                                                  |
-| region                | String  | Query                      | The regional settings for workbook.                                                                                                              |
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| File | formdata | File | File to upload |
+| objecttype | query | String | chart/comment/picture/shape/listobject/hyperlink/oleobject/pivottable/validation/Background |
+| sheetname | query | String | The worksheet name, specify the scope of the deletion. |
+| outFormat | query | String | The output data file format.(CSV/XLS/HTML/MHTML/ODS/PDF/XML/TXT/TIFF/XLSB/XLSM/XLSX/XLTM/XLTX/XPS/PNG/JPG/JPEG/GIF/EMF/BMP/MD[Markdown]/Numbers) |
+| password | query | String | The password needed to open an Excel file. |
+| checkExcelRestriction | query | Boolean | Whether check restriction of excel file when user modify cells related objects. |
+| region | query | String | The regional settings for workbook. |
 
 > **Note**: While `File` and `objecttype` are both marked as required in the API spec, `objecttype` may be optional if you intend to clear _all_ supported objects (behavior depends on backend defaults). For clarity and predictability, always specify `objecttype`.
-
-### Example Response
+### Response
 
 ```json
 [
@@ -67,7 +65,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |

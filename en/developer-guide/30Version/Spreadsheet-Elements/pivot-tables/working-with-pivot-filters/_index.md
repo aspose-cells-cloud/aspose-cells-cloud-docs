@@ -10,7 +10,6 @@ description: "Add pivot table filters to Excel workbooks via Aspose.Cells Cloud 
 weight: 50
 ArticleTitle: "Working with Pivot Filters – Aspose.Cells Cloud Documentation"
 ---
-
 The **PutWorksheetPivotTableFilter** API (`PUT https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/pivottables/{pivotTableIndex}/PivotFilters`) adds a pivot filter to the specified PivotTable in a worksheet using Aspose.Cells Cloud, enabling developers to programmatically apply filtering criteria to pivot table data without manual intervention.
 
 ## The Put Worksheet Pivot Table Filter Web API
@@ -25,38 +24,32 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name  | Type              | Path/Query String/HTTPBody | Description                                            |
-| --------------- | ----------------- | -------------------------- | ------------------------------------------------------ |
-| name            | String            | Path                       | The file name.                                         |
-| sheetName       | String            | Path                       | The worksheet name.                                    |
-| pivotTableIndex | Integer           | Path                       | Gets the PivotTable report by index.                   |
-| filter          | class:pivotfilter | HTTPBody                   | PivotFilter Pivot filter description.                  |
-| needReCalculate | Boolean           | Query                      | Whether the specific PivotTable calculate(true/false). |
-| folder          | String            | Query                      | The folder where the file is situated.                 |
-| storageName     | String            | Query                      | The storage name where the file is situated.           |
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| sheetName | path | String | The worksheet name. |
+| pivotTableIndex | path | Integer | Gets the PivotTable report by index. |
+| filter | httpbody | Class | PivotFilter Pivot filter description. |
+| needReCalculate | query | Boolean | Whether the specific PivotTable calculate(true/false). |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
+| AutoFilter |  | object | Settings for an AutoFilter; can be omitted if not used. |
+| EvaluationOrder |  | integer | Order in which the filter is evaluated. |
+| FieldIndex |  | integer | Zero‑based index of the field to which the filter applies. |
+| FilterType |  | string | Type of filter (e.g., `Value`, `Count`, `Label`). |
+| MeasureFldIndex |  | integer | Index of the measure field, if applicable. |
+| MemberPropertyFieldIndex |  | integer | Index of the member property field, if applicable. |
+| Value1 |  | string | First value used by the filter (e.g., lower bound for a range). |
+| Value2 |  | string | Second value used by the filter (e.g., upper bound for a range). |
+| CustomFilters |  | array | Collection of custom filter objects (each with `FilterOperatorType`, `Value1`, `Value2`). |
+| DynamicFilter |  | object | Settings for a dynamic filter (e.g., Top10, Bottom10). |
+| IconFilter |  | object | Settings for an icon‑based filter. |
+| Top10Filter |  | object | Settings for a Top10/Bottom10 filter. |
+| ColorFilter |  | object | Settings for a color‑based filter. |
+| Visibledropdown |  | boolean | Indicates whether the filter dropdown is visible. |
 
 **filter schema**
-
-| Property                     | Type    | Description                                                                               |
-| ---------------------------- | ------- | ----------------------------------------------------------------------------------------- |
-| **AutoFilter**               | object  | Settings for an AutoFilter; can be omitted if not used.                                   |
-| **EvaluationOrder**          | integer | Order in which the filter is evaluated.                                                   |
-| **FieldIndex**               | integer | Zero‑based index of the field to which the filter applies.                                |
-| **FilterType**               | string  | Type of filter (e.g., `Value`, `Count`, `Label`).                                         |
-| **MeasureFldIndex**          | integer | Index of the measure field, if applicable.                                                |
-| **MemberPropertyFieldIndex** | integer | Index of the member property field, if applicable.                                        |
-| **Name**                     | string  | Optional name for the filter.                                                             |
-| **Value1**                   | string  | First value used by the filter (e.g., lower bound for a range).                           |
-| **Value2**                   | string  | Second value used by the filter (e.g., upper bound for a range).                          |
-| **CustomFilters**            | array   | Collection of custom filter objects (each with `FilterOperatorType`, `Value1`, `Value2`). |
-| **DynamicFilter**            | object  | Settings for a dynamic filter (e.g., Top10, Bottom10).                                    |
-| **IconFilter**               | object  | Settings for an icon‑based filter.                                                        |
-| **Top10Filter**              | object  | Settings for a Top10/Bottom10 filter.                                                     |
-| **ColorFilter**              | object  | Settings for a color‑based filter.                                                        |
-| **Visibledropdown**          | boolean | Indicates whether the filter dropdown is visible.                                         |
-
 > **Note:** All parameters listed above are required unless explicitly marked as optional in the API reference.
-
 ### Response codes
 
 ```json
@@ -78,7 +71,21 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Response
+
+```json
+[
+  {
+    "Name": "CellsCloudResponse",
+    "DataType": {
+      "Identifier": "Class",
+      "Reference": "CellsCloudResponse"
+    }
+  }
+]
+```
+
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |
@@ -179,7 +186,7 @@ Please check out the <a href="https://github.com/aspose-cells-cloud" rel="noopen
 
 The following code examples demonstrate how to make calls to Aspose.Cells web services using various SDKs:
 
-{{<tabs tabTotal="8" tabID="4" tabName1="C#" tabName2="Java" tabName3="PHP" tabName4="Ruby" tabName5="Node.js" tabName6="Python" tabName7="Perl" tabName8="Go" >}}
+{{<tabs tabTotal="8" tabID="1" tabName1="C#" tabName2="Java" tabName3="PHP" tabName4="Ruby" tabName5="Node.js" tabName6="Python" tabName7="Perl" tabName8="Go" >}}
 {{<tab tabNum="1" >}}
 {{<gist "aspose-cells-cloud-gists" "8a5b324fdf3e574dbd747c1a1e24b05d" "ExamplePutWorksheetPivotTableFilter.cs" >}}
 {{</tab>}}

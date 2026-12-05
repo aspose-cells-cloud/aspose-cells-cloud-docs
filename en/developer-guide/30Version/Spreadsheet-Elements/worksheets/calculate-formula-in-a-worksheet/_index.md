@@ -10,7 +10,6 @@ description: "Calculate formulas in an Excel worksheet using Aspose.Cells Cloud 
 weight: 100
 ArticleTitle: "Calculate a formula on an Excel worksheet – Aspose.Cells Cloud Documentation"
 ---
-
 The **GetWorksheetCalculateFormula** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/formulaResult`) enables developers to calculate and retrieve the evaluated result of a specified Excel formula within a worksheet using Aspose.Cells Cloud, supporting direct formula evaluation without requiring local Excel installation.
 
 ## The Get Worksheet Calculate Formula Web API
@@ -31,14 +30,13 @@ You can obtain a token by following the OAuth 2.0 flow described in the Aspose
 
 ### Request Parameters
 
-| Parameter Name | Type   | Path/Query String/HTTPBody | Description                                  |
-| -------------- | ------ | -------------------------- | -------------------------------------------- |
-| name           | String | Path                       | The file name.                               |
-| sheetName      | String | Path                       | The worksheet name.                          |
-| formula        | String | Query                      | The formula.                                 |
-| folder         | String | Query                      | The folder where the file is situated.       |
-| storageName    | String | Query                      | The storage name where the file is situated. |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| sheetName | path | String | The worksheet name. |
+| formula | query | String | The formula. |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -60,7 +58,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-### Possible response status codes
+### Error Responses
 
 | Code | Description                                                 |
 | ---- | ----------------------------------------------------------- |
@@ -115,7 +113,7 @@ Please check out the <a href="https://github.com/aspose-cells-cloud" rel="noopen
 
 The following code examples demonstrate how to make calls to Aspose.Cells web services using various SDKs:
 
-{{<tabs tabTotal="8" tabID="4" tabName1="C#" tabName2="Java" tabName3="PHP" tabName4="Ruby" tabName5="Node.js" tabName6="Python" tabName7="Perl" tabName8="Go" >}}
+{{<tabs tabTotal="8" tabID="1" tabName1="C#" tabName2="Java" tabName3="PHP" tabName4="Ruby" tabName5="Node.js" tabName6="Python" tabName7="Perl" tabName8="Go" >}}
 {{<tab tabNum="1" >}}
 {{<gist "aspose-cells-cloud-gists" "8a5b324fdf3e574dbd747c1a1e24b05d" "ExampleGetWorksheetCalculateFormula.cs" >}}
 {{</tab>}}

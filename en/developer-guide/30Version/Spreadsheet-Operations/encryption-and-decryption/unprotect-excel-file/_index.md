@@ -12,7 +12,6 @@ description: "Unprotect Excel workbooks via Aspose.Cells Cloud API using DeleteU
 weight: 60
 ArticleTitle: "Unprotect Excel Workbook – Aspose.Cells Cloud API"
 ---
-
 The **DeleteUnProtectWorkbook** API (`DELETE https://api.aspose.cloud/v3.0/cells/{name}/protection`) enables unprotection of Excel workbooks via Aspose.Cells Cloud by removing existing workbook protection using the required `password` parameter; it supports unprotecting files stored in cloud storage and accepts optional `folder` and `storageName` query parameters to locate the target workbook.
 
 ## The Delete Un Protect Workbook Web API
@@ -25,28 +24,16 @@ DELETE https://api.aspose.cloud/v3.0/cells/{name}/protection
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
-### Path Parameters
+### Request Parameters
 
-| Parameter Name | Type | Path/Query String/HTTPBody | Description |
+| Parameter Name | In | Type | Description |
 |---|---|---|---|
-| name | String | Path | The file name. |
-| password | String | Query | Protection settings, only password can be specified. |
-| folder | String | Query | The folder where the file is situated. |
-| storageName | String | Query | The storage name where the file is situated. |
-
-### Request Body Parameters
-
-| Parameter Name | Type                      | Description                                              |
-| -------------- | ------------------------- | -------------------------------------------------------- |
-| protection     | WorkbookProtectionRequest | Object that specifies the protection settings to remove. |
-
-#### WorkbookProtectionRequest
-
-| Parameter Name | Type   | Description                                                                                               |
-| -------------- | ------ | --------------------------------------------------------------------------------------------------------- |
-| ProtectionType | string | Type of protection to remove (`ALL`, `CONTENTS`, `NONE`, `OBJECTS`, `SCENARIOS`, `STRUCTURE`, `WINDOWS`). |
-| Password       | string | Password required to remove the protection (optional).                                                    |
-
+| name | path | String | The file name. |
+| password | query | String | Protection settings, only password can be specified. |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
+| protection | body | WorkbookProtectionRequest | Object that specifies the protection settings to remove. |
+| ProtectionType | body | string | Type of protection to remove (`ALL`, `CONTENTS`, `NONE`, `OBJECTS`, `SCENARIOS`, `STRUCTURE`, `WINDOWS`). |
 ### Response
 
 ```json
@@ -68,7 +55,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning | Description |
 |---|---|---|
@@ -76,9 +63,7 @@ Content-Type: application/json
 | 400 | Bad Request | The request is malformed or one or more parameters are invalid. |
 | 401 | Unauthorized | Authentication failed, or the JWT token is missing or expired. |
 | 404 | Not Found | The requested workbook, worksheet, or resource was not found. |
-| 413 | Payload Too Large | The uploaded file exceeds the allowed size limit. |
 | 500 | Internal Server Error | The server encountered an unexpected error while processing the request. |
-
 
 ## How to Use the Delete Un Protect Workbook API with SDKs?
 

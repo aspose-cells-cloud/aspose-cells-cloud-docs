@@ -9,7 +9,6 @@ keywords: Aspose.Cells Cloud, delete OLE objects, Excel API, REST API, worksheet
 weight: 60
 ArticleTitle: "Clear All OLE Objects from Excel Worksheet via Aspose.Cells Cloud REST API"
 ---
-
 The **DeleteWorksheetOleObjects** API (`DELETE https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/oleobjects`) removes all OLE (Object Linking and Embedding) objects from a specified worksheet in an Excel file while preserving the underlying cell data, a capability provided by Aspose.Cells Cloud to clean legacy spreadsheets or prepare workbooks for redistribution without manual intervention.
 
 > **Note:** The operation is _idempotent_ — calling it when no OLE objects exist returns a successful `200 OK`.
@@ -24,15 +23,14 @@ DELETE https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/oleobje
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer" target="_blank">JWT token-based authentication</a>.
 
-### Path parameters
+### Request Parameters
 
-| Parameter Name | Type   | Path/Query String/HTTPBody | Description                                  |
-| -------------- | ------ | -------------------------- | -------------------------------------------- |
-| name           | String | Path                       | The file name.                               |
-| sheetName      | String | Path                       | The worsheet name.                           |
-| folder         | String | Query                      | The folder where the file is situated.       |
-| storageName    | String | Query                      | The storage name where the file is situated. |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| sheetName | path | String | The worsheet name. |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -54,7 +52,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |

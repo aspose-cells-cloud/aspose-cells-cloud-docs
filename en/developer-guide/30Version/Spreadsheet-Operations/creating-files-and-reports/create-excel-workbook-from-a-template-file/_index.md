@@ -13,7 +13,6 @@ description: "Create Excel workbooks from template files using Aspose.Cells Clou
 weight: 30
 ArticleTitle: "Create Excel Workbook from Template with Aspose.Cells Cloud API"
 ---
-
 The **PutWorkbookCreate** API (`PUT https://api.aspose.cloud/v3.0/cells/{name}`) enables developers to generate a new Excel workbook using Aspose.Cells Cloud by specifying a template file and optionally a data file containing Smart Marker values; the operation supports creating workbooks from scratch or populating templates with dynamic data, all via a single REST endpoint.
 
 ## The Put Workbook Create Web API
@@ -26,18 +25,17 @@ PUT https://api.aspose.cloud/v3.0/cells/{name}
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer" target="_blank">JWT token-based authentication</a>.
 
-### Path Parameter
+### Request Parameters
 
-| Parameter Name        | Type    | Path/Query String/HTTPBody | Description                                                                                   |
-| --------------------- | ------- | -------------------------- | --------------------------------------------------------------------------------------------- |
-| name                  | String  | Path                       | The new document name.                                                                        |
-| templateFile          | String  | Query                      | The template file, if the data not provided default workbook is created.                      |
-| dataFile              | String  | Query                      | Smart marker data file, if the data not provided the request content is checked for the data. |
-| isWriteOver           | Boolean | Query                      | Specifies whether to write over targer file.                                                  |
-| folder                | String  | Query                      | The folder where the file is situated.                                                        |
-| storageName           | String  | Query                      | The storage name where the file is situated.                                                  |
-| checkExcelRestriction | Boolean | Query                      | -                                                                                             |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The new document name. |
+| templateFile | query | String | The template file, if the data not provided default workbook is created. |
+| dataFile | query | String | Smart marker data file, if the data not provided the request content is checked for the data. |
+| isWriteOver | query | Boolean | Specifies whether to write over targer file. |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
+| checkExcelRestriction | query | Boolean | - |
 ### Response
 
 ```json
@@ -59,7 +57,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |
@@ -70,7 +68,6 @@ Content-Type: application/json
 | 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
 A successful call returns a **`200 OK`** (or **`201 Created`** when a new file is generated) with a JSON payload that describes the created workbook.
-
 
 ### Response Data Types
 

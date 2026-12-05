@@ -10,7 +10,6 @@ weight: 30
 ArticleTitle: "Copy Rows in Excel with Aspose.Cells Cloud REST API v3.0"
 keywords: "Aspose.Cells Cloud, copy rows Excel, worksheet row copy, REST API copy rows, copy rows programmatically, Excel automation, copy entire rows, row copy API, Aspose.Cells Cloud SDK, copy rows between worksheets"
 ---
-
 The **PostCopyWorksheetRows** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/rows/copy`) enables copying data and formats from specific entire rows in a worksheet by specifying source and destination row indices along with the number of rows to copy. Aspose.Cells Cloud supports this operation to automate row duplication tasks programmatically, preserving cell values, styles, and formulas. Developers can integrate this capability using REST calls or SDKs for languages including .NET, Java, Python, and Node.js.
 
 ## The Post Copy Worksheet Rows Web API
@@ -23,19 +22,18 @@ POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/row
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer" target="_blank">JWT token-based authentication</a>.
 
-### Path Parameters
+### Request Parameters
 
-| Parameter Name      | Type    | Path/Query String/HTTPBody | Description                                  |
-| ------------------- | ------- | -------------------------- | -------------------------------------------- |
-| name                | String  | Path                       | The file name.                               |
-| sheetName           | String  | Path                       | The worksheet name.                          |
-| sourceRowIndex      | Integer | Query                      | Source row index                             |
-| destinationRowIndex | Integer | Query                      | Destination row index                        |
-| rowNumber           | Integer | Query                      | The copied row number                        |
-| worksheet           | String  | Query                      | The worksheet name.                          |
-| folder              | String  | Query                      | The folder where the file is situated.       |
-| storageName         | String  | Query                      | The storage name where the file is situated. |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| sheetName | path | String | The worksheet name. |
+| sourceRowIndex | query | Integer | Source row index |
+| destinationRowIndex | query | Integer | Destination row index |
+| rowNumber | query | Integer | The copied row number |
+| worksheet | query | String | The worksheet name. |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -57,7 +55,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |
@@ -67,7 +65,7 @@ Content-Type: application/json
 | 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
 | 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-## Successful Response
+### Successful Response
 
 | Code    | Description               |
 | ------- | ------------------------- |

@@ -9,10 +9,9 @@ type: docs
 weight: 100
 keywords: "Aspose, Aspose.Cells, spreadsheet conversion, Excel to PDF, Excel API, cloud file conversion"
 ---
-
 Convert a local spreadsheet or Excel file to another format using the Aspose.Cells Cloud API. This cloud-native operation accepts your local file via `multipart/form-data`, performs conversion entirely on the server, and returns the result directly—no intermediate storage required.
 
-## The Convert Spreadsheet API
+## The Convert Spreadsheet Web API
 
 ```http
 PUT https://api.aspose.cloud/v4.0/cells/convert/spreadsheet
@@ -24,17 +23,54 @@ The Aspose.Cells Cloud APIs are secure and require [JWT token-based authenticati
 
 ### Request Parameters
 
-| Parameter Name   | Type    | Location | Required | Description                                                                    |
-| ---------------- | ------- | -------- | -------- | ------------------------------------------------------------------------------ |
-| `Spreadsheet`    | File    | FormData | ✅ Yes   | Upload the spreadsheet file to be converted.                                   |
-| `format`         | String  | Query    | ✅ Yes   | Desired output format (e.g., `"Xlsx"`, `"Pdf"`, `"Csv"`). Case-insensitive.    |
-| `outPath`        | String  | Query    | ❌ No    | Folder path where the converted workbook will be stored. Default is `null`.    |
-| `outStorageName` | String  | Query    | ❌ No    | Name of the output file storage.                                               |
-| `fontsLocation`  | String  | Query    | ❌ No    | Custom font directory for rendering.                                           |
-| `AutoRowsFit`    | Boolean | Query    | ❌ No    | (Optional) Auto-fit all rows in worksheets. Default: `false`.                  |
-| `AutoColumnsFit` | Boolean | Query    | ❌ No    | (Optional) Auto-fit all columns in worksheets. Default: `false`.               |
-| `region`         | String  | Query    | ❌ No    | Locale setting (e.g., `"en-US"`, `"fr-FR"`), affecting number/date formatting. |
-| `password`       | String  | Query    | ❌ No    | Password for protected spreadsheets.                                           |
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| Spreadsheet | formdata | File | Upload spreadsheet file. |
+| format | query | String | (Required) The desired output format (e.g., "Xlsx", "Pdf", "Csv"). |
+| outPath | query | String | (Optional) The folder path where the workbook is stored. The default is null. |
+| outStorageName | query | String | Output file Storage Name. |
+| fontsLocation | query | String | Use Custom fonts. |
+| AutoRowsFit | query | Boolean | (Optional) Autofits all rows in worksheets. |
+| AutoColumnsFit | query | Boolean | (Optional) Autofits all columns in worksheets. |
+| region | query | String | Spreadsheet region/language setting (e.g., `en-US`, `fr-FR`). Influences number formatting, date parsing, and locale‑specific behavior. |
+| password | query | String | The password for opening spreadsheet file. |
+### Response
+
+```json
+[
+  {
+    "Name": "ResponseFile",
+    "DataType": {
+      "Identifier": "File",
+      "Reference": "Stream"
+    }
+  }
+]
+```
+
+**Sample response headers**
+
+```
+HTTP/1.1 200 OK
+Content-Type: application/pdf
+Content-Disposition: attachment; filename="converted.pdf"
+Content-Length: 8423
+```
+
+**Success Response (200 OK)**  
+Returns the converted file as a binary stream.
+
+- `Content-Type`: MIME type of the output format (e.g., `application/pdf`, `application/vnd.openxmlformats-officedocument.spreadsheetml.sheet`)
+- `Content-Disposition`: `attachment; filename="output.pdf"`
+
+**Example Response Headers**
+
+### Error Responses
+
+- **400 Bad Request**: Invalid URL, unsupported format, or invalid file structure.
+- **401 Unauthorized**: Authentication failed or credentials missing.
+- **404 Not Found**: Source file not found or inaccessible.
+- **500 Server Error**: Conversion failed due to internal anomaly (e.g., corrupted input, unsupported macro).
 
 ### Supported Output Formats
 
@@ -51,24 +87,7 @@ The Aspose.Cells Cloud APIs are secure and require [JWT token-based authenticati
 | `DOCX`, `PPTX`                                                        | Word & PowerPoint documents       |
 | `EPUB`, `AZW3`                                                        | E-book formats                    |
 
-### Response
-
-**Success Response (200 OK)**  
-Returns the converted file as a binary stream.
-
-- `Content-Type`: MIME type of the output format (e.g., `application/pdf`, `application/vnd.openxmlformats-officedocument.spreadsheetml.sheet`)
-- `Content-Disposition`: `attachment; filename="output.pdf"`
-
-**Example Response Headers**
-
-```
-HTTP/1.1 200 OK
-Content-Type: application/pdf
-Content-Disposition: attachment; filename="converted.pdf"
-Content-Length: 8423
-```
-
-### HTTP Status Codes
+### Error Responses
 
 | Code  | Meaning               | Description                                                                  |
 | ----- | --------------------- | ---------------------------------------------------------------------------- |
@@ -78,13 +97,6 @@ Content-Length: 8423
 | `413` | Payload Too Large     | File exceeds maximum allowed size (100 MB).                                  |
 | `404` | Not Found             | Source file not found or inaccessible (for cloud-stored paths).              |
 | `500` | Internal Server Error | Unexpected server error during conversion.                                   |
-
-### Error Handling
-
-- **400 Bad Request**: Invalid URL, unsupported format, or invalid file structure.
-- **401 Unauthorized**: Authentication failed or credentials missing.
-- **404 Not Found**: Source file not found or inaccessible.
-- **500 Server Error**: Conversion failed due to internal anomaly (e.g., corrupted input, unsupported macro).
 
 ## Use Cases
 
@@ -102,11 +114,11 @@ Content-Length: 8423
 - ✅ **Simplified Workflow**: End-to-end conversion in a single API call.
 - ✅ **Data Fidelity**: Preserves formatting, formulas, charts, and embedded objects.
 
-## How to Use the Convert Range to PDF API with SDKs?
+## How to Use the Convert Spreadsheet API with SDKs?
 
-### Convert Range to PDF API Specification
+### Convert Spreadsheet API Specification
 
-The <a href="https://reference.aspose.cloud/cells/?urls.primaryName=API+v4#/Conversion/ConvertSpreadsheet" rel="noopener noreferrer">Convert Range to PDF API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
+The <a href="https://reference.aspose.cloud/cells/?urls.primaryName=API+v4#/Conversion/ConvertSpreadsheet" rel="noopener noreferrer">Convert Spreadsheet API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 
 ### cURL Request
 
@@ -118,8 +130,6 @@ curl -X PUT "https://api.aspose.cloud/v4.0/cells/convert?format=pdf&region=en-US
 ```
 
 > Replace `{your-access-token}` with your valid JWT token.
-
-### Using Aspose.Cells Cloud SDKs
 
 SDKs are available for **C#**, **Java**, **PHP**, **Ruby**, **Node.js**, **Python**, **Perl**, and **Go**. See the [GitHub repository](https://github.com/aspose-cells-cloud) for source and examples.
 
@@ -226,3 +236,8 @@ result, _, err := api.CellsConvertSpreadsheet(
 
 {{</tab>}}
 {{< /tabs >}}
+
+### Use Aspose.Cells Cloud SDKs
+
+Using the SDK is the fastest way to develop, as it abstracts away the low‑level details, allowing you to use the API with short code.  
+Please check out the <a href="https://github.com/aspose-cells-cloud" rel="noopener noreferrer">GitHub repository</a> for a complete list of Aspose.Cells Cloud SDKs.

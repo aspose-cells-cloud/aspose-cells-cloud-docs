@@ -13,7 +13,6 @@ description: "Generate Excel workbooks from Smart Marker templates using Aspose.
 weight: 40
 ArticleTitle: "Build Excel Reports with Smart Marker Templates – Aspose.Cells Cloud API Guide"
 ---
-
 The **PostWorkbookGetSmartMarkerResult** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/smartmarker`) enables developers to process Excel workbooks using Smart Marker templates by sending a POST request with the template file name in the path and optional data via the request body or an XML file; Aspose.Cells Cloud supports this complex processing workflow, allowing dynamic report generation from structured data without requiring local Excel installation.
 
 ## The Post Workbook Get Smart Marker Result Web API
@@ -26,23 +25,16 @@ POST https://api.aspose.cloud/v3.0/cells/{name}/smartmarker
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
-### **Query Parameters**
+### Request Parameters
 
-| Parameter Name | Type   | Path/Query String/HTTPBody | Description                                                          |
-| -------------- | ------ | -------------------------- | -------------------------------------------------------------------- |
-| name           | String | Path                       | The file name.                                                       |
-| xmlFile        | String | Query                      | The xml file full path, if empty the data is read from request body. |
-| folder         | String | Query                      | The folder where the file is situated.                               |
-| outPath        | String | Query                      | The path to save result                                              |
-| storageName    | String | Query                      | The storage name where the file is situated.                         |
-| outStorageName | String | Query                      | The storage name where the result file is situated.                  |
-
-### **Request Body Parameter**
-
-| Parameter Name | Type | Description                                           |
-| -------------- | ---- | ----------------------------------------------------- |
-| xmlFile        | file | Smart Marker XML data file uploaded with the request. |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| xmlFile | query | String | The xml file full path, if empty the data is read from request body. |
+| folder | query | String | The folder where the file is situated. |
+| outPath | query | String | The path to save result |
+| storageName | query | String | The storage name where the file is situated. |
+| outStorageName | query | String | The storage name where the result file is situated. |
 ### Response
 
 ```json
@@ -64,16 +56,7 @@ Content-Type: application/octet-stream
 Content-Disposition: attachment; filename="result"
 ```
 
-**Example error response (400)**
-
-```json
-{
-  "Code": 400,
-  "Message": "The XML data file is missing or malformed."
-}
-```
-
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |
@@ -82,6 +65,15 @@ Content-Disposition: attachment; filename="result"
 | 401  | Unauthorized          | Authentication failed, or the JWT token is missing or expired.           |
 | 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
 | 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
+
+**Example error response (400)**
+
+```json
+{
+  "Code": 400,
+  "Message": "The XML data file is missing or malformed."
+}
+```
 
 ### **What is a Smart Marker?**
 

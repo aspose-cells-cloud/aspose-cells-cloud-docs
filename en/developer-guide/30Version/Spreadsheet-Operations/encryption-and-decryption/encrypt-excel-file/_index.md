@@ -10,7 +10,6 @@ description: "Learn how to encrypt an Excel workbook using Aspose.Cells Cloud RE
 weight: 100
 ArticleTitle: "Encrypt Excel Workbook with Aspose.Cells Cloud API – cURL and SDK Examples"
 ---
-
 The **PostEncryptWorkbook** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/encryption`) enables Aspose.Cells Cloud users to encrypt an Excel workbook by providing the file name and encryption parameters via the request body; it supports robust file protection as part of a comprehensive information security strategy, allowing secure handling of sensitive spreadsheet data through standardized REST calls.
 
 ## The Post Encrypt Workbook Web API
@@ -23,39 +22,21 @@ POST https://api.aspose.cloud/v3.0/cells/{name}/encryption
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
-### **Query Parameters**
+### Request Parameters
 
-| Parameter Name | Type | Path/Query String/HTTPBody | Description |
-|---|---|---|---|
-| name | String | Path | The file name. |
-| encryption | class:workbookencryptionrequest | HTTPBody | WorkbookEncryptionRequestEncryption parameters. |
-| folder | String | Query | The folder where the file is situated. |
-| storageName | String | Query | The storage name where the file is situated. |
-
-
-### **Request Body Parameter**
-
-| Parameter Name | Type                      | Required | Description                           |
-| -------------- | ------------------------- | -------- | ------------------------------------- |
-| encryption     | WorkbookEncryptionRequest | ✓        | Encryption settings for the workbook. |
-
-#### **WorkbookEncryptionRequest**
-
-| Parameter Name | Type    | Required | Description                                                                        |
-| -------------- | ------- | -------- | ---------------------------------------------------------------------------------- |
-| EncryptionType | string  | ✓        | Encryption algorithm. See the table below for supported values and their meanings. |
-| KeyLength      | integer | ✗        | Length of the encryption key in bits (ignored for `XOR` and `Compatible`).         |
-| Password       | string  | ✓        | Password used for encryption.                                                      |
-
-#### **EncryptionType values**
-
-| Value                             | Description                                   |
-| --------------------------------- | --------------------------------------------- |
-| `XOR`                             | Simple XOR algorithm (legacy, low security).  |
-| `Compatible`                      | Excel 97‑2003 compatible encryption (40‑bit). |
-| `EnhancedCryptographicProviderV1` | AES‑128 with SHA‑1 hash.                      |
-| `StrongCryptographicProvider`     | AES‑256 with SHA‑512 hash (strongest).        |
-
+| Parameter Name | In | Type | Required | Description |
+|---|---|---|---|---|
+| name | path | String |  | The file name. |
+| encryption | httpbody | Class |  | WorkbookEncryptionRequestEncryption parameters. |
+| folder | query | String |  | The folder where the file is situated. |
+| storageName | query | String |  | The storage name where the file is situated. |
+| EncryptionType | body | string | ✓ | Encryption algorithm. See the table below for supported values and their meanings. |
+| KeyLength | body | integer | ✗ | Length of the encryption key in bits (ignored for `XOR` and `Compatible`). |
+| Password | body | string | ✓ | Password used for encryption. |
+| XOR | body | Simple XOR algorithm (legacy, low security). |  | Simple XOR algorithm (legacy, low security). |
+| Compatible | body | Excel 97‑2003 compatible encryption (40‑bit). |  | Excel 97‑2003 compatible encryption (40‑bit). |
+| EnhancedCryptographicProviderV1 | body | AES‑128 with SHA‑1 hash. |  | AES‑128 with SHA‑1 hash. |
+| StrongCryptographicProvider | body | AES‑256 with SHA‑512 hash (strongest). |  | AES‑256 with SHA‑512 hash (strongest). |
 ### Response
 
 ```json
@@ -77,7 +58,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning | Description |
 |---|---|---|

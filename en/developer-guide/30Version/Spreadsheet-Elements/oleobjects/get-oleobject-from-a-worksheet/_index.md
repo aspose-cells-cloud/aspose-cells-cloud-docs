@@ -10,7 +10,6 @@ description: "Retrieve an OLE object (image, chart, or embedded file) from a wor
 ArticleTitle: "Get OLE Object from Excel Worksheet – Aspose.Cells Cloud API"
 weight: 100
 ---
-
 The **GetWorksheetOleObject** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/oleobjects/{objectNumber}`) retrieves an OLE object from a specified Excel worksheet by its object number, optionally converting it to a supported image format such as PNG, TIFF, JPEG, GIF, EMF, or BMP, enabling programmatic extraction and reuse of embedded objects within cloud-based spreadsheets using Aspose.Cells Cloud.
 
 ## The Get Worksheet OLE Object Web API
@@ -25,15 +24,14 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | Type    | Path/Query String/HTTPBody | Description                                          |
-| -------------- | ------- | -------------------------- | ---------------------------------------------------- |
-| name           | String  | Path                       | The file name.                                       |
-| sheetName      | String  | Path                       | The worksheet name.                                  |
-| objectNumber   | Integer | Path                       | The object number.                                   |
-| format         | String  | Query                      | Object conversion format(PNG/TIFF/JPEG/GIF/EMF/BMP). |
-| folder         | String  | Query                      | The folder where the file is situated.               |
-| storageName    | String  | Query                      | The storage name where the file is situated.         |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| sheetName | path | String | The worksheet name. |
+| objectNumber | path | Integer | The object number. |
+| format | query | String | Object conversion format(PNG/TIFF/JPEG/GIF/EMF/BMP). |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
 ### Binary Image Response
 
 ```json
@@ -55,13 +53,20 @@ Content-Type: application/octet-stream
 Content-Disposition: attachment; filename="result"
 ```
 
-When `format` is set to an image type (e.g., `png`), the API returns the binary image data with the header:
+### Response
 
-```
-Content-Type: image/png
+```json
+[
+  {
+    "Name": "Stream",
+    "DataType": {
+      "Identifier": "File"
+    }
+  }
+]
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |
@@ -70,6 +75,12 @@ Content-Type: image/png
 | 401  | Unauthorized          | Authentication failed, or the JWT token is missing or expired.           |
 | 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
 | 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
+
+When `format` is set to an image type (e.g., `png`), the API returns the binary image data with the header:
+
+```
+Content-Type: image/png
+```
 
 ## How to Use the Get Worksheet OLE Object API with SDKs?
 
@@ -126,7 +137,7 @@ Please check out the <a href="https://github.com/aspose-cells-cloud" rel="noopen
 
 The following code examples demonstrate how to make calls to Aspose.Cells web services using various SDKs:
 
-{{<tabs tabTotal="8" tabID="4" tabName1="C#" tabName2="Java" tabName3="PHP" tabName4="Ruby" tabName5="Node.js" tabName6="Python" tabName7="Perl" tabName8="Go" >}}
+{{<tabs tabTotal="8" tabID="1" tabName1="C#" tabName2="Java" tabName3="PHP" tabName4="Ruby" tabName5="Node.js" tabName6="Python" tabName7="Perl" tabName8="Go" >}}
 {{<tab tabNum="1" >}}
 {{<gist "aspose-cells-cloud-gists" "8a5b324fdf3e574dbd747c1a1e24b05d" "ExampleGetWorksheetOleObject.cs" >}}
 {{</tab>}}

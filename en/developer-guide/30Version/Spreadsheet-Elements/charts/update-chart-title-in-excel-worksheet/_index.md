@@ -9,7 +9,6 @@ description: Learn how to update a chart title in an Excel worksheet using Aspos
 ArticleTitle: "Update Chart Title in Excel Worksheet – Aspose.Cells Cloud Documentation"
 linkTitle: "Update Chart Title"
 ---
-
 The **PostWorksheetChartTitle** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/charts/{chartIndex}/title`) enables updating the title of a specific chart in an Excel worksheet using Aspose.Cells Cloud, requiring the file name, worksheet name, chart index, and a title object in the request body; this REST endpoint supports programmatic chart title management, allowing developers to modify chart titles dynamically without manual Excel interaction.
 
 ## The Post Worksheet Chart Title Web API
@@ -24,15 +23,14 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | Type        | Path/Query String/HTTPBody | Description                                  |
-| -------------- | ----------- | -------------------------- | -------------------------------------------- |
-| name           | String      | Path                       | The file name.                               |
-| sheetName      | String      | Path                       | The worksheet name.                          |
-| chartIndex     | Integer     | Path                       | The chart index.                             |
-| title          | class:title | HTTPBody                   | TitleChart title                             |
-| folder         | String      | Query                      | The folder where the file is situated.       |
-| storageName    | String      | Query                      | The storage name where the file is situated. |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| sheetName | path | String | The worksheet name. |
+| chartIndex | path | Integer | The chart index. |
+| title | httpbody | Class | TitleChart title |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -56,7 +54,7 @@ Content-Type: application/json
 
 All API calls must be made over **HTTPS** to avoid mixed‑content warnings.
 
-### Response status codes
+### Error Responses
 
 | Code | Description                                          |
 | ---- | ---------------------------------------------------- |

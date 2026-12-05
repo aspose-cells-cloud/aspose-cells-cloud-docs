@@ -8,16 +8,13 @@ weight: 100
 type: docs
 ArticleTitle: "Delete Excel Worksheet via Aspose.Cells Cloud REST API"
 ---
-
 Programmatically delete worksheets from Excel workbooks using Aspose.Cells Cloud API. Safely remove single or multiple sheets, clean up workbook structure, and automate spreadsheet optimization. RESTful API for enterprise-grade Excel management and document-processing workflows.
 
-## Delete Worksheet from Spreadsheet API
+## The Delete Worksheet From Spreadsheet Web API
 
 ```http
-DELETE "https://api.aspose.cloud/v4.0/cells/spreadsheet/delete/worksheet?sheetName={sheetName}&outPath={outPath}&outStorageName={outStorageName}&region={region}&password={password}"
+PUT https://api.aspose.cloud/v4.0/cells/spreadsheet/delete/worksheet
 ```
-
-> **Note**: While REST semantics typically favor `DELETE` for removal operations, Aspose.Cells Cloud v4.0 currently implements this endpoint using `PUT` for idempotency guarantees. Backend behavior remains consistent across retries.
 
 ### Security and Authentication
 
@@ -25,36 +22,52 @@ The Aspose.Cells Cloud APIs require [JWT token-based authentication](https://doc
 
 ### Request Parameters
 
-| Parameter Name   | Type   | Location | Description                                                                                                                                                                                   |
-| ---------------- | ------ | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `Spreadsheet`    | File   | FormData | **Required.** The source Excel workbook file (.xlsx, .xls, etc.) from which a worksheet will be removed.                                                                                      |
-| `sheetName`      | String | Query    | **Required.** The exact name of the worksheet to be deleted (e.g., `Sheet1`, `TemporaryData`).                                                                                                |
-| `outPath`        | String | Query    | **Optional.** The target folder path in cloud storage where the modified workbook will be saved. If omitted, the workbook is saved in the same location as the source file or a default path. |
-| `outStorageName` | String | Query    | **Optional.** The identifier of the cloud storage service (e.g., `ProjectStorage`) where the output file will be written. If not supplied, the default storage is used.                       |
-| `region`         | String | Query    | **Optional.** The locale setting (e.g., `it-IT`, `en-US`) that affects region-specific formulas, number formatting, and date parsing during the save operation.                               |
-| `password`       | String | Query    | **Optional.** The password required to open and modify a password-protected spreadsheet. Omit if the file is not encrypted.                                                                   |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| Spreadsheet | formdata | File | Upload spreadsheet file. |
+| sheetName | query | String | Specifies the name or identifier of the worksheet to be deleted. This parameter is required and must match the name of an existing worksheet in the workbook. |
+| outPath | query | String | (Optional) The folder path where the workbook is stored. The default is null. |
+| outStorageName | query | String | Output file Storage Name. |
+| region | query | String | Spreadsheet region/language setting (e.g., `en-US`, `fr-FR`). Influences number formatting, date parsing, and locale‑specific behavior. |
+| password | query | String | The password for opening spreadsheet file. |
 ### Response
 
 ```json
-{
-  "type": "FileContentResult",
-  "fileContents": "byte[] (Base64 encoded)",
-  "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-  "fileDownloadName": "output.xlsx"
-}
+[
+  {
+    "Name": "ResponseFile",
+    "DataType": {
+      "Identifier": "File",
+      "Reference": "Stream"
+    }
+  }
+]
 ```
 
-**HTTP Status Codes**
+**Sample response headers**
 
-| Code | Meaning               | Description                                                                       |
-| ---- | --------------------- | --------------------------------------------------------------------------------- |
-| 200  | OK                    | Worksheet deleted successfully; response contains the modified workbook.          |
-| 400  | Bad Request           | Missing or invalid parameters (e.g., unsupported file type, missing `sheetName`). |
-| 401  | Unauthorized          | Invalid or missing JWT token.                                                     |
-| 404  | Not Found             | Source file not found in storage.                                                 |
-| 413  | Payload Too Large     | Uploaded file exceeds the size limit.                                             |
-| 500  | Internal Server Error | Unexpected server error during processing.                                        |
+```http
+HTTP/1.1 200 OK
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename="result"
+```
+
+### Error Responses
+
+| Code | Meaning | Description |
+|---|---|---|
+| 200 | OK | The request completed successfully. |
+| 400 | Bad Request | Invalid url. |
+| 401 | Unauthorized | Authentication has failed, or no credentials were provided. |
+| 404 | Not Found | Source file not accessible. |
+| 413 | Payload Too Large | The uploaded file exceeds the allowed size limit. |
+| 500 | Server Error | The spreadsheet has encountered an anomaly in obtaining data. |
+
+```http
+DELETE "https://api.aspose.cloud/v4.0/cells/spreadsheet/delete/worksheet?sheetName={sheetName}&outPath={outPath}&outStorageName={outStorageName}&region={region}&password={password}"
+```
+
+> **Note**: While REST semantics typically favor `DELETE` for removal operations, Aspose.Cells Cloud v4.0 currently implements this endpoint using `PUT` for idempotency guarantees. Backend behavior remains consistent across retries.
 
 ## Use Cases: When to Delete Worksheets via Aspose.Cells Cloud API
 
@@ -94,35 +107,17 @@ curl -X DELETE "https://api.aspose.cloud/v4.0/cells/spreadsheet/delete/worksheet
 
 > **Note**: Replace `{access_token}` with a valid JWT token obtained via `/oauth2/token`. See [Quickstart: Get Your App SID and Key](https://docs.aspose.cloud/total/getting-started/quickstart/) for details.
 
-### Using Aspose.Cells Cloud SDKs
+## How to Use the Delete Worksheet From Spreadsheet API with SDKs?
+
+### Delete Worksheet From Spreadsheet API Specification
+
+The <a href="https://reference.aspose.cloud/cells/?urls.primaryName=API+v4#/Management/DeleteWorksheetFromSpreadsheet" rel="noopener noreferrer">Delete Worksheet From Spreadsheet API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 
 SDKs provide idiomatic wrappers to simplify authentication, serialization, and error handling. Examples below demonstrate deletion in multiple languages.
 
-{{< tabs tabTotal="8" tabID="1" tabName1="C#" tabName2="Java" tabName3="PHP" tabName4="Ruby" tabName5="Node.js" tabName6="Python" tabName7="Perl" tabName8="Go" >}}
-{{< tab tabNum="1" >}}
-{{< gist "aspose-cells-cloud-gists" "8a5b324fdf3e574dbd747c1a1e24b05d" "Example40_DeleteWorksheet.cs" >}}
-{{< /tab >}}
-{{< tab tabNum="2" >}}
-{{< gist "aspose-cells-cloud-gists" "c59aa5c02f735466a5e34751cee73f5f" "Example40_DeleteWorksheet.java" >}}
-{{< /tab >}}
-{{< tab tabNum="3" >}}
-{{< gist "aspose-cells-cloud-gists" "84283c8ba766ed815f47e6dfb0891152" "Example40_DeleteWorksheet.php" >}}
-{{< /tab >}}
-{{< tab tabNum="4" >}}
-{{< gist "aspose-cells-cloud-gists" "36ed8b8727561b92692939513d365fca" "Example40_DeleteWorksheet.rb" >}}
-{{< /tab >}}
-{{< tab tabNum="5" >}}
-{{< gist "aspose-cells-cloud-gists" "e82de2e4189bc27ae92abf73c36b4df0" "Example40_DeleteWorksheet.ts" >}}
-{{< /tab >}}
-{{< tab tabNum="6" >}}
-{{< gist "aspose-cells-cloud-gists" "61e922de11e6e7144db88adcad6501c1" "Example40_DeleteWorksheet.py" >}}
-{{< /tab >}}
-{{< tab tabNum="7" >}}
-{{< gist "aspose-cells-cloud-gists" "f82a3a00251e34ff8766116282c8c9ca" "Example40_DeleteWorksheet.pl" >}}
-{{< /tab >}}
-{{< tab tabNum="8" >}}
-{{< gist "aspose-cells-cloud-gists" "2b824d4e13644368d12682856aa49185" "Example40_DeleteWorksheet.go" >}}
-{{< /tab >}}
-{{< /tabs >}}
-
 > **Tip**: All SDK source code is available on [GitHub](https://github.com/aspose-cells-cloud) under the MIT license.
+
+### Use Aspose.Cells Cloud SDKs
+
+Using the SDK is the fastest way to develop, as it abstracts away the low‑level details, allowing you to use the API with short code.  
+Please check out the <a href="https://github.com/aspose-cells-cloud" rel="noopener noreferrer">GitHub repository</a> for a complete list of Aspose.Cells Cloud SDKs.

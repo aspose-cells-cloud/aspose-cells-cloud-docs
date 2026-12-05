@@ -14,7 +14,6 @@ keywords: "ungroup columns, Excel API, Aspose.Cells Cloud, REST API, column grou
 weight: 70
 ArticleTitle: "Ungroup Columns in Excel with Aspose.Cells Cloud REST API"
 ---
-
 The **PostUngroupWorksheetColumns** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/columns/ungroup`) in Aspose.Cells Cloud enables developers to remove column grouping from a specified worksheet by providing the workbook name, worksheet name, and the first and last column indices to ungroup. This REST operation supports ungrouping contiguous or non-contiguous column ranges, restoring individual column visibility and editability as defined in Excel’s grouping behavior.
 
 ## The Post Ungroup Worksheet Columns Web API
@@ -27,17 +26,16 @@ POST https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/cells/col
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer" target="_blank">JWT token-based authentication</a>.
 
-### Path Parameters
+### Request Parameters
 
-| Parameter Name | Type    | Path/Query String/HTTPBody | Description                                  |
-| -------------- | ------- | -------------------------- | -------------------------------------------- |
-| name           | String  | Path                       | The file name.                               |
-| sheetName      | String  | Path                       | The worksheet name.                          |
-| firstIndex     | Integer | Query                      | The first column index to be operated.       |
-| lastIndex      | Integer | Query                      | The last column index to be operated.        |
-| folder         | String  | Query                      | The folder where the file is situated.       |
-| storageName    | String  | Query                      | The storage name where the file is situated. |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The file name. |
+| sheetName | path | String | The worksheet name. |
+| firstIndex | query | Integer | The first column index to be operated. |
+| lastIndex | query | Integer | The last column index to be operated. |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -59,7 +57,7 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |
@@ -100,7 +98,7 @@ Replace `<YOUR_ACCESS_TOKEN>` with your valid JWT token.
 
 The `Columns` object confirms the range of columns that were successfully ungrouped.
 
-**Error Response**
+### Error Responses
 
 | Field          | Type    | Description                                      |
 | -------------- | ------- | ------------------------------------------------ |

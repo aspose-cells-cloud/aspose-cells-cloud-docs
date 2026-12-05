@@ -9,15 +9,12 @@ keywords: ["Aspose.Cells", "Excel API", "delete blank rows"]
 description: "Delete blank rows from Excel files using Aspose.Cells Cloud API for data cleaning and batch processing"
 weight: 100
 ---
-
 Automatically delete all blank rows from Excel spreadsheets using Aspose.Cells Cloud API. Our intelligent API detects and removes rows that contain no data, formulas, comments, or objects while preserving all other content. It supports batch processing, cloud automation, and seamless integration for enterprise data‑cleaning workflows.
 
-## The DeleteSpreadsheetBlankRows API Endpoint
-
-The `DeleteSpreadsheetBlankRows` operation is exposed via the following REST endpoint:
+## The Remove Spreadsheet Blank Rows Web API
 
 ```http
-PUT https://api.aspose.cloud/v4.0/cells/delete/blank-rows
+PUT https://api.aspose.cloud/v4.0/cells/remove/blank-rows
 ```
 
 ### **Security and Authentication**
@@ -30,17 +27,14 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | Type   | Location | Description                                                                                                                                    |
-| -------------- | ------ | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Spreadsheet    | File   | FormData | The Excel file (`.xlsx`, `.xls`, `.ods`, etc.) to be processed.                                                                                |
-| outPath        | String | Query    | (Optional) Target directory in your cloud storage for the cleaned workbook. If omitted, the file is saved beside the source file.              |
-| outStorageName | String | Query    | Name of the configured cloud storage (e.g., `MyDropbox`, `CorporateOneDrive`). Required when you want the output stored in a specific storage. |
-| region         | String | Query    | Locale settings (e.g., `en-US`, `fr-FR`) applied during processing.                                                                            |
-| password       | String | Query    | Password for opening an encrypted spreadsheet. Omit if the file is not protected.                                                              |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| Spreadsheet | formdata | File | Upload spreadsheet file. |
+| outPath | query | String | (Optional) The folder path where the workbook is stored. The default is null. |
+| outStorageName | query | String | Output file Storage Name. |
+| region | query | String | Spreadsheet region/language setting (e.g., `en-US`, `fr-FR`). Influences number formatting, date parsing, and locale‑specific behavior. |
+| password | query | String | The password for opening spreadsheet file. |
 ### Response
-
-The API returns a JSON array containing a reference to the processed file.
 
 ```json
 [
@@ -54,7 +48,15 @@ The API returns a JSON array containing a reference to the processed file.
 ]
 ```
 
-**HTTP Status Codes**
+**Sample response headers**
+
+```http
+HTTP/1.1 200 OK
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename="result"
+```
+
+### Error Responses
 
 | Code | Meaning           | Description                                                   |
 | ---- | ----------------- | ------------------------------------------------------------- |
@@ -64,6 +66,10 @@ The API returns a JSON array containing a reference to the processed file.
 | 404  | Not Found         | Source file not accessible.                                   |
 | 413  | Payload Too Large | The uploaded file exceeds the allowed size limit.             |
 | 500  | Server Error      | The spreadsheet has encountered an anomaly in obtaining data. |
+
+The API returns a JSON array containing a reference to the processed file.
+
+The `DeleteSpreadsheetBlankRows` operation is exposed via the following REST endpoint:
 
 ## Where should we use the Delete Spreadsheet Blank Rows API?
 
@@ -82,44 +88,15 @@ The API returns a JSON array containing a reference to the processed file.
 - **Pay‑per‑Use** – You only pay for the API calls you actually make.
 - **Zero Maintenance Costs** – No servers to manage, no software updates, and no compatibility concerns.
 
-## How to Use the Delete Spreadsheet Blank Rows API with SDKs
+## How to Use the Remove Spreadsheet Blank Rows API with SDKs?
 
-### Delete Spreadsheet Blank Rows API Specification
+### Remove Spreadsheet Blank Rows API Specification
 
-The [Delete Spreadsheet Blank Rows API Specification](https://reference.aspose.cloud/cells/#/TransformController/DeleteSpreadsheetBlankRows) defines a publicly accessible programming interface and lets you carry out REST interactions directly from a web browser.
-
-### Use Aspose.Cells Cloud SDKs
-
-Using an SDK is the fastest way to develop, as it abstracts away low‑level details, allowing you to delete spreadsheet blank rows with short code.  
-Please check out the [GitHub repository](https://github.com/aspose-cells-cloud) for a complete list of Aspose.Cells Cloud SDKs.
+The <a href="https://reference.aspose.cloud/cells/?urls.primaryName=API+v4#/Transform/RemoveSpreadsheetBlankRows" rel="noopener noreferrer">Remove Spreadsheet Blank Rows API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 
 All SDK examples assume `Aspose.Cells.Cloud.Client` is initialized with client ID/secret.
 
-The following code examples demonstrate how to make calls to Aspose.Cells web services using various SDKs:
+### Use Aspose.Cells Cloud SDKs
 
-{{<tabs tabTotal="8" tabID="1" tabName1="C#" tabName2="Java" tabName3="PHP" tabName4="Ruby" tabName5="Node.js" tabName6="Python" tabName7="Perl" tabName8="Go" >}}  
-{{<tab tabNum="1" >}}  
-{{<gist "aspose-cells-cloud-gists" "8a5b324fdf3e574dbd747c1a1e24b05d" "Example40_DeleteSpreadsheetBlankRows.cs" >}}  
-{{</tab>}}  
-{{<tab tabNum="2" >}}  
-{{<gist "aspose-cells-cloud-gists" "c59aa5c02f735466a5e34751cee73f5f" "Example40_DeleteSpreadsheetBlankRows.java" >}}  
-{{</tab>}}  
-{{<tab tabNum="3" >}}  
-{{<gist "aspose-cells-cloud-gists" "84283c8ba766ed815f47e6dfb0891152" "Example40_DeleteSpreadsheetBlankRows.php" >}}  
-{{</tab>}}  
-{{<tab tabNum="4" >}}  
-{{<gist "aspose-cells-cloud-gists" "36ed8b8727561b92692939513d365fca" "Example40_DeleteSpreadsheetBlankRows.rb" >}}  
-{{</tab>}}  
-{{<tab tabNum="5" >}}  
-{{<gist "aspose-cells-cloud-gists" "e82de2e4189bc27ae92abf73c36b4df0" "Example40_DeleteSpreadsheetBlankRows.ts" >}}  
-{{</tab>}}  
-{{<tab tabNum="6" >}}  
-{{<gist "aspose-cells-cloud-gists" "61e922de11e6e7144db88adcad6501c1" "Example40_DeleteSpreadsheetBlankRows.py" >}}  
-{{</tab>}}  
-{{<tab tabNum="7" >}}  
-{{<gist "aspose-cells-cloud-gists" "f82a3a00251e34ff8766116282c8c9ca" "Example40_DeleteSpreadsheetBlankRows.pl" >}}  
-{{</tab>}}  
-{{<tab tabNum="8" >}}  
-{{<gist "aspose-cells-cloud-gists" "2b824d4e13644368d12682856aa49185" "Example40_DeleteSpreadsheetBlankRows.go" >}}  
-{{</tab>}}  
-{{< /tabs >}}
+Using the SDK is the fastest way to develop, as it abstracts away the low‑level details, allowing you to use the API with short code.  
+Please check out the <a href="https://github.com/aspose-cells-cloud" rel="noopener noreferrer">GitHub repository</a> for a complete list of Aspose.Cells Cloud SDKs.

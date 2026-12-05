@@ -10,7 +10,6 @@ weight: 50
 linkTitle: "Get AutoFilter"
 ArticleTitle: "Retrieve AutoFilter Description from Excel Worksheet via Aspose.Cells Cloud API"
 ---
-
 The **GetWorksheetAutoFilter** API (`GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/autoFilter`) retrieves the full AutoFilter configuration—including filter columns, range, and sorting details—from a specified worksheet in a workbook stored in the cloud, enabling developers to programmatically inspect or replicate complex filter settings using Aspose.Cells Cloud’s REST API.
 
 > **Note:** All sample requests use **HTTPS**. Never send JWT tokens over an insecure connection.
@@ -33,15 +32,14 @@ GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/autoFilter
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer" target="_blank">JWT token-based authentication</a>.
 
-### Path Parameters
+### Request Parameters
 
-| Parameter Name | Type   | Path/Query String/HTTPBody | Description                                  |
-| -------------- | ------ | -------------------------- | -------------------------------------------- |
-| name           | String | Path                       | The workbook name.                           |
-| sheetName      | String | Path                       | The worksheet name.                          |
-| folder         | String | Query                      | The folder where the file is situated.       |
-| storageName    | String | Query                      | The storage name where the file is situated. |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| name | path | String | The workbook name. |
+| sheetName | path | String | The worksheet name. |
+| folder | query | String | The folder where the file is situated. |
+| storageName | query | String | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -63,7 +61,21 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-**HTTP Status Codes**
+### Response
+
+```json
+[
+  {
+    "Name": "AutoFilterResponse",
+    "DataType": {
+      "Identifier": "Class",
+      "Reference": "AutoFilterResponse"
+    }
+  }
+]
+```
+
+### Error Responses
 
 | Code | Meaning               | Description                                                              |
 | ---- | --------------------- | ------------------------------------------------------------------------ |
@@ -74,13 +86,6 @@ Content-Type: application/json
 | 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
 ### HTTP Request
-
-### Query Parameters
-
-| Parameter     | Type   | Description                                           |
-| ------------- | ------ | ----------------------------------------------------- |
-| `folder`      | string | Folder path in storage where the workbook is located. |
-| `storageName` | string | Name of the storage to use.                           |
 
 ### Security
 
@@ -229,7 +234,7 @@ The service returns a JSON object that wraps the `AutoFilter` model.
 
 ---
 
-**HTTP Status Codes**
+### Error Responses
 
 | Code | Meaning               | Description                                                       |
 | ---- | --------------------- | ----------------------------------------------------------------- |

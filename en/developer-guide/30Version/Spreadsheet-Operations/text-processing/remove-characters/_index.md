@@ -10,7 +10,6 @@ type: docs
 linkTitle: "Remove Characters from Excel"
 ArticleTitle: "Aspose.Cells Cloud API: Remove Characters from Excel Files"
 ---
-
 The **PostRemoveCharacters** API (`POST https://api.aspose.cloud/v3.0/cells/removecharacters`) in Aspose.Cells Cloud enables precise text cleaning within Excel worksheets by removing specified characters, character sets (such as non-printing characters, letters, digits, symbols, or punctuation), or substrings from selected cells — eliminating unwanted symbols, formatting artifacts, or inconsistent text patterns — and supports data preprocessing, validation, and workflow automation through a single, flexible request body parameter. Note that this operation modifies cell values _in-place_ and returns the updated workbook as a base64-encoded string in the response.
 
 ## The Post Remove Characters Web API
@@ -25,10 +24,9 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name          | Type                          | Path/Query String/HTTPBody | Description |
-| ----------------------- | ----------------------------- | -------------------------- | ----------- |
-| removeCharactersOptions | class:removecharactersoptions | HTTPBody                   | -           |
-
+| Parameter Name | In | Type | Description |
+|---|---|---|---|
+| removeCharactersOptions | httpbody | Class | - |
 ### Response
 
 ```json
@@ -49,6 +47,17 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 HTTP/1.1 200 OK
 Content-Type: application/json
 ```
+
+### Error Responses
+
+| Code | Meaning | Description |
+|---|---|---|
+| 200 | OK | The request completed successfully. |
+| 400 | Bad Request | The request is malformed or one or more parameters are invalid. |
+| 401 | Unauthorized | Authentication failed, or the JWT token is missing or expired. |
+| 404 | Not Found | The requested workbook, worksheet, or resource was not found. |
+| 413 | Payload Too Large | The uploaded file exceeds the allowed size limit. |
+| 500 | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
 On success, the API returns a `FileInfo` object containing metadata and the updated file content.
 
