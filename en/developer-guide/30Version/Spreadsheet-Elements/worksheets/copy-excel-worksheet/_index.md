@@ -24,37 +24,16 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| sheetName | path | String | The worksheet name. |
-| sourceSheet | query | String | Source worksheet. |
-| options | httpbody | Class | Represents the copy options. |
-| sourceWorkbook | query | String | source Workbook. |
-| sourceFolder | query | String | Original workbook folder. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
-### Request & Response Examples
-
-```json
-[
-  {
-    "Name": "CellsCloudResponse",
-    "DataType": {
-      "Identifier": "Class",
-      "Reference": "CellsCloudResponse"
-    }
-  }
-]
-```
-
-**Sample response headers**
-
-```http
-HTTP/1.1 200 OK
-Content-Type: application/json
-```
-
+| name | String | Path | The file name. |
+| sheetName | String | Path | The worksheet name. |
+| sourceSheet | String | Query | Source worksheet. |
+| options | Class | Body | Represents the copy options. |
+| sourceWorkbook | String | Query | source Workbook. |
+| sourceFolder | String | Query | Original workbook folder. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -82,7 +61,7 @@ Content-Type: application/json
 
 ## How to Use the Post Copy Worksheet API with SDKs?
 
-### Post Copy Worksheet API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Worksheets/PostCopyWorksheet" rel="noopener noreferrer">Post Copy Worksheet API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

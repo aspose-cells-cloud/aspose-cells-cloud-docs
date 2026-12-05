@@ -17,20 +17,20 @@ This REST API converts a spreadsheet file to PNG format.
 POST https://api.aspose.cloud/v3.0/cells/convert/png
 ```
 
-### **Security and Authentication**
+### Security and Authentication
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| File | formdata | File | File to upload |
-| password | query | String | The password needed to open an Excel file. |
-| checkExcelRestriction | query | Boolean | Whether check restriction of excel file when user modify cells related objects. |
-| region | query | String | The regional settings for workbook. |
-| datafile | body | data file | The spreadsheet file included in the first part of the multipart request. |
-### **Response**
+| File | File | FormData | File to upload |
+| password | String | Query | The password needed to open an Excel file. |
+| checkExcelRestriction | Boolean | Query | Whether check restriction of excel file when user modify cells related objects. |
+| region | String | Query | The regional settings for workbook. |
+| datafile | data file | Body | The spreadsheet file included in the first part of the multipart request. |
+### Response
 
 ```json
 [
@@ -72,15 +72,9 @@ The API returns a **FileInfo** object that contains the generated PNG file.
 
 [FileInfo](/cells/file-info/)
 
-## Other APIs Implementing Similar Functions
-
-- **[POST /cells/{name}/saveAs](https://apireference.aspose.cloud/cells/#/SaveAs/PostDocumentSaveAs)** – Saves an Excel file as CSV (or other formats) with additional settings and stores the result.
-- **[PUT /cells/convert](https://apireference.aspose.cloud/cells/#/Workbook/PutConvertWorkBook)** – Converts an Excel file to CSV (or other formats) with optional parameters and returns the result in the response.
-- **[GET /cells/{name}](https://apireference.aspose.cloud/cells/#/Workbook/GetWorkBook)** – Retrieves an Excel file and can convert it to CSV (or other formats) on the fly.
-
 ## How to Use the Post Convert Workbook to PNG API with SDKs?
 
-### Post Convert Workbook to PNG API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Conversion/PostConvertWorkbookToPNG" rel="noopener noreferrer">Post Convert Workbook to PNG API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

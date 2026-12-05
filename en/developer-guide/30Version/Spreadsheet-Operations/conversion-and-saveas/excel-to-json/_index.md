@@ -23,13 +23,13 @@ The Aspose.Cells Cloud APIs are secure and require [JWT token-based authenticati
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| File | formdata | File | File to upload |
-| password | query | String | The password needed to open an Excel file. |
-| checkExcelRestriction | query | Boolean | Whether check restriction of excel file when user modify cells related objects. |
-| region | query | String | The regional settings for workbook. |
-| FontsLocation | query | String | Use Custom fonts. |
+| File | File | FormData | File to upload |
+| password | String | Query | The password needed to open an Excel file. |
+| checkExcelRestriction | Boolean | Query | Whether check restriction of excel file when user modify cells related objects. |
+| region | String | Query | The regional settings for workbook. |
+| FontsLocation | String | Query | Use Custom fonts. |
 ### Response
 
 ```json
@@ -74,27 +74,9 @@ The service returns a **FileInfo** object. The important fields are described be
 
 This REST API converts a spreadsheet file to a JSON‑formatted file.
 
-### Request
-
-#### Example cURL Call
-
-```bash
-curl -X POST "https://api.aspose.cloud/v3.0/cells/convert/json" \
-     -H "Authorization: Bearer $ACCESS_TOKEN" \
-     -H "accept: application/json" \
-     -H "Content-Type: multipart/form-data" \
-     -F "File=@myWorkbook.xlsx"
-```
-
-## Other APIs that implement similar functionality
-
-- **[POST /cells/{name}/saveAs](https://apireference.aspose.cloud/cells/#/SaveAs/PostDocumentSaveAs)** – Saves an Excel file as an HTML file with additional settings and stores the result in the specified storage.
-- **[PUT /cells/convert](https://apireference.aspose.cloud/cells/#/Workbook/PutConvertWorkBook)** – Converts an Excel file to an HTML file with additional settings and returns the result in the response.
-- **[GET /cells/{name}](https://apireference.aspose.cloud/cells/#/Workbook/GetWorkBook)** – Retrieves an Excel file; can be used with query parameters to obtain the file in HTML format.
-
 ## How to Use the Post Convert Workbook to JSON API with SDKs?
 
-### Post Convert Workbook to JSON API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Conversion/PostConvertWorkbookToJson" rel="noopener noreferrer">Post Convert Workbook to JSON API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

@@ -27,12 +27,12 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| encryption | httpbody | Class | WorkbookEncryptionRequestEncryption parameters. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
+| name | String | Path | The file name. |
+| encryption | Class | Body | WorkbookEncryptionRequestEncryption parameters. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -95,17 +95,9 @@ Content-Type: application/json
 }
 ```
 
-### WorkbookEncryptionRequest
-
-| Parameter Name | Type    | Description                                                                                                   |
-| -------------- | ------- | ------------------------------------------------------------------------------------------------------------- |
-| EncryptionType | string  | Encryption algorithm (`XOR`, `Compatible`, `EnhancedCryptographicProviderV1`, `StrongCryptographicProvider`). |
-| KeyLength      | integer | Length of the encryption key in bits.                                                                         |
-| Password       | string  | Password used for decryption.                                                                                 |
-
 ## How to Use the Delete Decrypt Workbook API with SDKs?
 
-### Delete Decrypt Workbook API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Protection/DeleteDecryptWorkbook" rel="noopener noreferrer">Delete Decrypt Workbook API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

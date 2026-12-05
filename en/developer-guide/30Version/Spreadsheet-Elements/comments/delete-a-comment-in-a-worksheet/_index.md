@@ -12,14 +12,6 @@ The **DeleteWorksheetComment** API (`DELETE https://api.aspose.cloud/v3.0/cells/
 
 > **Page last updated:** May 15, 2024
 
-## Overview
-
-A **comment** is a text note attached to a specific cell in an Excel worksheet. The **Delete Worksheet Comment** operation removes the comment from the specified cell, leaving the cell content intact.
-
-
-
-For step-by-step instructions on obtaining and using a JWT token, see the [Authentication Guide](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/).
-
 ## The Delete Worksheet Comment Web API
 
 ```http
@@ -32,13 +24,13 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| sheetName | path | String | The worksheet name. |
-| cellName | path | String | The cell name. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
+| name | String | Path | The file name. |
+| sheetName | String | Path | The worksheet name. |
+| cellName | String | Path | The cell name. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -72,28 +64,9 @@ Content-Type: application/json
 
 ## How to Use the Delete Worksheet Comment API with SDKs?
 
-### Delete Worksheet Comment API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Worksheets/DeleteWorksheetComment" rel="noopener noreferrer">Delete Worksheet Comment API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
-
-### Request Example
-
-```bash
-curl -v "https://api.aspose.cloud/v3.0/cells/SalesData.xlsx/worksheets/Q3_Results/comments/B5?folder=Docs&storageName=MyStorage" \
-  -X DELETE \
-  -H "Content-Type: application/json" \
-  -H "Accept: application/json" \
-  -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
-```
-
-**Success Response (200)**
-
-```json
-{
-  "Code": 200,
-  "Status": "OK"
-}
-```
 
 ### Use Aspose.Cells Cloud SDKs
 

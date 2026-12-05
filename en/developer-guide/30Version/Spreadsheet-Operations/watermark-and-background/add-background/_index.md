@@ -27,15 +27,15 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| picPath | query | String | The picture full path. |
-| imageAdaptOption | query | String | - |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
-| File | formdata | File | File to upload |
-| datafile | body | file | The workbook file to which the background will be applied. |
+| name | String | Path | The file name. |
+| picPath | String | Query | The picture full path. |
+| imageAdaptOption | String | Query | - |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
+| File | File | FormData | File to upload |
+| datafile | file | Body | The workbook file to which the background will be applied. |
 
 **Path Parameter** – `{name}` in the URL represents the **workbook file name** (e.g., `Book1.xlsx`).
 ### Response
@@ -74,7 +74,7 @@ This REST API adds a **background image** to an Excel workbook.
 
 ## How to Use the Put Workbook Background API with SDKs?
 
-### Put Workbook Background API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Workbook/PutWorkbookBackground" rel="noopener noreferrer">Put Workbook Background API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

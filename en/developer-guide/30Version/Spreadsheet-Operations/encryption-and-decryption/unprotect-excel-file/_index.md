@@ -26,14 +26,14 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| password | query | String | Protection settings, only password can be specified. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
-| protection | body | WorkbookProtectionRequest | Object that specifies the protection settings to remove. |
-| ProtectionType | body | string | Type of protection to remove (`ALL`, `CONTENTS`, `NONE`, `OBJECTS`, `SCENARIOS`, `STRUCTURE`, `WINDOWS`). |
+| name | String | Path | The file name. |
+| password | String | Query | Protection settings, only password can be specified. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
+| protection | WorkbookProtectionRequest | Body | Object that specifies the protection settings to remove. |
+| ProtectionType | string | Body | Type of protection to remove (`ALL`, `CONTENTS`, `NONE`, `OBJECTS`, `SCENARIOS`, `STRUCTURE`, `WINDOWS`). |
 ### Response
 
 ```json
@@ -65,15 +65,7 @@ Content-Type: application/json
 | 404 | Not Found | The requested workbook, worksheet, or resource was not found. |
 | 500 | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-## How to Use the Delete Un Protect Workbook API with SDKs?
-
-### Delete Un Protect Workbook API Specification
-
-The <a href="https://reference.aspose.cloud/cells/#/Protection/DeleteUnProtectWorkbook" rel="noopener noreferrer">Delete Un Protect Workbook API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
-
-You can use the cURL command‑line tool to access Aspose.Cells web services easily. The following example shows how to make calls to the Cloud API with cURL.
-
-**cURL Example**
+### Example Request (cURL)
 
 ```bash
 curl -X DELETE "https://api.aspose.cloud/v3.0/cells/test.xlsx/protection?folder=MyFolder&storageName=MyStorage" \
@@ -93,6 +85,15 @@ Response (Success)
 ```
 
 Using an SDK simplifies integration and reduces boiler‑plate code. Please check out the [GitHub repository](https://github.com/aspose-cells-cloud) for a complete list of Aspose.Cells Cloud SDKs.
+
+
+## How to Use the Delete Un Protect Workbook API with SDKs?
+
+### API Specification
+
+The <a href="https://reference.aspose.cloud/cells/#/Protection/DeleteUnProtectWorkbook" rel="noopener noreferrer">Delete Un Protect Workbook API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
+
+You can use the cURL command‑line tool to access Aspose.Cells web services easily. The following example shows how to make calls to the Cloud API with cURL.
 
 ### Use Aspose.Cells Cloud SDKs
 

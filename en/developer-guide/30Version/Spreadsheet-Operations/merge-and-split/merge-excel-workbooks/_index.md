@@ -24,13 +24,13 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| mergeWith | query | String | The workbook to merge with. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
-| mergedStorageName | query | String | Storage name. |
+| name | String | Path | The file name. |
+| mergeWith | String | Query | The workbook to merge with. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
+| mergedStorageName | String | Query | Storage name. |
 ### Response
 
 ```json
@@ -66,7 +66,7 @@ This REST API merges an Excel **workbook** into another workbook.
 
 ## How to Use the Post Workbooks Merge API with SDKs?
 
-### Post Workbooks Merge API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Workbook/PostWorkbooksMerge" rel="noopener noreferrer">Post Workbooks Merge API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

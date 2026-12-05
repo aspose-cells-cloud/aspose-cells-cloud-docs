@@ -23,14 +23,14 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| sheetName | path | String | The worksheet name. |
-| chartIndex | path | Integer | The chart index. |
-| title | httpbody | Class | TitleChart title |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
+| name | String | Path | The file name. |
+| sheetName | String | Path | The worksheet name. |
+| chartIndex | Integer | Path | The chart index. |
+| title | Class | Body | TitleChart title |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -68,7 +68,7 @@ All API calls must be made over **HTTPS** to avoid mixed‑content warnings.
 
 ## How to Use the Post Worksheet Chart Title API with SDKs?
 
-### Post Worksheet Chart Title API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Charts/PostWorksheetChartTitle" rel="noopener noreferrer">Post Worksheet Chart Title API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

@@ -17,10 +17,6 @@ ArticleTitle: "Delete All Pivot Tables in Excel Worksheet via Aspose.Cells Cloud
 ---
 The **DeleteWorksheetPivotTables** API (`DELETE https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/pivottables`) removes all PivotTables from a specified worksheet in an Excel file using Aspose.Cells Cloud, enabling users to reset analysis layouts, clean up unused pivot tables, or prepare templates for reuse without deleting the worksheet itself; the operation requires the file name and worksheet name as path parameters and supports optional folder and storageName query parameters for cloud storage organization.
 
-## Overview
-
-This operation removes **all** pivot tables from a specified worksheet in an Excel file. It is especially useful for resetting analysis layouts, cleaning up unused pivot tables, or preparing templates for reuse—without deleting the worksheet itself.
-
 ## The Delete Worksheet Pivot Tables Web API
 
 ```http
@@ -33,12 +29,12 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Required | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Required | Description |
 |---|---|---|---|---|
-| name | path | String |  | The file name. |
-| sheetName | path | String |  | The worksheet name. |
-| folder | query | String |  | The folder where the file is situated. |
-| storageName | query | String |  | The storage name where the file is situated. |
+| name | String | Path |  | The file name. |
+| sheetName | String | Path |  | The worksheet name. |
+| folder | String | Query |  | The folder where the file is situated. |
+| storageName | String | Query |  | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -70,34 +66,7 @@ Content-Type: application/json
 | 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
 | 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-### Successful Response
-
-The service returns a standard `CellsCloudResponse` object indicating the operation status.
-
-```json
-{
-  "Code": 200,
-  "Status": "OK"
-}
-```
-
-### Error Responses
-
-| Code | Meaning               | Description                                                              |
-| ---- | --------------------- | ------------------------------------------------------------------------ |
-| 200  | OK                    | The request completed successfully.                                      |
-| 400  | Bad Request           | The request is malformed or one or more parameters are invalid.          |
-| 401  | Unauthorized          | Authentication failed, or the JWT token is missing or expired.           |
-| 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
-| 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
-
-## How to Use the Delete Worksheet Pivot Tables API with SDKs?
-
-### Delete Worksheet Pivot Tables API Specification
-
-The <a href="https://reference.aspose.cloud/cells/#/PivotTables/DeleteWorksheetPivotTables" rel="noopener noreferrer">Delete Worksheet Pivot Tables API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
-
-**cURL Example**
+### Example Request (cURL)
 
 ```bash
 curl -v "https://api.aspose.cloud/v3.0/cells/Sample_Pivot_Table_Example.xls/worksheets/Sheet2/pivottables?folder=input&storageName=MyStorage" \
@@ -106,6 +75,12 @@ curl -v "https://api.aspose.cloud/v3.0/cells/Sample_Pivot_Table_Example.xls/work
   -H "Accept: application/json" \
   -H "Authorization: Bearer <your-jwt-token>"
 ```
+
+## How to Use the Delete Worksheet Pivot Tables API with SDKs?
+
+### API Specification
+
+The <a href="https://reference.aspose.cloud/cells/#/PivotTables/DeleteWorksheetPivotTables" rel="noopener noreferrer">Delete Worksheet Pivot Tables API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 
 ### Use Aspose.Cells Cloud SDKs
 

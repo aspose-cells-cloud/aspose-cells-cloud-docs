@@ -17,20 +17,20 @@ This REST API converts a spreadsheet file to PPTX format.
 POST https://api.aspose.cloud/v3.0/cells/convert/pptx
 ```
 
-### **Security and Authentication**
+### Security and Authentication
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| File | formdata | File | File to upload |
-| password | query | String | The password needed to open an Excel file. |
-| checkExcelRestriction | query | Boolean | Whether check restriction of excel file when user modify cells related objects. |
-| region | query | String | The regional settings for workbook. |
-| FontsLocation | query | String | Use Custom fonts. |
-| datafile | body | data file | The Excel file included in the first part of the multipart request body. |
+| File | File | FormData | File to upload |
+| password | String | Query | The password needed to open an Excel file. |
+| checkExcelRestriction | Boolean | Query | Whether check restriction of excel file when user modify cells related objects. |
+| region | String | Query | The regional settings for workbook. |
+| FontsLocation | String | Query | Use Custom fonts. |
+| datafile | data file | Body | The Excel file included in the first part of the multipart request body. |
 
 **Example multipart request body (simplified):**
 --boundary
@@ -82,18 +82,11 @@ The API returns a **FileInfo** object that contains the generated pptx file.
 
 [FileInfo](/cells/file-info/)
 
-
 _Notes:_ The endpoint supports common Excel formats (`.xlsx`, `.xls`, `.xlsm`). The maximum file size is limited to 50 MB. Conversion may be restricted for workbooks containing macros or protected sheets unless the appropriate parameters are supplied.
-
-## Other APIs that Implement This Function
-
-- **[POST /cells/convert/pdf](https://apireference.aspose.cloud/cells/#/Conversion/PostConvertWorkbookToPdf)** – Converts an Excel file to PDF.
-- **[POST /cells/convert/png](https://apireference.aspose.cloud/cells/#/Conversion/PostConvertWorkbookToPng)** – Converts an Excel file to PNG images.
-- **[POST /cells/convert/svg](https://apireference.aspose.cloud/cells/#/Conversion/PostConvertWorkbookToSvg)** – Converts an Excel file to SVG format.
 
 ## How to Use the Post Convert Workbook to Pptx API with SDKs?
 
-### Post Convert Workbook to Pptx API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Conversion/PostConvertWorkbookToPptx" rel="noopener noreferrer">Post Convert Workbook to Pptx API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

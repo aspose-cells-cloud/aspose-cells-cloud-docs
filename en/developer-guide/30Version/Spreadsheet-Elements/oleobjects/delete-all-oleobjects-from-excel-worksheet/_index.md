@@ -25,12 +25,12 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| sheetName | path | String | The worsheet name. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
+| name | String | Path | The file name. |
+| sheetName | String | Path | The worsheet name. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -62,15 +62,7 @@ Content-Type: application/json
 | 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
 | 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-## How to Use the Delete Worksheet OLE Objects API with SDKs?
-
-### Delete Worksheet OLE Objects API Specification
-
-The <a href="https://reference.aspose.cloud/cells/#/OleObjects/DeleteWorksheetOleObjects" rel="noopener noreferrer">Delete Worksheet OLE Objects API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
-
-The following code snippets demonstrate how to invoke **DeleteWorksheetOleObjects** with the official Aspose.Cells Cloud SDKs. Replace placeholder values (`<YOUR_TOKEN>`, `<FILE_NAME>`, etc.) with your own data.
-
-**cURL Example**
+### Example Request (cURL)
 
 ```bash
 curl -v "https://api.aspose.cloud/v3.0/cells/Embedded_OleObject_Sample_Book1.xlsx/worksheets/Sheet1/oleobjects?folder=Samples&storageName=MyStorage" \
@@ -82,7 +74,6 @@ curl -v "https://api.aspose.cloud/v3.0/cells/Embedded_OleObject_Sample_Book1.xls
 
 _Replace `<jwt token>` with a valid access token and adjust `folder`/`storageName` as needed._
 
-**Successful Response**
 
 ```json
 {
@@ -90,6 +81,15 @@ _Replace `<jwt token>` with a valid access token and adjust `folder`/`storageNam
   "Status": "OK"
 }
 ```
+
+
+## How to Use the Delete Worksheet OLE Objects API with SDKs?
+
+### API Specification
+
+The <a href="https://reference.aspose.cloud/cells/#/OleObjects/DeleteWorksheetOleObjects" rel="noopener noreferrer">Delete Worksheet OLE Objects API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
+
+The following code snippets demonstrate how to invoke **DeleteWorksheetOleObjects** with the official Aspose.Cells Cloud SDKs. Replace placeholder values (`<YOUR_TOKEN>`, `<FILE_NAME>`, etc.) with your own data.
 
 ### Use Aspose.Cells Cloud SDKs
 

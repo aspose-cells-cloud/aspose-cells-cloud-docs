@@ -23,17 +23,17 @@ The Aspose.Cells Cloud APIs are secure and require [JWT token-based authenticati
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| Spreadsheet | formdata | File | Upload spreadsheet file. |
-| format | query | String | (Required) The desired output format (e.g., "Xlsx", "Pdf", "Csv"). |
-| outPath | query | String | (Optional) The folder path where the workbook is stored. The default is null. |
-| outStorageName | query | String | Output file Storage Name. |
-| fontsLocation | query | String | Use Custom fonts. |
-| AutoRowsFit | query | Boolean | (Optional) Autofits all rows in worksheets. |
-| AutoColumnsFit | query | Boolean | (Optional) Autofits all columns in worksheets. |
-| region | query | String | Spreadsheet region/language setting (e.g., `en-US`, `fr-FR`). Influences number formatting, date parsing, and locale‑specific behavior. |
-| password | query | String | The password for opening spreadsheet file. |
+| Spreadsheet | File | FormData | Upload spreadsheet file. |
+| format | String | Query | (Required) The desired output format (e.g., "Xlsx", "Pdf", "Csv"). |
+| outPath | String | Query | (Optional) The folder path where the workbook is stored. The default is null. |
+| outStorageName | String | Query | Output file Storage Name. |
+| fontsLocation | String | Query | Use Custom fonts. |
+| AutoRowsFit | Boolean | Query | (Optional) Autofits all rows in worksheets. |
+| AutoColumnsFit | Boolean | Query | (Optional) Autofits all columns in worksheets. |
+| region | String | Query | Spreadsheet region/language setting (e.g., `en-US`, `fr-FR`). Influences number formatting, date parsing, and locale‑specific behavior. |
+| password | String | Query | The password for opening spreadsheet file. |
 ### Response
 
 ```json
@@ -57,36 +57,6 @@ Content-Disposition: attachment; filename="converted.pdf"
 Content-Length: 8423
 ```
 
-**Success Response (200 OK)**  
-Returns the converted file as a binary stream.
-
-- `Content-Type`: MIME type of the output format (e.g., `application/pdf`, `application/vnd.openxmlformats-officedocument.spreadsheetml.sheet`)
-- `Content-Disposition`: `attachment; filename="output.pdf"`
-
-**Example Response Headers**
-
-### Error Responses
-
-- **400 Bad Request**: Invalid URL, unsupported format, or invalid file structure.
-- **401 Unauthorized**: Authentication failed or credentials missing.
-- **404 Not Found**: Source file not found or inaccessible.
-- **500 Server Error**: Conversion failed due to internal anomaly (e.g., corrupted input, unsupported macro).
-
-### Supported Output Formats
-
-| Format                                                                | Description                       |
-| --------------------------------------------------------------------- | --------------------------------- |
-| `XLS`, `XLSX`, `XLSB`, `XLSM`, `XLT`, `XLTX`, `XLTM`, `XLSAM`, `XLAM` | Microsoft Excel formats (95–2021) |
-| `CSV`, `TSV`                                                          | Comma/tab-separated values        |
-| `TXT`                                                                 | Plain text (delimited)            |
-| `HTML`, `MHTML`, `XHTML`                                              | Web formats                       |
-| `ODS`, `OTS`, `SXC`, `FODS`                                           | OpenDocument formats              |
-| `Numbers`                                                             | Apple Numbers documents           |
-| `JSON`, `XML`, `SQL`, `Markdown`, `DIF`, `DBF`, `XML`                 | Data interchange & markup formats |
-| `PDF`, `XPS`, `SVG`, `TIFF`, `PNG`, `BMP`, `EMF`, `JPEG`, `GIF`       | Document & image formats          |
-| `DOCX`, `PPTX`                                                        | Word & PowerPoint documents       |
-| `EPUB`, `AZW3`                                                        | E-book formats                    |
-
 ### Error Responses
 
 | Code  | Meaning               | Description                                                                  |
@@ -98,29 +68,7 @@ Returns the converted file as a binary stream.
 | `404` | Not Found             | Source file not found or inaccessible (for cloud-stored paths).              |
 | `500` | Internal Server Error | Unexpected server error during conversion.                                   |
 
-## Use Cases
-
-- **Legacy System Migration**: Bulk convert XLS files to XLSX for modern Excel compatibility.
-- **Archive Standardization**: Normalize heterogeneous formats (XLS, ODS, CSV) to a single archival format (e.g., PDF/A or XLSX).
-- **Office Suite Interoperability**: Convert Excel files to ODS, Numbers, or CSV for LibreOffice, Google Sheets, or Apple Numbers.
-- **Data Ingestion**: Export to CSV, JSON, or XML for database or ETL pipeline ingestion.
-- **Web Publishing**: Generate HTML or PDF reports directly from Excel models.
-
-## Key Features & Benefits
-
-- ✅ **Cloud-Native Conversion**: Process local files without uploading to cloud storage.
-- ✅ **Reduced Resource Burden**: No need to store intermediate files in the cloud.
-- ✅ **Format Versatility**: Support for 40+ input and output formats.
-- ✅ **Simplified Workflow**: End-to-end conversion in a single API call.
-- ✅ **Data Fidelity**: Preserves formatting, formulas, charts, and embedded objects.
-
-## How to Use the Convert Spreadsheet API with SDKs?
-
-### Convert Spreadsheet API Specification
-
-The <a href="https://reference.aspose.cloud/cells/?urls.primaryName=API+v4#/Conversion/ConvertSpreadsheet" rel="noopener noreferrer">Convert Spreadsheet API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
-
-### cURL Request
+### Example Request (cURL)
 
 ```bash
 curl -X PUT "https://api.aspose.cloud/v4.0/cells/convert?format=pdf&region=en-US" \
@@ -236,6 +184,28 @@ result, _, err := api.CellsConvertSpreadsheet(
 
 {{</tab>}}
 {{< /tabs >}}
+
+### Example Response
+Returns the converted file as a binary stream.
+
+- `Content-Type`: MIME type of the output format (e.g., `application/pdf`, `application/vnd.openxmlformats-officedocument.spreadsheetml.sheet`)
+- `Content-Disposition`: `attachment; filename="output.pdf"`
+
+**Example Response Headers**
+
+## Where should you use the Convert Spreadsheet API?
+
+- **Legacy System Migration**: Bulk convert XLS files to XLSX for modern Excel compatibility.
+- **Archive Standardization**: Normalize heterogeneous formats (XLS, ODS, CSV) to a single archival format (e.g., PDF/A or XLSX).
+- **Office Suite Interoperability**: Convert Excel files to ODS, Numbers, or CSV for LibreOffice, Google Sheets, or Apple Numbers.
+- **Data Ingestion**: Export to CSV, JSON, or XML for database or ETL pipeline ingestion.
+- **Web Publishing**: Generate HTML or PDF reports directly from Excel models.
+
+## How to Use the Convert Spreadsheet API with SDKs?
+
+### API Specification
+
+The <a href="https://reference.aspose.cloud/cells/?urls.primaryName=API+v4#/Conversion/ConvertSpreadsheet" rel="noopener noreferrer">Convert Spreadsheet API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 
 ### Use Aspose.Cells Cloud SDKs
 

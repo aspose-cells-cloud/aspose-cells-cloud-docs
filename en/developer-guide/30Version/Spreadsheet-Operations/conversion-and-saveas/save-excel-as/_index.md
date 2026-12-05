@@ -24,24 +24,24 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The workbook name. |
-| newfilename | query | String | newfilename to save the result.The `newfilename` should encompass both the filename and extension. |
-| saveOptions | httpbody | Class | - |
-| isAutoFitRows | query | Boolean | Indicates if Autofit rows in workbook. |
-| isAutoFitColumns | query | Boolean | Indicates if Autofit columns in workbook. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
-| outStorageName | query | String | The storage name where the output file is situated. |
-| checkExcelRestriction | query | Boolean | Whether check restriction of excel file when user modify cells related objects. |
-| region | query | String | The regional settings for workbook. |
-| pageWideFitOnPerSheet | query | Boolean | The page wide fit on worksheet. |
-| pageTallFitOnPerSheet | query | Boolean | The page tall fit on worksheet. |
-| onePagePerSheet | query | Boolean | - |
-| FontsLocation | query | String | Use Custom fonts. |
-| sheetName | query | string | Name of the worksheet to convert. |
-| pageIndex | query | string | Index of the page to convert within the specified worksheet (requires `sheetName`). |
+| name | String | Path | The workbook name. |
+| newfilename | String | Query | newfilename to save the result.The `newfilename` should encompass both the filename and extension. |
+| saveOptions | Class | Body | - |
+| isAutoFitRows | Boolean | Query | Indicates if Autofit rows in workbook. |
+| isAutoFitColumns | Boolean | Query | Indicates if Autofit columns in workbook. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
+| outStorageName | String | Query | The storage name where the output file is situated. |
+| checkExcelRestriction | Boolean | Query | Whether check restriction of excel file when user modify cells related objects. |
+| region | String | Query | The regional settings for workbook. |
+| pageWideFitOnPerSheet | Boolean | Query | The page wide fit on worksheet. |
+| pageTallFitOnPerSheet | Boolean | Query | The page tall fit on worksheet. |
+| onePagePerSheet | Boolean | Query | - |
+| FontsLocation | String | Query | Use Custom fonts. |
+| sheetName | string | Query | Name of the worksheet to convert. |
+| pageIndex | string | Query | Index of the page to convert within the specified worksheet (requires `sheetName`). |
 
 **Sample request body (JSON part of multipart request)**
 {
@@ -85,7 +85,7 @@ The API returns a `SaveResponse` object.
 
 ## How to Use the Post Workbook Save as API with SDKs?
 
-### Post Workbook Save as API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Conversion/PostWorkbookSaveAs" rel="noopener noreferrer">Post Workbook Save as API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

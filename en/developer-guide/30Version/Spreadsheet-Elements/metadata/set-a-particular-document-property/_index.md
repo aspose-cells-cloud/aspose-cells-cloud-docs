@@ -14,18 +14,18 @@ The **Update (Set) Document Property** operation lets you create a new document 
 PUT https://api.aspose.cloud/v3.0/cells/{name}/documentproperties
 ```
 
-### **Security and Authentication**
+### Security and Authentication
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer" target="_blank">JWT token-based authentication</a>.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Required | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Required | Description |
 |---|---|---|---|---|
-| name | path | String |  | The workbook name. |
-| property | httpbody | Class |  | Get or set the value of the property. |
-| folder | query | String |  | The folder where the file is situated. |
-| storageName | query | String |  | The storage name where the file is situated. |
+| name | String | Path |  | The workbook name. |
+| property | Class | Body |  | Get or set the value of the property. |
+| folder | String | Query |  | The folder where the file is situated. |
+| storageName | String | Query |  | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -47,31 +47,6 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-### Request Body – Document Property Object
-
-```json
-{
-  "Name": "author",
-  "Value": "aspose",
-  "BuiltIn": "false",
-  "Link": {
-    "Href": "https://docs.aspose.cloud/cells/authoring-guide",
-    "Rel": "self",
-    "Title": "Author link",
-    "Type": "text/html"
-  }
-}
-```
-
-| Field       | Type   | Required | Description                                                         |
-| ----------- | ------ | -------- | ------------------------------------------------------------------- |
-| **Name**    | string | ✅       | Property name (e.g., `author`).                                     |
-| **Value**   | string | ✅       | Property value.                                                     |
-| **BuiltIn** | string | ❌       | Indicates whether the property is built‑in (`"true"` or `"false"`). |
-| **Link**    | object | ❌       | Hyperlink information (`Href`, `Rel`, `Title`, `Type`).             |
-
-> **Note**: Field naming conventions vary by SDK language (e.g., `BuiltIn` in JSON vs `builtIn` in Node.js). Always consult the SDK’s type definitions for correct casing and naming.
-
 ### Error Responses
 
 | Code | Meaning               | Description                                                  |
@@ -82,13 +57,7 @@ Content-Type: application/json
 | 413  | Payload Too Large     | Request body exceeds size limit.                             |
 | 500  | Internal Server Error | Unexpected server error.                                     |
 
-## How to Use the Put Document Property API with SDKs?
-
-### Put Document Property API Specification
-
-The <a href="https://reference.aspose.cloud/cells/#/Properties/PutDocumentProperty" rel="noopener noreferrer">Put Document Property API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
-
-**cURL Example**
+### Example Request (cURL)
 
 ```bash
 curl -v "https://api.aspose.cloud/v3.0/cells/test.xlsx/documentproperties/author?folder=Docs&storageName=MyStorage" \
@@ -118,15 +87,11 @@ curl -v "https://api.aspose.cloud/v3.0/cells/test.xlsx/documentproperties/author
 }
 ```
 
-### Error Responses
+## How to Use the Put Document Property API with SDKs?
 
-| Code | Meaning               | Description                                                              |
-| ---- | --------------------- | ------------------------------------------------------------------------ |
-| 200  | OK                    | The request completed successfully.                                      |
-| 400  | Bad Request           | The request is malformed or one or more parameters are invalid.          |
-| 401  | Unauthorized          | Authentication failed, or the JWT token is missing or expired.           |
-| 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
-| 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
+### API Specification
+
+The <a href="https://reference.aspose.cloud/cells/#/Properties/PutDocumentProperty" rel="noopener noreferrer">Put Document Property API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 
 ### Use Aspose.Cells Cloud SDKs
 

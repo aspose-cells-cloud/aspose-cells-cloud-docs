@@ -20,7 +20,7 @@ The request is an HTTP request with multipart content (see [RFC 2046](http:/
 POST https://api.aspose.cloud/v3.0/cells/{name}/importdata
 ```
 
-### **Security and Authentication**
+### Security and Authentication
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
@@ -28,14 +28,14 @@ The important parameters are described in the following table:
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| importOption | httpbody | Class | Import option. They are include of ImportCSVDataOption, ImportBatchDataOption, ImportPictureOption, ImportStringArrayOption, Import2DimensionStringArrayOption, and so on. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
-| region | query | String | The regional settings for workbook. |
-| FontsLocation | query | String | Use Custom fonts. |
+| name | String | Path | The file name. |
+| importOption | Class | Body | Import option. They are include of ImportCSVDataOption, ImportBatchDataOption, ImportPictureOption, ImportStringArrayOption, Import2DimensionStringArrayOption, and so on. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
+| region | String | Query | The regional settings for workbook. |
+| FontsLocation | String | Query | Use Custom fonts. |
 ### Response
 
 ```json
@@ -68,36 +68,9 @@ Content-Type: application/json
 | 413 | Payload Too Large | The uploaded file exceeds the allowed size limit. |
 | 500 | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-### **Import2DimensionStringArrayOption**
-
-| Parameter Name       | Type                | Description                                                                   |
-| -------------------- | ------------------- | ----------------------------------------------------------------------------- |
-| FirstRow             | int                 | Zero‑based index of the row where the import starts.                          |
-| FirstColumn          | int                 | Zero‑based index of the column where the import starts.                       |
-| Data                 | String[,]           | Two‑dimensional array containing the string values to be imported.            |
-| DestinationWorksheet | string              | Name of the worksheet that will receive the imported data.                    |
-| IsInsert             | string (true/false) | If **true**, the data is inserted and existing cells are shifted accordingly. |
-| ImportDataType       | string              | Specifies the data type; for this operation use `TwoDimensionStringArray`.    |
-| Source               | FileSource          | Indicates the data file location when the `BatchData` parameter is null.      |
-
-### Example Request Body
-
-```json
-{
-  "Data": [
-    ["1.0", "2.9"],
-    ["2.0", "2.1"]
-  ],
-  "DestinationWorksheet": "Sheet2",
-  "FirstRow": 1,
-  "FirstColumn": 1,
-  "ImportDataType": "TwoDimensionStringArray"
-}
-```
-
 ## How to Use the Post Import Data API with SDKs?
 
-### Post Import Data API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/DataProcessing/PostImportData" rel="noopener noreferrer">Post Import Data API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

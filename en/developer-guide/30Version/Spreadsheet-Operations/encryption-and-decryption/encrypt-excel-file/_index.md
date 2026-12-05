@@ -24,19 +24,19 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Required | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Required | Description |
 |---|---|---|---|---|
-| name | path | String |  | The file name. |
-| encryption | httpbody | Class |  | WorkbookEncryptionRequestEncryption parameters. |
-| folder | query | String |  | The folder where the file is situated. |
-| storageName | query | String |  | The storage name where the file is situated. |
-| EncryptionType | body | string | ✓ | Encryption algorithm. See the table below for supported values and their meanings. |
-| KeyLength | body | integer | ✗ | Length of the encryption key in bits (ignored for `XOR` and `Compatible`). |
-| Password | body | string | ✓ | Password used for encryption. |
-| XOR | body | Simple XOR algorithm (legacy, low security). |  | Simple XOR algorithm (legacy, low security). |
-| Compatible | body | Excel 97‑2003 compatible encryption (40‑bit). |  | Excel 97‑2003 compatible encryption (40‑bit). |
-| EnhancedCryptographicProviderV1 | body | AES‑128 with SHA‑1 hash. |  | AES‑128 with SHA‑1 hash. |
-| StrongCryptographicProvider | body | AES‑256 with SHA‑512 hash (strongest). |  | AES‑256 with SHA‑512 hash (strongest). |
+| name | String | Path |  | The file name. |
+| encryption | Class | Body |  | WorkbookEncryptionRequestEncryption parameters. |
+| folder | String | Query |  | The folder where the file is situated. |
+| storageName | String | Query |  | The storage name where the file is situated. |
+| EncryptionType | string | Body | ✓ | Encryption algorithm. See the table below for supported values and their meanings. |
+| KeyLength | integer | Body | ✗ | Length of the encryption key in bits (ignored for `XOR` and `Compatible`). |
+| Password | string | Body | ✓ | Password used for encryption. |
+| XOR | Simple XOR algorithm (legacy, low security). | Body |  | Simple XOR algorithm (legacy, low security). |
+| Compatible | Excel 97‑2003 compatible encryption (40‑bit). | Body |  | Excel 97‑2003 compatible encryption (40‑bit). |
+| EnhancedCryptographicProviderV1 | AES‑128 with SHA‑1 hash. | Body |  | AES‑128 with SHA‑1 hash. |
+| StrongCryptographicProvider | AES‑256 with SHA‑512 hash (strongest). | Body |  | AES‑256 with SHA‑512 hash (strongest). |
 ### Response
 
 ```json
@@ -71,7 +71,7 @@ Content-Type: application/json
 
 ## How to Use the Post Encrypt Workbook API with SDKs?
 
-### Post Encrypt Workbook API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Protection/PostEncryptWorkbook" rel="noopener noreferrer">Post Encrypt Workbook API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

@@ -25,24 +25,24 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| File | formdata | File | File to upload |
-| format | query | String | The format to convert(CSV/XLS/HTML/MHTML/ODS/PDF/XML/TXT/TIFF/XLSB/XLSM/XLSX/XLTM/XLTX/XPS/PNG/JPG/JPEG/GIF/EMF/BMP/MD[Markdown]/Numbers). |
-| password | query | String | The password needed to open an Excel file. |
-| outPath | query | String | Path to save the result. If it's a single file, the `outPath` should encompass both the filename and extension. In the case of multiple files, the `outPath` should only include the folder. |
-| storageName | query | String | The storage name where the file is situated. |
-| checkExcelRestriction | query | Boolean | Whether check restriction of excel file when user modify cells related objects. |
-| streamFormat | query | String | The format of the input file stream. |
-| region | query | String | The regional settings for workbook. |
-| pageWideFitOnPerSheet | query | Boolean | The page wide fit on worksheet. |
-| pageTallFitOnPerSheet | query | Boolean | The page tall fit on worksheet. |
-| sheetName | query | String | Convert the specified worksheet. |
-| pageIndex | query | Integer | Convert the specified page  of worksheet, sheetName is required. |
-| onePagePerSheet | query | Boolean | When converting to PDF format, one page per sheet. |
-| AutoRowsFit | query | Boolean | Auto-fits all rows in this workbook. |
-| AutoColumnsFit | query | Boolean | Auto-fits the columns width in this workbook. |
-| FontsLocation | query | String | Use Custom fonts. |
+| File | File | FormData | File to upload |
+| format | String | Query | The format to convert(CSV/XLS/HTML/MHTML/ODS/PDF/XML/TXT/TIFF/XLSB/XLSM/XLSX/XLTM/XLTX/XPS/PNG/JPG/JPEG/GIF/EMF/BMP/MD[Markdown]/Numbers). |
+| password | String | Query | The password needed to open an Excel file. |
+| outPath | String | Query | Path to save the result. If it's a single file, the `outPath` should encompass both the filename and extension. In the case of multiple files, the `outPath` should only include the folder. |
+| storageName | String | Query | The storage name where the file is situated. |
+| checkExcelRestriction | Boolean | Query | Whether check restriction of excel file when user modify cells related objects. |
+| streamFormat | String | Query | The format of the input file stream. |
+| region | String | Query | The regional settings for workbook. |
+| pageWideFitOnPerSheet | Boolean | Query | The page wide fit on worksheet. |
+| pageTallFitOnPerSheet | Boolean | Query | The page tall fit on worksheet. |
+| sheetName | String | Query | Convert the specified worksheet. |
+| pageIndex | Integer | Query | Convert the specified page  of worksheet, sheetName is required. |
+| onePagePerSheet | Boolean | Query | When converting to PDF format, one page per sheet. |
+| AutoRowsFit | Boolean | Query | Auto-fits all rows in this workbook. |
+| AutoColumnsFit | Boolean | Query | Auto-fits the columns width in this workbook. |
+| FontsLocation | String | Query | Use Custom fonts. |
 ### Response
 
 ```json
@@ -83,56 +83,9 @@ Content-Disposition: attachment; filename="result"
 
 These endpoints are publicly accessible and can be called directly from a web browser or any HTTP client.
 
-### cURL Examples
-
-{{< tabs tabTotal="3" tabID="11" tabName11="convert" tabName12="saveas" tabName13="export">}}
-
-{{< tab tabNum="11" >}}
-
-```bash
-curl -v "https://api.aspose.cloud/v3.0/cells/convert?format=tiff" \
-     -X PUT \
-     -d '{"File":{"Name":"book1.xlsx","Data":"<base64‑content>"},"SaveFormat":"tiff"}' \
-     -H "Content-Type: application/json" \
-     -H "Accept: application/json" \
-     -H "Authorization: Bearer <jwt token>"
-```
-
-{{< /tab >}}
-{{< tab tabNum="12" >}}
-
-```bash
-curl -v "https://api.aspose.cloud/v3.0/cells/book1.xlsx/saveas?newfilename=book1.tiff" \
-     -X POST \
-     -d '{"SaveFormat":"tiff","ImageFormat":"tiff"}' \
-     -H "Content-Type: application/json" \
-     -H "Accept: application/json" \
-     -H "Authorization: Bearer <jwt token>"
-```
-
-{{< /tab >}}
-{{< tab tabNum="13" >}}
-
-```bash
-curl -v "https://api.aspose.cloud/v3.0/cells/book1.xlsx?format=tiff" \
-     -X GET \
-     -H "Authorization: Bearer <jwt token>"
-```
-
-{{< /tab >}}
-{{< /tabs >}}
-
-> **Note:**
->
-> - The **Convert** request body must contain the file (or a reference to a stored file) and the desired `SaveFormat`.
-> - The **Export** request does not require a request body; the format is supplied via the query string (`format=tiff`).
-
-
-When an error occurs, the API returns a JSON payload with `Code`, `Message`, and optionally `Description`.
-
 ## How to Use the Put Convert Workbook API with SDKs?
 
-### Put Convert Workbook API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Conversion/PutConvertWorkbook" rel="noopener noreferrer">Put Convert Workbook API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

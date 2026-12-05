@@ -24,17 +24,17 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The workbook name. |
-| sheetName | path | String | The worksheet name. |
-| range | query | String | Represents the range to which the specified AutoFilter applies. |
-| fieldIndex | query | Integer | The integer offset of the field on which you want to base the filter (from the left of the list; the leftmost field is field 0). |
-| dynamicFilterType | query | String | Dynamic filter type. |
-| matchBlanks | query | Boolean | Match all blank cell in the list. |
-| refresh | query | Boolean | Refresh auto filters to hide or unhide the rows. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
+| name | String | Path | The workbook name. |
+| sheetName | String | Path | The worksheet name. |
+| range | String | Query | Represents the range to which the specified AutoFilter applies. |
+| fieldIndex | Integer | Query | The integer offset of the field on which you want to base the filter (from the left of the list; the leftmost field is field 0). |
+| dynamicFilterType | String | Query | Dynamic filter type. |
+| matchBlanks | Boolean | Query | Match all blank cell in the list. |
+| refresh | Boolean | Query | Refresh auto filters to hide or unhide the rows. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -66,50 +66,7 @@ Content-Type: application/json
 | 404 | Not Found | The requested workbook, worksheet, or resource was not found. |
 | 500 | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-## Supported Dynamic Filter Types
-
-| Value          | Meaning                                            |
-| -------------- | -------------------------------------------------- |
-| `BelowAverage` | Rows whose value is below the column’s average.    |
-| `AboveAverage` | Rows whose value is above the column’s average.    |
-| `Tomorrow`     | Rows with dates equal to tomorrow’s date.          |
-| `Yesterday`    | Rows with dates equal to yesterday’s date.         |
-| `NextWeek`     | Rows with dates falling in the next calendar week. |
-| `LastMonth`    | Rows with dates from the previous month.           |
-| `ThisYear`     | Rows with dates occurring in the current year.     |
-
-### Response
-
-```json
-[
-  {
-    "Name": "CellsCloudResponse",
-    "DataType": {
-      "Identifier": "Class",
-      "Reference": "CellsCloudResponse"
-    }
-  }
-]
-```
-
-**Sample response headers**
-
-```http
-HTTP/1.1 200 OK
-Content-Type: application/json
-```
-
-### Error Responses
-
-| Code | Meaning               | Description                                                              |
-| ---- | --------------------- | ------------------------------------------------------------------------ |
-| 200  | OK                    | The request completed successfully.                                      |
-| 400  | Bad Request           | The request is malformed or one or more parameters are invalid.          |
-| 401  | Unauthorized          | Authentication failed, or the JWT token is missing or expired.           |
-| 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
-| 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
-
-## Example Request (cURL)
+### Example Request (cURL)
 
 ```bash
 curl -v "https://api.aspose.cloud/v3.0/cells/Book1.xlsx/worksheets/Sheet1/autoFilter/dynamicFilter?range=A1:B1&fieldIndex=0&dynamicFilterType=BelowAverage&matchBlanks=true" \
@@ -120,7 +77,7 @@ curl -v "https://api.aspose.cloud/v3.0/cells/Book1.xlsx/worksheets/Sheet1/autoFi
   -d '{}'   # PUT request has an empty JSON body
 ```
 
-## Example Response
+### Example Response
 
 ```json
 {
@@ -132,7 +89,7 @@ curl -v "https://api.aspose.cloud/v3.0/cells/Book1.xlsx/worksheets/Sheet1/autoFi
 
 ## How to Use the Put Worksheet Dynamic Filter API with SDKs?
 
-### Put Worksheet Dynamic Filter API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/AutoFilter/PutWorksheetDynamicFilter" rel="noopener noreferrer">Put Worksheet Dynamic Filter API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

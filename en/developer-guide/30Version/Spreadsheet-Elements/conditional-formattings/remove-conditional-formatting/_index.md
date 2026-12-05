@@ -12,10 +12,6 @@ ArticleTitle: "Delete Conditional Formatting in Excel via Aspose.Cells Cloud RES
 ---
 The **DeleteWorksheetConditionalFormatting** API (`DELETE https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/conditionalFormattings/{index}`) removes a specific conditional formatting rule from a worksheet in an Excel workbook stored in Aspose.Cells Cloud storage, using the zero-based index of the rule; this operation supports automation workflows by enabling developers to programmatically delete formatting rules—such as those highlighting values above a threshold—without manually editing the workbook.
 
-## Background
-
-Conditional formatting lets you apply visual styles to cells that meet specific criteria (e.g., highlight values greater than a threshold). In automation scenarios you may need to remove an existing rule. This endpoint deletes a conditional‑formatting rule from a worksheet in an Excel workbook stored in Aspose Cloud storage.
-
 ## The Delete Worksheet Conditional Formatting Web API
 
 ```http
@@ -28,13 +24,13 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| sheetName | path | String | The worksheet name. |
-| index | path | Integer | Gets the Conditional Formatting element at the specified index. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
+| name | String | Path | The file name. |
+| sheetName | String | Path | The worksheet name. |
+| index | Integer | Path | Gets the Conditional Formatting element at the specified index. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -66,13 +62,7 @@ Content-Type: application/json
 | 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
 | 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-## How to Use the Delete Worksheet Conditional Formatting API with SDKs?
-
-### Delete Worksheet Conditional Formatting API Specification
-
-The <a href="https://reference.aspose.cloud/cells/#/ConditionalFormattings/DeleteWorksheetConditionalFormatting" rel="noopener noreferrer">Delete Worksheet Conditional Formatting API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
-
-**cURL Example**
+### Example Request (cURL)
 
 ```bash
 curl -v "https://api.aspose.cloud/v3.0/cells/Book1.xlsx/worksheets/Sheet1/conditionalFormattings/0?folder=MyFolder&storageName=MyStorage" \
@@ -82,14 +72,18 @@ curl -v "https://api.aspose.cloud/v3.0/cells/Book1.xlsx/worksheets/Sheet1/condit
   -H "Authorization: Bearer <jwt token>"
 ```
 
-**Successful Response**
-
 ```json
 {
   "Code": "200",
   "Status": "OK"
 }
 ```
+
+## How to Use the Delete Worksheet Conditional Formatting API with SDKs?
+
+### API Specification
+
+The <a href="https://reference.aspose.cloud/cells/#/ConditionalFormattings/DeleteWorksheetConditionalFormatting" rel="noopener noreferrer">Delete Worksheet Conditional Formatting API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 
 ### Use Aspose.Cells Cloud SDKs
 

@@ -24,16 +24,16 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| sheetName | path | String | The worksheet name. |
-| row | query | Integer | Row index. |
-| column | query | Integer | Column index. |
-| freezedRows | query | Integer | Number of visible rows in top pane, no more than row index. |
-| freezedColumns | query | Integer | Number of visible columns in left pane, no more than column index. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
+| name | String | Path | The file name. |
+| sheetName | String | Path | The worksheet name. |
+| row | Integer | Query | Row index. |
+| column | Integer | Query | Column index. |
+| freezedRows | Integer | Query | Number of visible rows in top pane, no more than row index. |
+| freezedColumns | Integer | Query | Number of visible columns in left pane, no more than column index. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -64,22 +64,10 @@ Content-Type: application/json
 | 404 Not Found             | 404  | Workbook or worksheet not found | `{ "Code": 404, "Message": "File not found" }`           |
 | 500 Internal Server Error | 500  | Unexpected server error         | `{ "Code": 500, "Message": "Internal server error" }`    |
 
-The request parameters are:
-
-| Parameter Name | Type    | Location | Description                                         |
-| -------------- | ------- | -------- | --------------------------------------------------- |
-| name           | string  | path     | The name of the workbook file.                      |
-| sheetName      | string  | path     | The name of the worksheet where panes are frozen.   |
-| row            | integer | query    | Zero‑based index of the first **unfrozen** row.     |
-| column         | integer | query    | Zero‑based index of the first **unfrozen** column.  |
-| frozenRows     | integer | query    | Number of rows to freeze starting from the top.     |
-| frozenColumns  | integer | query    | Number of columns to freeze starting from the left. |
-| folder         | string  | query    | Folder path in storage where the workbook resides.  |
-| storageName    | string  | query    | Name of the storage service.                        |
 
 ## How to Use the Put Worksheet Freeze Panes API with SDKs?
 
-### Put Worksheet Freeze Panes API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Worksheets/PutWorksheetFreezePanes" rel="noopener noreferrer">Put Worksheet Freeze Panes API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

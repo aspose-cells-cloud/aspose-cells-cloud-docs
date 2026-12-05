@@ -12,14 +12,6 @@ ArticleTitle: "Add CellArea to Conditional Formatting in Aspose.Cells Cloud REST
 ---
 The **PutWorksheetFormatConditionArea** API (`PUT https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/conditionalFormattings/{index}/area`) enables developers to assign a specific cell range—defined by the `cellArea` query parameter—to an existing conditional formatting rule in a worksheet via Aspose.Cells Cloud. This operation supports precise control over where formatting is applied, ensuring dynamic reports and data visualizations remain accurate and relevant to the intended data subset.
 
-## Why This Matters
-
-CellArea defines the exact range of cells affected by a conditional format—critical for dynamic reporting in Excel workbooks. Accurately assigning or updating cell ranges ensures formatting applies only where intended, preventing errors in data visualization and analysis.
-
-## Add CellArea to Conditional Formatting
-
-**Summary** – Adds a cell area (e.g., `A1:C3`) to an existing conditional‑formatting rule in a worksheet via the Aspose.Cells Cloud REST API v3.0.
-
 ## The Put Worksheet Format Condition Area Web API
 
 ```http
@@ -32,14 +24,14 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Required | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Required | Description |
 |---|---|---|---|---|
-| name | path | String |  | The file name. |
-| sheetName | path | String |  | The worksheet name. |
-| index | path | Integer |  | Gets the Conditional Formatting element at the specified index. |
-| cellArea | query | String |  | Adds a conditional formatted cell range. |
-| folder | query | String |  | The folder where the file is situated. |
-| storageName | query | String |  | The storage name where the file is situated. |
+| name | String | Path |  | The file name. |
+| sheetName | String | Path |  | The worksheet name. |
+| index | Integer | Path |  | Gets the Conditional Formatting element at the specified index. |
+| cellArea | String | Query |  | Adds a conditional formatted cell range. |
+| folder | String | Query |  | The folder where the file is situated. |
+| storageName | String | Query |  | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -63,16 +55,6 @@ Content-Type: application/json
 
 ### Error Responses
 
-| Code | Meaning               | Description                                                              |
-| ---- | --------------------- | ------------------------------------------------------------------------ |
-| 200  | OK                    | The request completed successfully.                                      |
-| 400  | Bad Request           | The request is malformed or one or more parameters are invalid.          |
-| 401  | Unauthorized          | Authentication failed, or the JWT token is missing or expired.           |
-| 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
-| 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
-
-### Error Responses
-
 | Code | Meaning               | Description                                                     |
 | ---- | --------------------- | --------------------------------------------------------------- |
 | 200  | OK                    | CellArea added successfully; response contains updated details. |
@@ -82,15 +64,7 @@ Content-Type: application/json
 | 413  | Payload Too Large     | Request exceeds size limits.                                    |
 | 500  | Internal Server Error | Unexpected server error.                                        |
 
-## How to Use the Put Worksheet Format Condition Area API with SDKs?
-
-### Put Worksheet Format Condition Area API Specification
-
-The <a href="https://reference.aspose.cloud/cells/#/ConditionalFormattings/PutWorksheetFormatConditionArea" rel="noopener noreferrer">Put Worksheet Format Condition Area API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
-
-> **Before running examples**, replace `<YOUR_APP_SID>` and `<YOUR_APP_KEY>` with your credentials from the [Aspose Cloud Dashboard](https://dashboard.aspose.cloud/).
-
-### cURL Example
+### Example Request (cURL)
 
 ```bash
 curl -v "https://api.aspose.cloud/v3.0/cells/Book1.xlsx/worksheets/Sheet1/conditionalFormattings/0/area?cellArea=A1:C3" \
@@ -123,6 +97,14 @@ curl -v "https://api.aspose.cloud/v3.0/cells/Book1.xlsx/worksheets/Sheet1/condit
 | `StartColumn` | int  | Zero‑based index of the first column. |
 | `EndRow`      | int  | Zero‑based index of the last row.     |
 | `EndColumn`   | int  | Zero‑based index of the last column.  |
+
+## How to Use the Put Worksheet Format Condition Area API with SDKs?
+
+### API Specification
+
+The <a href="https://reference.aspose.cloud/cells/#/ConditionalFormattings/PutWorksheetFormatConditionArea" rel="noopener noreferrer">Put Worksheet Format Condition Area API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
+
+> **Before running examples**, replace `<YOUR_APP_SID>` and `<YOUR_APP_KEY>` with your credentials from the [Aspose Cloud Dashboard](https://dashboard.aspose.cloud/).
 
 ### Use Aspose.Cells Cloud SDKs
 

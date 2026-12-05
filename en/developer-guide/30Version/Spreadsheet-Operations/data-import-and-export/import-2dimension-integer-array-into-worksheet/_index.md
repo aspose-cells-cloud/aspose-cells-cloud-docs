@@ -22,20 +22,20 @@ The important parameters are described in the following table:
 POST https://api.aspose.cloud/v3.0/cells/{name}/importdata
 ```
 
-### **Security and Authentication**
+### Security and Authentication
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| importOption | httpbody | Class | Import option. They are include of ImportCSVDataOption, ImportBatchDataOption, ImportPictureOption, ImportStringArrayOption, Import2DimensionStringArrayOption, and so on. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
-| region | query | String | The regional settings for workbook. |
-| FontsLocation | query | String | Use Custom fonts. |
+| name | String | Path | The file name. |
+| importOption | Class | Body | Import option. They are include of ImportCSVDataOption, ImportBatchDataOption, ImportPictureOption, ImportStringArrayOption, Import2DimensionStringArrayOption, and so on. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
+| region | String | Query | The regional settings for workbook. |
+| FontsLocation | String | Query | Use Custom fonts. |
 ### Response
 
 ```json
@@ -68,36 +68,9 @@ Content-Type: application/json
 | 413 | Payload Too Large | The uploaded file exceeds the allowed size limit. |
 | 500 | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-### **Import2DimensionIntegerArrayOption**
-
-| Parameter Name       | Type       | Description                                                                                                                                                                                  |
-| -------------------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| FirstRow             | int        | The 1‑based index of the first row where the data will be placed.                                                                                                                            |
-| FirstColumn          | int        | The 1‑based index of the first column where the data will be placed.                                                                                                                         |
-| Data                 | Integer[,] | Two‑dimensional integer array containing the values to import.                                                                                                                               |
-| DestinationWorksheet | string     | Name of the destination worksheet.                                                                                                                                                           |
-| IsInsert             | string     | `"true"` to insert the data (shifting existing cells), `"false"` to overwrite existing cells.                                                                                                |
-| ImportDataType       | string     | Specifies the data format. Supported values: `IntArray`, `DoubleArray`, `StringArray`, `TwoDimensionIntArray`, `TwoDimensionDoubleArray`, `TwoDimensionStringArray`, `BatchData`, `csvData`. |
-| Source               | FileSource | Indicates the data file location when the `BatchData` parameter is `null`.                                                                                                                   |
-
-### **Example**
-
-```json
-{
-  "Data": [
-    [1, 2],
-    [3, 4]
-  ],
-  "DestinationWorksheet": "Sheet2",
-  "FirstRow": 4,
-  "FirstColumn": 1,
-  "ImportDataType": "TwoDimensionIntArray"
-}
-```
-
 ## How to Use the Post Import Data API with SDKs?
 
-### Post Import Data API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/DataProcessing/PostImportData" rel="noopener noreferrer">Post Import Data API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

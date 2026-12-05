@@ -28,14 +28,14 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| sheetName | path | String | The worksheet name. |
-| firstIndex | query | Integer | The first column index to be operated. |
-| lastIndex | query | Integer | The last column index to be operated. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
+| name | String | Path | The file name. |
+| sheetName | String | Path | The worksheet name. |
+| firstIndex | Integer | Query | The first column index to be operated. |
+| lastIndex | Integer | Query | The last column index to be operated. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -67,23 +67,7 @@ Content-Type: application/json
 | 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
 | 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-## How to Use the Post Ungroup Worksheet Columns API with SDKs?
-
-### Post Ungroup Worksheet Columns API Specification
-
-The <a href="https://reference.aspose.cloud/cells/#/Cells/PostUngroupWorksheetColumns" rel="noopener noreferrer">Post Ungroup Worksheet Columns API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
-
-### ReqcURLuest Example
-
-```bash
-curl -X POST "https://api.aspose.cloud/v3.0/cells/test.xlsx/worksheets/Sheet1/cells/columns/ungroup?firstIndex=1&lastIndex=5" \
-     -H "Authorization: Bearer <YOUR_ACCESS_TOKEN>" \
-     -H "Accept: application/json"
-```
-
-Replace `<YOUR_ACCESS_TOKEN>` with your valid JWT token.
-
-**Success Response (200 OK)**
+### Example Response
 
 ```json
 {
@@ -98,13 +82,11 @@ Replace `<YOUR_ACCESS_TOKEN>` with your valid JWT token.
 
 The `Columns` object confirms the range of columns that were successfully ungrouped.
 
-### Error Responses
+## How to Use the Post Ungroup Worksheet Columns API with SDKs?
 
-| Field          | Type    | Description                                      |
-| -------------- | ------- | ------------------------------------------------ |
-| `Code`         | integer | HTTP status code (e.g., `400`, `401`).           |
-| `Status`       | string  | Short error description (e.g., `"Bad Request"`). |
-| `ErrorMessage` | string  | Detailed error message.                          |
+### API Specification
+
+The <a href="https://reference.aspose.cloud/cells/#/Cells/PostUngroupWorksheetColumns" rel="noopener noreferrer">Post Ungroup Worksheet Columns API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 
 ### Use Aspose.Cells Cloud SDKs
 

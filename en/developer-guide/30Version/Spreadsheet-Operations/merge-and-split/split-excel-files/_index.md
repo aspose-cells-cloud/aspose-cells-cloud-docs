@@ -18,26 +18,26 @@ This REST API splits an Excel **workbook** into multiple files in different form
 POST https://api.aspose.cloud/v3.0/cells/{name}/split
 ```
 
-### **Security and Authentication**
+### Security and Authentication
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| format | query | String | Split format. |
-| outFolder | query | String | - |
-| from | query | Integer | Start worksheet index. |
-| to | query | Integer | End worksheet index. |
-| horizontalResolution | query | Integer | Image horizontal resolution. |
-| verticalResolution | query | Integer | Image vertical resolution. |
-| splitNameRule | query | String | rule name : sheetname  newguid |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
-| outStorageName | query | String | - |
-### **Response**
+| name | String | Path | The file name. |
+| format | String | Query | Split format. |
+| outFolder | String | Query | - |
+| from | Integer | Query | Start worksheet index. |
+| to | Integer | Query | End worksheet index. |
+| horizontalResolution | Integer | Query | Image horizontal resolution. |
+| verticalResolution | Integer | Query | Image vertical resolution. |
+| splitNameRule | String | Query | rule name : sheetname  newguid |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
+| outStorageName | String | Query | - |
+### Response
 
 ```json
 [
@@ -70,7 +70,7 @@ Content-Type: application/json
 
 ## How to Use the Post Workbook Split API with SDKs?
 
-### Post Workbook Split API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Workbook/PostWorkbookSplit" rel="noopener noreferrer">Post Workbook Split API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

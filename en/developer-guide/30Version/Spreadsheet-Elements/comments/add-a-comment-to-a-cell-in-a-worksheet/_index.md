@@ -17,7 +17,7 @@ Add a comment to a specific cell in a worksheet of an Excel workbook using the A
 PUT https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/comments/{cellName}
 ```
 
-### **Security and Authentication**
+### Security and Authentication
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
@@ -27,23 +27,23 @@ Authorization: Bearer {access_token}
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Required | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Required | Description |
 |---|---|---|---|---|
-| name | path | String |  | The file name. |
-| sheetName | path | String |  | The worksheet name. |
-| cellName | path | String |  | The cell name. |
-| comment | httpbody | Class |  | Comment object. |
-| folder | query | String |  | The folder where the file is situated. |
-| storageName | query | String |  | The storage name where the file is situated. |
-| Author | body | string | optional | Name of the comment author. |
-| HtmlNote | body | string | optional | HTML‑formatted comment text. |
-| Note | body | string | optional | Plain‑text comment. |
-| AutoSize | body | boolean | optional | Auto‑size the comment box. |
-| IsVisible | body | boolean | optional | Show the comment by default. |
-| Width` / `Height | body | number | optional | Size of the comment box (points). |
-| TextHorizontalAlignment | body | string | optional | Horizontal alignment (`Left`, `Center`, `Right`). |
-| TextOrientationType | body | string | optional | Text rotation (`NoRotation`, `Rotate90`, …). |
-| TextVerticalAlignment | body | string | optional | Vertical alignment (`Top`, `Center`, `Bottom`). |
+| name | String | Path |  | The file name. |
+| sheetName | String | Path |  | The worksheet name. |
+| cellName | String | Path |  | The cell name. |
+| comment | Class | Body |  | Comment object. |
+| folder | String | Query |  | The folder where the file is situated. |
+| storageName | String | Query |  | The storage name where the file is situated. |
+| Author | string | Body | optional | Name of the comment author. |
+| HtmlNote | string | Body | optional | HTML‑formatted comment text. |
+| Note | string | Body | optional | Plain‑text comment. |
+| AutoSize | boolean | Body | optional | Auto‑size the comment box. |
+| IsVisible | boolean | Body | optional | Show the comment by default. |
+| Width` / `Height | number | Body | optional | Size of the comment box (points). |
+| TextHorizontalAlignment | string | Body | optional | Horizontal alignment (`Left`, `Center`, `Right`). |
+| TextOrientationType | string | Body | optional | Text rotation (`NoRotation`, `Rotate90`, …). |
+| TextVerticalAlignment | string | Body | optional | Vertical alignment (`Top`, `Center`, `Bottom`). |
 
 The body must contain a **Comment** object in JSON format.
 {
@@ -60,7 +60,7 @@ The body must contain a **Comment** object in JSON format.
 "TextVerticalAlignment": "Top"
 }
 **Comment Object Fields**
-### Response Schema
+### Response
 
 ```json
 [
@@ -79,20 +79,6 @@ The body must contain a **Comment** object in JSON format.
 ```http
 HTTP/1.1 200 OK
 Content-Type: application/json
-```
-
-### Response
-
-```json
-[
-  {
-    "Name": "CommentResponse",
-    "DataType": {
-      "Identifier": "Class",
-      "Reference": "CommentResponse"
-    }
-  }
-]
 ```
 
 ### Error Responses
@@ -121,41 +107,7 @@ The `Comment` object also contains a **link** sub‑object:
 | `Title`   | string | Optional title (may be `null`).              |
 | `Type`    | string | Optional MIME type (may be `null`).          |
 
-### Successful Response Example
-
-```json
-{
-  "Comment": {
-    "CellName": "A1",
-    "Author": "test",
-    "HtmlNote": "<Font Style=\"FONT-WEIGHT: bold;FONT-FAMILY: Tahoma;FONT-SIZE: 9pt;COLOR: #000000;TEXT-ALIGN: left;\">this is a comment</Font>",
-    "Note": "this is a comment",
-    "AutoSize": true,
-    "IsVisible": true,
-    "Width": 10,
-    "Height": 10,
-    "TextHorizontalAlignment": "Left",
-    "TextOrientationType": "NoRotation",
-    "TextVerticalAlignment": "Top",
-    "link": {
-      "Href": "/test.xlsx/worksheets/Sheet1/comments/A1",
-      "Rel": "self",
-      "Title": null,
-      "Type": null
-    }
-  },
-  "Code": 200,
-  "Status": "OK"
-}
-```
-
-## How to Use the Put Worksheet Comment API with SDKs?
-
-### Put Worksheet Comment API Specification
-
-The <a href="https://reference.aspose.cloud/cells/#/Worksheets/PutWorksheetComment" rel="noopener noreferrer">Put Worksheet Comment API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
-
-### cURL Example
+### Example Request (cURL)
 
 ```bash
 curl -v "https://api.aspose.cloud/v3.1/cells/test.xlsx/worksheets/Sheet1/comments/A1" \
@@ -467,6 +419,12 @@ func main() {
 {{< /tab >}}
 
 {{< /tabs >}}
+
+## How to Use the Put Worksheet Comment API with SDKs?
+
+### API Specification
+
+The <a href="https://reference.aspose.cloud/cells/#/Worksheets/PutWorksheetComment" rel="noopener noreferrer">Put Worksheet Comment API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 
 ### Use Aspose.Cells Cloud SDKs
 

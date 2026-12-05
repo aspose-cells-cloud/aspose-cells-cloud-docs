@@ -21,16 +21,16 @@ The **Get Disk Usage** operation returns real‑time storage metrics for your As
 GET https://api.aspose.cloud/v4.0/cells/storage/disc
 ```
 
-### **Security and Authentication**
+### Security and Authentication
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| storageName | query | String | - |
-### **Response**
+| storageName | String | Query | - |
+### Response
 
 ```json
 [
@@ -61,39 +61,9 @@ Content-Type: application/json
 | 404 | Not Found | The requested workbook, worksheet, or resource was not found. |
 | 500 | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-## OpenAPI Specification
-
-The [OpenAPI Specification](https://reference.aspose.cloud/cells/#/StorageController/GetDiskUsage) defines a publicly accessible programming interface and lets you carry out REST interactions directly from a web browser.
-
-You can use the cURL command‑line tool to access Aspose.Cells web services easily. The following example shows how to make calls to the Cloud API with cURL.
-
-{{< tabs tabTotal="2" tabID="11" tabName11="Request" tabName12="Response" >}}
-
-{{< tab tabNum="11" >}}
-
-```bash
-curl -X GET "https://api.aspose.cloud/v4.0/cells/storage/disk?storageName=MyStorage" \
-     -H "Authorization: Bearer YOUR_ACCESS_TOKEN"
-```
-
-{{< /tab >}}
-
-{{< tab tabNum="12" >}}
-
-```json
-{
-  "UsedSize": 12345678,
-  "TotalSize": 10737418240
-}
-```
-
-{{< /tab >}}
-
-{{< /tabs >}}
-
 ## How to Use the Get Disc Usage API with SDKs?
 
-### Get Disc Usage API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/?urls.primaryName=API+v4#/Storage/GetDiscUsage" rel="noopener noreferrer">Get Disc Usage API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

@@ -18,23 +18,23 @@ This REST API converts a spreadsheet file to a PDF‑format file. **Prerequisite
 POST https://api.aspose.cloud/v3.0/cells/convert/pdf
 ```
 
-### **Security and Authentication**
+### Security and Authentication
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| File | formdata | File | File to upload |
-| password | query | String | The password needed to open an Excel file. |
-| checkExcelRestriction | query | Boolean | Whether check restriction of excel file when user modify cells related objects. |
-| region | query | String | The regional settings for workbook. |
-| FontsLocation | query | String | Use Custom fonts. |
-| datafile | body | file | The data file saved as the first part of the multipart content. |
+| File | File | FormData | File to upload |
+| password | String | Query | The password needed to open an Excel file. |
+| checkExcelRestriction | Boolean | Query | Whether check restriction of excel file when user modify cells related objects. |
+| region | String | Query | The regional settings for workbook. |
+| FontsLocation | String | Query | Use Custom fonts. |
+| datafile | file | Body | The data file saved as the first part of the multipart content. |
 
 `checkExcelRestriction` defaults to `false` if omitted.
-### **Response**
+### Response
 
 ```json
 [
@@ -72,27 +72,9 @@ The response returns a JSON object with file metadata. The PDF file itself can b
 
 - **FileInfo** – object containing the name, size, and base‑64‑encoded content of the generated **PDF** file.
 
-## Other APIs that implement this function
-
-| **API**        | **Type** | **Description**                                                 | **Swagger Link**                                                                            |
-| :------------- | :------- | :-------------------------------------------------------------- | :------------------------------------------------------------------------------------------ |
-| /cells/convert | PUT      | Converts a workbook from request content to a specified format. | [PutConvertWorkBook](https://apireference.aspose.cloud/cells/#/Workbook/PutConvertWorkBook) |
-
-[POST /cells/{name}/saveAs](https://apireference.aspose.cloud/cells/#/SaveAs/PostDocumentSaveAs) API lets you save an MS Excel file as a PDF with additional settings and store the result in the storage.
-
-This REST API converts an Excel file to PDF.
-
-[PUT /cells/convert](https://apireference.aspose.cloud/cells/#/Workbook/PutConvertWorkBook) API lets you convert an MS Excel file to PDF with additional settings and return the result in the response.
-
-[GET /cells/{name}](https://apireference.aspose.cloud/cells/#/Workbook/GetWorkBook) API lets you convert an MS Excel file to PDF with additional settings and return the result in the response.
-
-These [PutConvertWorkBook](https://apireference.aspose.cloud/cells/#/Workbook/PutConvertWorkBook), [GetWorkBook](https://apireference.aspose.cloud/cells/#/Workbook/GetWorkBook), and [PostDocumentSaveAs](https://apireference.aspose.cloud/cells/#/SaveAs/PostDocumentSaveAs) APIs define a publicly accessible programming interface and allow you to perform REST interactions directly from a web browser.
-
-For additional conversion options, see the [Save Options](/cells/save-options/) page.
-
 ## How to Use the Post Convert Workbook to PDF API with SDKs?
 
-### Post Convert Workbook to PDF API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Conversion/PostConvertWorkbookToPDF" rel="noopener noreferrer">Post Convert Workbook to PDF API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

@@ -19,14 +19,14 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Required | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Required | Description |
 |---|---|---|---|---|
-| File | formdata | File |  | File to upload |
-| password | query | String |  | The password needed to open an Excel file. |
-| checkExcelRestriction | query | Boolean |  | Whether check restriction of excel file when user modify cells related objects. |
-| region | query | String |  | The regional settings for workbook. |
-| FontsLocation | query | String |  | Use Custom fonts. |
-| storageName | query | string | No | Name of the storage where the source file resides. |
+| File | File | FormData |  | File to upload |
+| password | String | Query |  | The password needed to open an Excel file. |
+| checkExcelRestriction | Boolean | Query |  | Whether check restriction of excel file when user modify cells related objects. |
+| region | String | Query |  | The regional settings for workbook. |
+| FontsLocation | String | Query |  | Use Custom fonts. |
+| storageName | string | Query | No | Name of the storage where the source file resides. |
 ### Response
 
 ```json
@@ -61,15 +61,7 @@ Content-Type: application/json
 
 > **Note**: The request must be sent as `multipart/form-data`. The Excel file is the first part of the multipart body.
 
-### Form‑Data (Multipart)
-
-| Name     | Type | Required | Description                                                                                      |
-| -------- | ---- | -------- | ------------------------------------------------------------------------------------------------ |
-| **File** | file | **Yes**  | The Excel workbook to be converted. Must be supplied as the first part of the multipart request. |
-
-## Request Examples
-
-### cURL
+### Example Request (cURL)
 
 ```bash
 curl -X POST "https://api.aspose.cloud/v3.0/cells/convert/html?checkExcelRestriction=true&region=en-US" \
@@ -79,59 +71,15 @@ curl -X POST "https://api.aspose.cloud/v3.0/cells/convert/html?checkExcelRestric
      -F "File=@/path/to/your_workbook.xlsx"
 ```
 
-## Successful Response
-
-**Status Code:** `200 OK`
-
-| Field         | Type   | Description                                             |
-| ------------- | ------ | ------------------------------------------------------- |
-| `Filename`    | string | Name of the generated HTML file (e.g., `example.html`). |
-| `FileSize`    | int    | Size of the HTML file in bytes.                         |
-| `FileContent` | string | Base64‑encoded HTML content.                            |
-
-```json
-{
-  "Filename": "example.html",
-  "FileSize": 12345,
-  "FileContent": "base64_encoded_string"
-}
-```
-
-The response schema is defined by the **FileInfo** model: [/cells/file-info](/cells/file-info/).
-
-### Error Responses
-
-| Code  | Meaning                                                    | Example Payload                                                                                   |
-| ----- | ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| `400` | Bad Request – missing/invalid parameters                   | `{ "Code": "BadRequest", "Message": "The 'File' part is required." }`                             |
-| `401` | Unauthorized – invalid or missing JWT token                | `{ "Code": "InvalidToken", "Message": "Access token is missing or expired." }`                    |
-| `404` | Not Found – source file not found in the specified storage | `{ "Code": "FileNotFound", "Message": "File 'my.xlsx' does not exist in storage 'MyStorage'." }`  |
-| `413` | Payload Too Large – uploaded file exceeds the allowed size | `{ "Code": "RequestEntityTooLarge", "Message": "Uploaded file exceeds the 100 MB limit." }`       |
-| `429` | Too Many Requests – rate limit exceeded                    | `{ "Code": "TooManyRequests", "Message": "Rate limit of 60 calls per minute exceeded." }`         |
-| `500` | Internal Server Error – unexpected server condition        | `{ "Code": "InternalError", "Message": "An unexpected error occurred. Please try again later." }` |
-
-## Rate Limits
-
-| Limit                                            | Description                                                                                                                           |
-| ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
-| **60 requests per minute** per account (default) | Exceeding this limit returns `429 Too Many Requests`. Adjust your client logic or request a higher quota via the Aspose Cloud portal. |
-
-## Use Cases
+## Where should you use the Post Convert Workbook to HTML API?
 
 - **Web Archiving**: Convert Excel reports to HTML for long-term preservation in web-friendly formats.
 - **Legacy System Integration**: Embed Excel data into older web applications without client-side dependencies.
 - **Automated Reporting**: Generate dynamic HTML dashboards from Excel templates via CI/CD pipelines.
 
-## Related Endpoints
-
-| Endpoint                    | Description                                                                                   |
-| --------------------------- | --------------------------------------------------------------------------------------------- |
-| `POST /cells/{name}/saveAs` | Save an existing Excel file as HTML (or other formats) directly to storage.                   |
-| `GET /cells/{name}`         | Retrieve a workbook already stored as HTML (or other formats) with optional query parameters. |
-
 ## How to Use the Post Convert Workbook to HTML API with SDKs?
 
-### Post Convert Workbook to HTML API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Conversion/PostConvertWorkbookToHtml" rel="noopener noreferrer">Post Convert Workbook to HTML API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

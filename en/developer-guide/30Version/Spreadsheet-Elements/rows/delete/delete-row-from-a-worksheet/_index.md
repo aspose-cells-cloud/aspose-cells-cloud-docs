@@ -24,13 +24,13 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| sheetName | path | String | The worksheet name. |
-| rowIndex | path | Integer | The row index. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
+| name | String | Path | The file name. |
+| sheetName | String | Path | The worksheet name. |
+| rowIndex | Integer | Path | The row index. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
 
 **Possible HTTP response codes**
 **Error response example**
@@ -71,7 +71,7 @@ Content-Type: application/json
 
 ## How to Use the Delete Worksheet Row API with SDKs?
 
-### Delete Worksheet Row API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Cells/DeleteWorksheetRow" rel="noopener noreferrer">Delete Worksheet Row API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

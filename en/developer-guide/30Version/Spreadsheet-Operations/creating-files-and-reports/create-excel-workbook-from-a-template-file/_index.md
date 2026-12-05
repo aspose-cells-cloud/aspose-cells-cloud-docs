@@ -27,15 +27,15 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The new document name. |
-| templateFile | query | String | The template file, if the data not provided default workbook is created. |
-| dataFile | query | String | Smart marker data file, if the data not provided the request content is checked for the data. |
-| isWriteOver | query | Boolean | Specifies whether to write over targer file. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
-| checkExcelRestriction | query | Boolean | - |
+| name | String | Path | The new document name. |
+| templateFile | String | Query | The template file, if the data not provided default workbook is created. |
+| dataFile | String | Query | Smart marker data file, if the data not provided the request content is checked for the data. |
+| isWriteOver | Boolean | Query | Specifies whether to write over targer file. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
+| checkExcelRestriction | Boolean | Query | - |
 ### Response
 
 ```json
@@ -69,27 +69,9 @@ Content-Type: application/json
 
 A successful call returns a **`200 OK`** (or **`201 Created`** when a new file is generated) with a JSON payload that describes the created workbook.
 
-### Response Data Types
-
-| Property    | Type    | Description                                        |
-| ----------- | ------- | -------------------------------------------------- |
-| `Code`      | integer | HTTP‑like status code returned by the API.         |
-| `Status`    | string  | Textual description of the status.                 |
-| `File`      | object  | Details of the generated workbook.                 |
-| `File.Name` | string  | File name of the created workbook.                 |
-| `File.Size` | integer | Size in bytes.                                     |
-| `File.Path` | string  | Relative path in the storage.                      |
-| `File.Url`  | string  | Direct download URL (requires the same JWT token). |
-
-## See Also
-
-- **[PutWorkbookSave](https://apireference.aspose.cloud/cells/#/Workbook/PutWorkbookSave)** – Save an existing workbook to a specified format.
-- **[GetWorkbook](https://apireference.aspose.cloud/cells/#/Workbook/GetWorkbook)** – Retrieve workbook information or download the file.
-- **[Upload File API](https://apireference.aspose.cloud/cells/#/Storage/UploadFile)** – Upload template or data files to cloud storage.
-
 ## How to Use the Put Workbook Create API with SDKs?
 
-### Put Workbook Create API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Workbook/PutWorkbookCreate" rel="noopener noreferrer">Put Workbook Create API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

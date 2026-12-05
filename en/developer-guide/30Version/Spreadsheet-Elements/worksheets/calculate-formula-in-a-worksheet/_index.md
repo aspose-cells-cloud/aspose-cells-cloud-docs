@@ -30,13 +30,13 @@ You can obtain a token by following the OAuth 2.0 flow described in the Aspose
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| sheetName | path | String | The worksheet name. |
-| formula | query | String | The formula. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
+| name | String | Path | The file name. |
+| sheetName | String | Path | The worksheet name. |
+| formula | String | Query | The formula. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -70,7 +70,7 @@ Content-Type: application/json
 
 ## How to Use the Get Worksheet Calculate Formula API with SDKs?
 
-### Get Worksheet Calculate Formula API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Worksheets/GetWorksheetCalculateFormula" rel="noopener noreferrer">Get Worksheet Calculate Formula API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

@@ -35,14 +35,14 @@ Authorization: Bearer {access_token}
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| sheetName | path | String | The worksheet name. |
-| cellName | path | String | The cell name. |
-| style | httpbody | Class | Style with update style settings. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
+| name | String | Path | The file name. |
+| sheetName | String | Path | The worksheet name. |
+| cellName | String | Path | The cell name. |
+| style | Class | Body | Style with update style settings. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -66,21 +66,6 @@ Content-Type: application/json
 
 The `PostUpdateWorksheetCellStyle` API endpoint allows you to update the style of a single cell. Here’s how to use it with `cURL`.
 
-### Example Request: Apply Background Theme Color
-
-```bash
-curl -v "https://api.aspose.cloud/v3.0/cells/test_cells.xlsx/worksheets/Sheet3/cells/A1/style" \
-  -H "Content-Type: application/json" \
-  -H "Accept: application/json" \
-  -H "Authorization: Bearer ${JWT_TOKEN}" \
-  -d '{
-    "BackgroundThemeColor": {
-      "ColorType": "Text2",
-      "Tint": 0.2
-    }
-  }'
-```
-
 ### Error Responses
 
 | Code  | Meaning               | Description                                                  |
@@ -95,7 +80,7 @@ curl -v "https://api.aspose.cloud/v3.0/cells/test_cells.xlsx/worksheets/Sheet3/c
 
 ## How to Use the Post Update Worksheet Cell Style API with SDKs?
 
-### Post Update Worksheet Cell Style API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Cells/PostUpdateWorksheetCellStyle" rel="noopener noreferrer">Post Update Worksheet Cell Style API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

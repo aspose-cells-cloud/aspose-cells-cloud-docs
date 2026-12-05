@@ -24,53 +24,32 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| sheetName | path | String | The worksheet name. |
-| pivotTableIndex | path | Integer | Gets the PivotTable report by index. |
-| filter | httpbody | Class | PivotFilter Pivot filter description. |
-| needReCalculate | query | Boolean | Whether the specific PivotTable calculate(true/false). |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
-| AutoFilter |  | object | Settings for an AutoFilter; can be omitted if not used. |
-| EvaluationOrder |  | integer | Order in which the filter is evaluated. |
-| FieldIndex |  | integer | Zero‑based index of the field to which the filter applies. |
-| FilterType |  | string | Type of filter (e.g., `Value`, `Count`, `Label`). |
-| MeasureFldIndex |  | integer | Index of the measure field, if applicable. |
-| MemberPropertyFieldIndex |  | integer | Index of the member property field, if applicable. |
-| Value1 |  | string | First value used by the filter (e.g., lower bound for a range). |
-| Value2 |  | string | Second value used by the filter (e.g., upper bound for a range). |
-| CustomFilters |  | array | Collection of custom filter objects (each with `FilterOperatorType`, `Value1`, `Value2`). |
-| DynamicFilter |  | object | Settings for a dynamic filter (e.g., Top10, Bottom10). |
-| IconFilter |  | object | Settings for an icon‑based filter. |
-| Top10Filter |  | object | Settings for a Top10/Bottom10 filter. |
-| ColorFilter |  | object | Settings for a color‑based filter. |
-| Visibledropdown |  | boolean | Indicates whether the filter dropdown is visible. |
+| name | String | Path | The file name. |
+| sheetName | String | Path | The worksheet name. |
+| pivotTableIndex | Integer | Path | Gets the PivotTable report by index. |
+| filter | Class | Body | PivotFilter Pivot filter description. |
+| needReCalculate | Boolean | Query | Whether the specific PivotTable calculate(true/false). |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
+| AutoFilter | object | Body | Settings for an AutoFilter; can be omitted if not used. |
+| EvaluationOrder | integer | Body | Order in which the filter is evaluated. |
+| FieldIndex | integer | Body | Zero‑based index of the field to which the filter applies. |
+| FilterType | string | Body | Type of filter (e.g., `Value`, `Count`, `Label`). |
+| MeasureFldIndex | integer | Body | Index of the measure field, if applicable. |
+| MemberPropertyFieldIndex | integer | Body | Index of the member property field, if applicable. |
+| Value1 | string | Body | First value used by the filter (e.g., lower bound for a range). |
+| Value2 | string | Body | Second value used by the filter (e.g., upper bound for a range). |
+| CustomFilters | array | Body | Collection of custom filter objects (each with `FilterOperatorType`, `Value1`, `Value2`). |
+| DynamicFilter | object | Body | Settings for a dynamic filter (e.g., Top10, Bottom10). |
+| IconFilter | object | Body | Settings for an icon‑based filter. |
+| Top10Filter | object | Body | Settings for a Top10/Bottom10 filter. |
+| ColorFilter | object | Body | Settings for a color‑based filter. |
+| Visibledropdown | boolean | Body | Indicates whether the filter dropdown is visible. |
 
 **filter schema**
 > **Note:** All parameters listed above are required unless explicitly marked as optional in the API reference.
-### Response codes
-
-```json
-[
-  {
-    "Name": "CellsCloudResponse",
-    "DataType": {
-      "Identifier": "Class",
-      "Reference": "CellsCloudResponse"
-    }
-  }
-]
-```
-
-**Sample response headers**
-
-```http
-HTTP/1.1 200 OK
-Content-Type: application/json
-```
-
 ### Response
 
 ```json
@@ -98,7 +77,7 @@ Content-Type: application/json
 
 ## How to Use the Put Worksheet Pivot Table Filter API with SDKs?
 
-### Put Worksheet Pivot Table Filter API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/PivotTables/PutWorksheetPivotTableFilter" rel="noopener noreferrer">Put Worksheet Pivot Table Filter API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

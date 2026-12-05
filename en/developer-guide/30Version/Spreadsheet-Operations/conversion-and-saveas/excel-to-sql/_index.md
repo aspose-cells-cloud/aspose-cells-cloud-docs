@@ -17,19 +17,19 @@ This REST API converts a spreadsheet file to an SQL format file.
 POST https://api.aspose.cloud/v3.0/cells/convert/sql
 ```
 
-### **Security and Authentication**
+### Security and Authentication
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| File | formdata | File | File to upload |
-| password | query | String | The password needed to open an Excel file. |
-| checkExcelRestriction | query | Boolean | Whether check restriction of excel file when user modify cells related objects. |
-| region | query | String | The regional settings for workbook. |
-| datafile | body | data file | The spreadsheet file to be converted, included as the first part of the request. |
+| File | File | FormData | File to upload |
+| password | String | Query | The password needed to open an Excel file. |
+| checkExcelRestriction | Boolean | Query | Whether check restriction of excel file when user modify cells related objects. |
+| region | String | Query | The regional settings for workbook. |
+| datafile | data file | Body | The spreadsheet file to be converted, included as the first part of the request. |
 ### Response
 
 ```json
@@ -72,15 +72,9 @@ The API returns a **FileInfo** object that contains the generated sql file.
 
 [FileInfo](/cells/file-info/)
 
-## Other APIs Implementing This Function
-
-- **[POST /cells/{name}/saveAs](https://apireference.aspose.cloud/cells/#/SaveAs/PostDocumentSaveAs)** – Saves a workbook in a different format and stores the result in the specified storage.
-- **[PUT /cells/convert](https://apireference.aspose.cloud/cells/#/Workbook/PutConvertWorkBook)** – Converts a workbook to another format with optional settings and returns the result in the response.
-- **[GET /cells/{name}](https://apireference.aspose.cloud/cells/#/Workbook/GetWorkBook)** – Retrieves a workbook with optional conversion settings.
-
 ## How to Use the Post Convert Workbook to SQL API with SDKs?
 
-### Post Convert Workbook to SQL API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Conversion/PostConvertWorkbookToSQL" rel="noopener noreferrer">Post Convert Workbook to SQL API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

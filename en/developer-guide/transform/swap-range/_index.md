@@ -8,19 +8,7 @@ type: docs
 weight: 100
 ArticleTitle: "Swap Excel Ranges with Aspose.Cells Cloud API v4.0"
 ---
-
 The **SwapRange** API (`PUT https://api.aspose.cloud/v4.0/cells/swap/range`), part of Aspose.Cells Cloud, enables precise one-step exchange of data between two ranges—such as columns, rows, or cell blocks—in Excel workbooks (.xlsx, .xls), preserving formatting, formulas, and cell references while allowing dynamic reorganization of spreadsheet data without manual intervention.
-
-## Overview
-
-The **Swap Ranges API** enables precise, one-step exchange of data between two ranges—columns, rows, or cell blocks—in Excel workbooks (.xlsx, .xls). It preserves formatting, formulas, conditional formatting, and cell references, making it ideal for dynamic data reorganization without manual intervention.
-
-> **Key Benefits**
->
-> - ✅ **Formatting & formula integrity**: No broken references after swap.
-> - ✅ **Flexible scope**: Swap columns, rows, or arbitrary ranges (e.g., `A1:D10` ↔ `F1:I10`).
-> - ✅ **Batch-ready**: Integrate into automated ETL or data-cleaning pipelines.
-> - ✅ **Pay-per-use**: No fixed infrastructure costs.
 
 ## The Swap Range Web API
 
@@ -38,17 +26,17 @@ Authorization: Bearer {access_token}
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| Spreadsheet | formdata | File | Upload spreadsheet file. |
-| worksheet1 | query | String | Specify the worksheet that is the source of the exchange data area. |
-| range1 | query | String | Specify exchange data source. |
-| worksheet2 | query | String | Specify the worksheet that is the target of the exchange data area. |
-| range2 | query | String | Specify exchange data target. |
-| outPath | query | String | (Optional) The folder path where the workbook is stored. The default is null. |
-| outStorageName | query | String | Output file Storage Name. |
-| region | query | String | Spreadsheet region/language setting (e.g., `en-US`, `fr-FR`). Influences number formatting, date parsing, and locale‑specific behavior. |
-| password | query | String | The password for opening spreadsheet file. |
+| Spreadsheet | File | FormData | Upload spreadsheet file. |
+| worksheet1 | String | Query | Specify the worksheet that is the source of the exchange data area. |
+| range1 | String | Query | Specify exchange data source. |
+| worksheet2 | String | Query | Specify the worksheet that is the target of the exchange data area. |
+| range2 | String | Query | Specify exchange data target. |
+| outPath | String | Query | (Optional) The folder path where the workbook is stored. The default is null. |
+| outStorageName | String | Query | Output file Storage Name. |
+| region | String | Query | Spreadsheet region/language setting (e.g., `en-US`, `fr-FR`). Influences number formatting, date parsing, and locale‑specific behavior. |
+| password | String | Query | The password for opening spreadsheet file. |
 ### Response
 
 ```json
@@ -87,12 +75,6 @@ The API returns the modified Excel file as a binary stream.
 - If `outPath` is specified, the file is saved to cloud storage _and_ returned in the response.
 - If omitted, only the file stream is returned.
 
-### Notes on Parameters
-
-- `range1` and `range2` **must have identical dimensions** (e.g., both 5 rows × 4 columns). Mismatched ranges return `400 Bad Request`.
-- `outStorageName` is only required when `outPath` is provided. If omitted, the response returns the modified file as a stream.
-- If `region` is omitted, the server uses `en-US` by default.
-
 ### Example Request (cURL)
 
 ```bash
@@ -103,7 +85,7 @@ curl -X PUT "https://api.aspose.cloud/v4.0/cells/swap/range?worksheet1=Sheet1&ra
 
 > 💡 **Tip**: To save directly to cloud storage, add `outPath=/results/swapped.xlsx&outStorageName=MyCompanyStorage`.
 
-## Use Cases
+## Where should you use the Swap Range API?
 
 | Use Case                          | Description                                                                  |
 | --------------------------------- | ---------------------------------------------------------------------------- |
@@ -113,8 +95,7 @@ curl -X PUT "https://api.aspose.cloud/v4.0/cells/swap/range?worksheet1=Sheet1&ra
 
 ## How to Use the Swap Range API with SDKs?
 
-### Swap Range API Specification
-
+### API Specification
 
 Aspose.Cells Cloud provides SDKs for major languages. The following examples swap `A1:D10` and `F1:I10` on `Sheet1`:
 
@@ -144,7 +125,6 @@ Aspose.Cells Cloud provides SDKs for major languages. The following examples swa
 {{<gist "aspose-cells-cloud-gists" "2b824d4e13644368d12682856aa49185" "Example40_SwapRange.go">}}
 {{</tab>}}
 {{< /tabs >}}
-
 
 ### Use Aspose.Cells Cloud SDKs
 

@@ -33,15 +33,15 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| File | formdata | File | File to upload |
-| objecttype | query | String | chart/comment/picture/shape/listobject/hyperlink/oleobject/pivottable/validation/Background |
-| sheetname | query | String | The worksheet name, specify the scope of the deletion. |
-| outFormat | query | String | The output data file format.(CSV/XLS/HTML/MHTML/ODS/PDF/XML/TXT/TIFF/XLSB/XLSM/XLSX/XLTM/XLTX/XPS/PNG/JPG/JPEG/GIF/EMF/BMP/MD[Markdown]/Numbers) |
-| password | query | String | The password needed to open an Excel file. |
-| checkExcelRestriction | query | Boolean | Whether check restriction of excel file when user modify cells related objects. |
-| region | query | String | The regional settings for workbook. |
+| File | File | FormData | File to upload |
+| objecttype | String | Query | chart/comment/picture/shape/listobject/hyperlink/oleobject/pivottable/validation/Background |
+| sheetname | String | Query | The worksheet name, specify the scope of the deletion. |
+| outFormat | String | Query | The output data file format.(CSV/XLS/HTML/MHTML/ODS/PDF/XML/TXT/TIFF/XLSB/XLSM/XLSX/XLTM/XLTX/XPS/PNG/JPG/JPEG/GIF/EMF/BMP/MD[Markdown]/Numbers) |
+| password | String | Query | The password needed to open an Excel file. |
+| checkExcelRestriction | Boolean | Query | Whether check restriction of excel file when user modify cells related objects. |
+| region | String | Query | The regional settings for workbook. |
 
 > **Note**: While `File` and `objecttype` are both marked as required in the API spec, `objecttype` may be optional if you intend to clear _all_ supported objects (behavior depends on backend defaults). For clarity and predictability, always specify `objecttype`.
 ### Response
@@ -78,13 +78,7 @@ Content-Type: application/json
 
 > **Note**: The response returns Base64-encoded content for all processed files. For large files, consider using the `disk` or `folder` parameters (if supported in future versions) or streaming the response.
 
-## How to Use the Post Clear Objects API with SDKs?
-
-### Post Clear Objects API Specification
-
-The <a href="https://reference.aspose.cloud/cells/#/LightCells/PostClearObjects" rel="noopener noreferrer">Post Clear Objects API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
-
-**Example Request (cURL)**
+### Example Request (cURL)
 
 ```bash
 curl -v "https://api.aspose.cloud/v3.0/cells/clearobjects?objecttype=comment,chart&outFormat=XLSX" \
@@ -98,6 +92,13 @@ curl -v "https://api.aspose.cloud/v3.0/cells/clearobjects?objecttype=comment,cha
 Using an SDK is the recommended approach to accelerate development. SDKs abstract low-level details (e.g., authentication, multipart handling, Base64 decoding) and improve code maintainability.
 
 For the full list of SDKs and source code, see the [Aspose.Cells Cloud GitHub Repository](https://github.com/aspose-cells-cloud).
+
+
+## How to Use the Post Clear Objects API with SDKs?
+
+### API Specification
+
+The <a href="https://reference.aspose.cloud/cells/#/LightCells/PostClearObjects" rel="noopener noreferrer">Post Clear Objects API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 
 ### Use Aspose.Cells Cloud SDKs
 

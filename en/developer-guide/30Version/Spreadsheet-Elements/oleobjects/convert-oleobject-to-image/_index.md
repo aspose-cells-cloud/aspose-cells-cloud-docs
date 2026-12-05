@@ -31,20 +31,20 @@ Retrieve an embedded OLE object from a worksheet and return it in the requested 
 GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/oleobjects/{objectNumber}
 ```
 
-### **Security and Authentication**
+### Security and Authentication
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer" target="_blank">JWT token-based authentication</a>.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Required | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Required | Description |
 |---|---|---|---|---|
-| name | path | String |  | The file name. |
-| sheetName | path | String |  | The worksheet name. |
-| objectNumber | path | Integer |  | The object number. |
-| format | query | String |  | Object conversion format(PNG/TIFF/JPEG/GIF/EMF/BMP). |
-| folder | query | String |  | The folder where the file is situated. |
-| storageName | query | String |  | The storage name where the file is situated. |
+| name | String | Path |  | The file name. |
+| sheetName | String | Path |  | The worksheet name. |
+| objectNumber | Integer | Path |  | The object number. |
+| format | String | Query |  | Object conversion format(PNG/TIFF/JPEG/GIF/EMF/BMP). |
+| folder | String | Query |  | The folder where the file is situated. |
+| storageName | String | Query |  | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -91,13 +91,7 @@ The API returns raw binary image data. Examples for common use cases:
     -H "Authorization: Bearer <token>" | base64
   ```
 
-## How to Use the Get Worksheet OLE Object API with SDKs?
-
-### Get Worksheet OLE Object API Specification
-
-The <a href="https://reference.aspose.cloud/cells/#/OleObjects/GetWorksheetOleObject" rel="noopener noreferrer">Get Worksheet OLE Object API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
-
-**cURL Example**
+### Example Request (cURL)
 
 ```bash
 curl -v "https://api.aspose.cloud/v3.0/cells/Embedded_OleObject_Sample_Book1.xlsx/worksheets/Sheet1/oleobjects/0?format=png" \
@@ -303,6 +297,13 @@ close $fh;
 ```
 
 </details>
+
+
+## How to Use the Get Worksheet OLE Object API with SDKs?
+
+### API Specification
+
+The <a href="https://reference.aspose.cloud/cells/#/OleObjects/GetWorksheetOleObject" rel="noopener noreferrer">Get Worksheet OLE Object API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 
 ### Use Aspose.Cells Cloud SDKs
 

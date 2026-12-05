@@ -24,48 +24,17 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| sheetName | path | String | The worksheet name. |
-| sourceRowIndex | query | Integer | Source row index |
-| destinationRowIndex | query | Integer | Destination row index |
-| rowNumber | query | Integer | The copied row number |
-| worksheet | query | String | The worksheet name. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
+| name | String | Path | The file name. |
+| sheetName | String | Path | The worksheet name. |
+| sourceRowIndex | Integer | Query | Source row index |
+| destinationRowIndex | Integer | Query | Destination row index |
+| rowNumber | Integer | Query | The copied row number |
+| worksheet | String | Query | The worksheet name. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
 ### Response
-
-```json
-[
-  {
-    "Name": "CellsCloudResponse",
-    "DataType": {
-      "Identifier": "Class",
-      "Reference": "CellsCloudResponse"
-    }
-  }
-]
-```
-
-**Sample response headers**
-
-```http
-HTTP/1.1 200 OK
-Content-Type: application/json
-```
-
-### Error Responses
-
-| Code | Meaning               | Description                                                              |
-| ---- | --------------------- | ------------------------------------------------------------------------ |
-| 200  | OK                    | The request completed successfully.                                      |
-| 400  | Bad Request           | The request is malformed or one or more parameters are invalid.          |
-| 401  | Unauthorized          | Authentication failed, or the JWT token is missing or expired.           |
-| 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
-| 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
-
-### Successful Response
 
 | Code    | Description               |
 | ------- | ------------------------- |
@@ -80,13 +49,17 @@ Content-Type: application/json
 
 The response body is an instance of `CellsCloudResponse`.
 
-## How to Use the Post Copy Worksheet Rows API with SDKs?
+### Error Responses
 
-### Post Copy Worksheet Rows API Specification
+| Code | Meaning               | Description                                                              |
+| ---- | --------------------- | ------------------------------------------------------------------------ |
+| 200  | OK                    | The request completed successfully.                                      |
+| 400  | Bad Request           | The request is malformed or one or more parameters are invalid.          |
+| 401  | Unauthorized          | Authentication failed, or the JWT token is missing or expired.           |
+| 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
+| 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-The <a href="https://reference.aspose.cloud/cells/#/Cells/PostCopyWorksheetRows" rel="noopener noreferrer">Post Copy Worksheet Rows API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
-
-**cURL Example**
+### Example Request (cURL)
 
 ```bash
 curl -v "https://api.aspose.cloud/v3.0/cells/test.xlsx/worksheets/Sheet1/cells/rows/copy?sourceRowIndex=1&destinationRowIndex=12&rowNumber=10" \
@@ -98,6 +71,13 @@ curl -v "https://api.aspose.cloud/v3.0/cells/test.xlsx/worksheets/Sheet1/cells/r
 
 > **Note**  
 > Replace `<jwt token>` with a valid JWT token obtained from the authentication service.
+
+
+## How to Use the Post Copy Worksheet Rows API with SDKs?
+
+### API Specification
+
+The <a href="https://reference.aspose.cloud/cells/#/Cells/PostCopyWorksheetRows" rel="noopener noreferrer">Post Copy Worksheet Rows API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 
 ### Use Aspose.Cells Cloud SDKs
 

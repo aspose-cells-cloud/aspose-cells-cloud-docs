@@ -22,14 +22,14 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| sheetName | path | String | The worksheet name. |
-| cellName | path | String | The cell name. |
-| options | httpbody | Class | Calculation Options |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
+| name | String | Path | The file name. |
+| sheetName | String | Path | The worksheet name. |
+| cellName | String | Path | The cell name. |
+| options | Class | Body | Calculation Options |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -62,35 +62,6 @@ Content-Type: application/json
 | 413  | Payload Too Large     | The uploaded file exceeds the allowed size limit.                        |
 | 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-### Request Body: `CalculationOptions`
-
-| Field           | Type    | Required | Default | Description                                                             |
-| --------------- | ------- | -------- | ------- | ----------------------------------------------------------------------- |
-| `CalcStackSize` | string  | No       | `"1"`   | Maximum stack size for recursive calculation.                           |
-| `IgnoreError`   | boolean | No       | `false` | If `true`, suppresses calculation errors and returns `#N/A`.            |
-| `Recursive`     | boolean | No       | `false` | If `true`, calculates all dependent cells recursively.                  |
-| `Precision`     | string  | No       | `"15"`  | Number of decimal places for numeric results (0–15).                    |
-| `UseThreading`  | boolean | No       | `false` | If `true`, enables multi-threaded calculation for improved performance. |
-
-> **Note**: Omit `options` or set to `{}` to use default settings.
-
-## Calculation Options Reference
-
-| Option               | When to Use                                                                                    |
-| -------------------- | ---------------------------------------------------------------------------------------------- |
-| `Recursive: true`    | For formulas referencing other cells (e.g., `=A1+B2`). Ensures full dependency chain resolves. |
-| `IgnoreError: true`  | Prevents `#DIV/0!`, `#VALUE!`, etc., from breaking workflows; returns `#N/A`.                  |
-| `Precision: "10"`    | Truncates results to 10 decimal places for reporting or compliance needs.                      |
-| `UseThreading: true` | Use for large workbooks with many interdependent formulas (v3.0+).                             |
-
-## How to Use the Post Cell Calculate API with SDKs?
-
-### Post Cell Calculate API Specification
-
-The <a href="https://reference.aspose.cloud/cells/#/Cells/PostCellCalculate" rel="noopener noreferrer">Post Cell Calculate API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
-
-Using an SDK simplifies authentication, serialization, and error handling. Below are working examples for all supported languages.
-
 ### Example Request (cURL)
 
 Before running the example, replace `<jwt token>` with your actual JWT token and `<client_id>`/`<client_secret>` with your credentials.
@@ -118,7 +89,7 @@ curl -v "https://api.aspose.cloud/v3.0/cells/Book1.xlsx/worksheets/Sheet1/cells/
   -H "Accept: application/json"
 ```
 
-### Example Response (Success)
+### Example Response
 
 ```json
 {
@@ -126,6 +97,14 @@ curl -v "https://api.aspose.cloud/v3.0/cells/Book1.xlsx/worksheets/Sheet1/cells/
   "Status": "OK"
 }
 ```
+
+## How to Use the Post Cell Calculate API with SDKs?
+
+### API Specification
+
+The <a href="https://reference.aspose.cloud/cells/#/Cells/PostCellCalculate" rel="noopener noreferrer">Post Cell Calculate API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
+
+Using an SDK simplifies authentication, serialization, and error handling. Below are working examples for all supported languages.
 
 ### Use Aspose.Cells Cloud SDKs
 

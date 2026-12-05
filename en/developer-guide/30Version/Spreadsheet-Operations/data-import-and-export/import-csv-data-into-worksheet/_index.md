@@ -20,7 +20,7 @@ The request is an HTTP request with multipart content (see [RFC 2046](http:/
 POST https://api.aspose.cloud/v3.0/cells/{name}/importdata
 ```
 
-### **Security and Authentication**
+### Security and Authentication
 
 The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer">JWT token-based authentication</a>.
 
@@ -28,14 +28,14 @@ The important parameters are described in the tables below.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| importOption | httpbody | Class | Import option. They are include of ImportCSVDataOption, ImportBatchDataOption, ImportPictureOption, ImportStringArrayOption, Import2DimensionStringArrayOption, and so on. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
-| region | query | String | The regional settings for workbook. |
-| FontsLocation | query | String | Use Custom fonts. |
+| name | String | Path | The file name. |
+| importOption | Class | Body | Import option. They are include of ImportCSVDataOption, ImportBatchDataOption, ImportPictureOption, ImportStringArrayOption, Import2DimensionStringArrayOption, and so on. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
+| region | String | Query | The regional settings for workbook. |
+| FontsLocation | String | Query | Use Custom fonts. |
 ### Response
 
 ```json
@@ -68,50 +68,9 @@ Content-Type: application/json
 | 413 | Payload Too Large | The uploaded file exceeds the allowed size limit. |
 | 500 | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-### ImportCSVDataOption
-
-| Parameter Name     | Type                       | Description                                                              |
-| ------------------ | -------------------------- | ------------------------------------------------------------------------ |
-| SeparatorString    | string                     | Character used to separate fields in the CSV file (e.g., `,` or `;`).    |
-| ConvertNumericData | string (`true`/`false`)    | Indicates whether numeric strings should be converted to numeric values. |
-| FirstRow           | int                        | 1‑based index of the first row where the data will be placed.            |
-| FirstColumn        | int                        | 1‑based index of the first column where the data will be placed.         |
-| SourceFile         | string                     | Name of the source CSV file to be imported.                              |
-| CustomParsers      | List\<CustomParserConfig\> | Collection of custom parser configurations for specific columns.         |
-
-### CustomParserConfig
-
-| Parameter Name | Type   | Description                                                             |
-| -------------- | ------ | ----------------------------------------------------------------------- |
-| ColumnIndex    | int    | Zero‑based index of the column to which the custom parser applies.      |
-| ParseMethod    | string | Parsing method for the column (e.g., `ToString`, `ToDate`, `ToNumber`). |
-| CustomStyle    | string | Custom style (e.g., number format) applied to the parsed cells.         |
-
-**Example**
-
-```xml
-<ImportCSVDataOption>
-    <DestinationWorksheet>Sheet1</DestinationWorksheet>
-    <IsInsert>true</IsInsert>
-    <ImportDataType>CSVData</ImportDataType>
-    <SeparatorString>;</SeparatorString>
-    <ConvertNumericData>true</ConvertNumericData>
-    <FirstRow>1</FirstRow>
-    <FirstColumn>2</FirstColumn>
-    <SourceFile>TestImportDataCSV.CSV</SourceFile>
-    <CustomParsers>
-        <CustomParserConfig>
-            <ColumnIndex>0</ColumnIndex>
-            <ParseMethod>ToString</ParseMethod>
-            <CustomStyle>#</CustomStyle>
-        </CustomParserConfig>
-    </CustomParsers>
-</ImportCSVDataOption>
-```
-
 ## How to Use the Post Import Data API with SDKs?
 
-### Post Import Data API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/DataProcessing/PostImportData" rel="noopener noreferrer">Post Import Data API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

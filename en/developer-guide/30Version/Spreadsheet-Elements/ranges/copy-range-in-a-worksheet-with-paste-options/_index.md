@@ -24,13 +24,13 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| sheetName | path | String | The worksheet name. |
-| rangeOperate | httpbody | Class | RangeCopyRequestcopydata,copystyle,copyto,copyvalue |
-| folder | query | String | Original workbook folder. |
-| storageName | query | String | Storage name. |
+| name | String | Path | The file name. |
+| sheetName | String | Path | The worksheet name. |
+| rangeOperate | Class | Body | RangeCopyRequestcopydata,copystyle,copyto,copyvalue |
+| folder | String | Query | Original workbook folder. |
+| storageName | String | Query | Storage name. |
 
 **Notes:** The `rangeOperate` field determines what is copied. Use `copydata` to copy only cell values, `copystyle` for formatting, `copyto` for both data and style, and `copyvalue` to copy values without formulas. The API supports ranges up to 1 million cells; larger ranges may result in a timeout.
 ### Response
@@ -67,7 +67,7 @@ Content-Type: application/json
 
 ## How to Use the Post Worksheet Cells Ranges Copy API with SDKs?
 
-### Post Worksheet Cells Ranges Copy API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Ranges/PostWorksheetCellsRangesCopy" rel="noopener noreferrer">Post Worksheet Cells Ranges Copy API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

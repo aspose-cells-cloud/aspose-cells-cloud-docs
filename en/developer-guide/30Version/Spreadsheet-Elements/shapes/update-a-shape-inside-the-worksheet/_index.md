@@ -112,15 +112,6 @@ The `dto` object contains the properties that can be updated. All fields are opt
 }
 ```
 
-### Response
-
-```json
-{
-  "Code": 200,
-  "Status": "OK"
-}
-```
-
 **HTTP Status Codes**
 
 | Code | Meaning               | Description                                                              |

@@ -24,35 +24,14 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| sheetName | path | String | The worksheet name. |
-| objectNumber | path | Integer | The object number. |
-| format | query | String | Object conversion format(PNG/TIFF/JPEG/GIF/EMF/BMP). |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
-### Binary Image Response
-
-```json
-[
-  {
-    "Name": "Stream",
-    "DataType": {
-      "Identifier": "File"
-    }
-  }
-]
-```
-
-**Sample response headers**
-
-```http
-HTTP/1.1 200 OK
-Content-Type: application/octet-stream
-Content-Disposition: attachment; filename="result"
-```
-
+| name | String | Path | The file name. |
+| sheetName | String | Path | The worksheet name. |
+| objectNumber | Integer | Path | The object number. |
+| format | String | Query | Object conversion format(PNG/TIFF/JPEG/GIF/EMF/BMP). |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -84,7 +63,7 @@ Content-Type: image/png
 
 ## How to Use the Get Worksheet OLE Object API with SDKs?
 
-### Get Worksheet OLE Object API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/OleObjects/GetWorksheetOleObject" rel="noopener noreferrer">Get Worksheet OLE Object API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 
@@ -105,30 +84,6 @@ curl -v "https://api.aspose.cloud/v3.0/cells/Embedded_OleObject_Sample_Book1.xls
 {{< /tab >}}
 
 {{< tab tabNum="2" >}}
-
-### JSON Metadata Response
-
-If `format` is omitted or set to `json`, the API returns a JSON payload describing the OLE object:
-
-```json
-{
-  "Code": 200,
-  "Status": "OK",
-  "OLEObject": {
-    "Name": "Object1",
-    "Width": 200,
-    "Height": 150,
-    "Left": 10,
-    "Top": 20,
-    "IsLocked": false,
-    "FileFormat": "png"
-  }
-}
-```
-
-{{< /tab >}}
-
-{{< /tabs >}}
 
 ### Use Aspose.Cells Cloud SDKs
 

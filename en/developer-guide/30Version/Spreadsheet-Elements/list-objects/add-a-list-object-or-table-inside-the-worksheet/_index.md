@@ -26,19 +26,19 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| sheetName | path | String | The worksheet name. |
-| startRow | query | Integer | The start row of the list range. |
-| startColumn | query | Integer | The start column of the list range. |
-| endRow | query | Integer | The start row of the list range. |
-| endColumn | query | Integer | The start column of the list range. |
-| folder | query | String | The folder where the file is situated. |
-| hasHeaders | query | Boolean | Indicate whether the range has headers. |
-| displayName | query | String | Indicate whether display name. |
-| showTotals | query | Boolean | Indicate whether show totals. |
-| storageName | query | String | The storage name where the file is situated. |
+| name | String | Path | The file name. |
+| sheetName | String | Path | The worksheet name. |
+| startRow | Integer | Query | The start row of the list range. |
+| startColumn | Integer | Query | The start column of the list range. |
+| endRow | Integer | Query | The start row of the list range. |
+| endColumn | Integer | Query | The start column of the list range. |
+| folder | String | Query | The folder where the file is situated. |
+| hasHeaders | Boolean | Query | Indicate whether the range has headers. |
+| displayName | String | Query | Indicate whether display name. |
+| showTotals | Boolean | Query | Indicate whether show totals. |
+| storageName | String | Query | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -90,25 +90,7 @@ Content-Type: application/json
 }
 ```
 
-### Request body schema
-
-The **listObject** object describes the table that will be created. Only the most common properties are shown; see the OpenAPI specification for the complete list.
-
-```json
-{
-  "displayName": "MyTable",
-  "showTotals": false,
-  "style": "TableStyleMedium2"
-}
-```
-
-## How to Use the Put Worksheet List Object API with SDKs?
-
-### Put Worksheet List Object API Specification
-
-The <a href="https://reference.aspose.cloud/cells/#/ListObjects/PutWorksheetListObject" rel="noopener noreferrer">Put Worksheet List Object API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
-
-**cURL Example**
+### Example Request (cURL)
 
 ```bash
 curl -v "https://api.aspose.cloud/v3.0/cells/Book1.xlsx/worksheets/Sheet1/listobjects?startRow=1&startColumn=1&endRow=10&endColumn=12&hasHeaders=true" \
@@ -122,6 +104,12 @@ curl -v "https://api.aspose.cloud/v3.0/cells/Book1.xlsx/worksheets/Sheet1/listob
         "style": "TableStyleMedium2"
       }'
 ```
+
+## How to Use the Put Worksheet List Object API with SDKs?
+
+### API Specification
+
+The <a href="https://reference.aspose.cloud/cells/#/ListObjects/PutWorksheetListObject" rel="noopener noreferrer">Put Worksheet List Object API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 
 ### Use Aspose.Cells Cloud SDKs
 

@@ -29,16 +29,16 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The new document name. |
-| templateFile | query | String | The template file, if the data not provided default workbook is created. |
-| dataFile | query | String | Smart marker data file, if the data not provided the request content is checked for the data. |
-| isWriteOver | query | Boolean | Specifies whether to write over targer file. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
-| checkExcelRestriction | query | Boolean | - |
-| data | body | file | Binary content of the workbook file to create. |
+| name | String | Path | The new document name. |
+| templateFile | String | Query | The template file, if the data not provided default workbook is created. |
+| dataFile | String | Query | Smart marker data file, if the data not provided the request content is checked for the data. |
+| isWriteOver | Boolean | Query | Specifies whether to write over targer file. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
+| checkExcelRestriction | Boolean | Query | - |
+| data | file | Body | Binary content of the workbook file to create. |
 ### Response
 
 ```json
@@ -72,7 +72,7 @@ Content-Type: application/json
 
 ## How to Use the Put Workbook Create API with SDKs?
 
-### Put Workbook Create API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Workbook/PutWorkbookCreate" rel="noopener noreferrer">Put Workbook Create API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

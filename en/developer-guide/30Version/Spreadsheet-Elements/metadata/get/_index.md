@@ -23,12 +23,12 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| File | formdata | File | File to upload |
-| type | query | String | Cells document property name. |
-| password | query | String | The password needed to open an Excel file. |
-| checkExcelRestriction | query | Boolean | Whether check restriction of excel file when user modify cells related objects. |
+| File | File | FormData | File to upload |
+| type | String | Query | Cells document property name. |
+| password | String | Query | The password needed to open an Excel file. |
+| checkExcelRestriction | Boolean | Query | Whether check restriction of excel file when user modify cells related objects. |
 ### Response
 
 ```json
@@ -63,7 +63,7 @@ Content-Type: application/json
 
 ## How to Use the Get Metadata API with SDKs?
 
-### Get Metadata API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/LightCells/GetMetadata" rel="noopener noreferrer">Get Metadata API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

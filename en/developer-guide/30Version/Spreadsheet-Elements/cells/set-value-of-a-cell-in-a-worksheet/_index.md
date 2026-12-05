@@ -25,16 +25,16 @@ Authorization: Bearer <your-jwt-token>
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Required | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Required | Description |
 |---|---|---|---|---|
-| name | path | String |  | The file name. |
-| sheetName | path | String |  | The worksheet name. |
-| cellName | path | String |  | The cell name. |
-| value | query | String |  | The cell value. |
-| type | query | String |  | The value type. |
-| formula | query | String |  | Formula for cell |
-| folder | query | String |  | The folder where the file is situated. |
-| storageName | query | String |  | The storage name where the file is situated. |
+| name | String | Path |  | The file name. |
+| sheetName | String | Path |  | The worksheet name. |
+| cellName | String | Path |  | The cell name. |
+| value | String | Query |  | The cell value. |
+| type | String | Query |  | The value type. |
+| formula | String | Query |  | Formula for cell |
+| folder | String | Query |  | The folder where the file is situated. |
+| storageName | String | Query |  | The storage name where the file is situated. |
 
 > ⚠️ **Security Note**: Replace `<jwt token>` with your actual JWT token (see [Authentication](https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/)). Never commit tokens to source control, logs, or public repositories.
 ### Response
@@ -58,20 +58,6 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-### Response
-
-```json
-[
-  {
-    "Name": "CellResponse",
-    "DataType": {
-      "Identifier": "Class",
-      "Reference": "CellResponse"
-    }
-  }
-]
-```
-
 ### Error Responses
 
 | Code | Meaning               | Description                                                              |
@@ -82,7 +68,7 @@ Content-Type: application/json
 | 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
 | 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-## Request Example (cURL)
+### Example Request (cURL)
 
 ```bash
 curl -v "https://api.aspose.cloud/v3.0/cells/myWorkbook.xlsx/worksheets/Sheet1/cells/A3?value=1234&type=int" \
@@ -94,65 +80,10 @@ curl -v "https://api.aspose.cloud/v3.0/cells/myWorkbook.xlsx/worksheets/Sheet1/c
 
 > ✅ **Tip**: Use the [Aspose.Cells Cloud Dashboard](https://dashboard.aspose.cloud/) to generate and manage your client credentials and tokens securely.
 
-## Response
-
-Returns a `CellResponse` object with HTTP status `200 OK` on success.
-
-### CellResponse Fields
-
-| Field           | Type    | Description                                         |
-| --------------- | ------- | --------------------------------------------------- |
-| `Name`          | string  | Cell address (e.g., `A3`).                          |
-| `Row`           | integer | Zero-based row index.                               |
-| `Column`        | integer | Zero-based column index.                            |
-| `Value`         | string  | Displayed cell value.                               |
-| `Type`          | string  | Internal type (e.g., `IsString`, `IsNumeric`).      |
-| `Formula`       | string  | Formula text (if present).                          |
-| `IsFormula`     | bool    | `true` if the cell contains a formula.              |
-| `IsMerged`      | bool    | `true` if part of a merged range.                   |
-| `IsArrayHeader` | bool    | `true` if cell is an array formula header.          |
-| `IsInArray`     | bool    | `true` if cell belongs to an array formula.         |
-| `IsErrorValue`  | bool    | `true` if cell contains an error (e.g., `#DIV/0!`). |
-| `IsInTable`     | bool    | `true` if cell is inside an Excel table.            |
-| `IsStyleSet`    | bool    | `true` if a custom style is applied.                |
-| `HtmlString`    | string  | HTML-formatted representation of the value.         |
-| `Style.link`    | object  | Link to the cell’s style resource.                  |
-
-### Example Response (200 OK)
-
-```json
-{
-  "Code": 200,
-  "Status": "OK",
-  "Cell": {
-    "Name": "A3",
-    "Row": 2,
-    "Column": 0,
-    "Value": "1234",
-    "Type": "IsNumeric",
-    "Formula": null,
-    "IsFormula": false,
-    "IsMerged": false,
-    "IsArrayHeader": false,
-    "IsInArray": false,
-    "IsErrorValue": false,
-    "IsInTable": false,
-    "IsStyleSet": false,
-    "HtmlString": "1234",
-    "Style": {
-      "link": {
-        "Href": "https://api.aspose.cloud/v3.0/cells/myWorkbook.xlsx/styles/0",
-        "Rel": "self",
-        "Type": "application/json"
-      }
-    }
-  }
-}
-```
 
 ## How to Use the Post Worksheet Cell Set Value API with SDKs?
 
-### Post Worksheet Cell Set Value API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Cells/PostWorksheetCellSetValue" rel="noopener noreferrer">Post Worksheet Cell Set Value API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

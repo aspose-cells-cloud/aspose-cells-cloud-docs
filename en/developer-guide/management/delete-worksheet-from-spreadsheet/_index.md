@@ -22,14 +22,14 @@ The Aspose.Cells Cloud APIs require [JWT token-based authentication](https://doc
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| Spreadsheet | formdata | File | Upload spreadsheet file. |
-| sheetName | query | String | Specifies the name or identifier of the worksheet to be deleted. This parameter is required and must match the name of an existing worksheet in the workbook. |
-| outPath | query | String | (Optional) The folder path where the workbook is stored. The default is null. |
-| outStorageName | query | String | Output file Storage Name. |
-| region | query | String | Spreadsheet region/language setting (e.g., `en-US`, `fr-FR`). Influences number formatting, date parsing, and locale‑specific behavior. |
-| password | query | String | The password for opening spreadsheet file. |
+| Spreadsheet | File | FormData | Upload spreadsheet file. |
+| sheetName | String | Query | Specifies the name or identifier of the worksheet to be deleted. This parameter is required and must match the name of an existing worksheet in the workbook. |
+| outPath | String | Query | (Optional) The folder path where the workbook is stored. The default is null. |
+| outStorageName | String | Query | Output file Storage Name. |
+| region | String | Query | Spreadsheet region/language setting (e.g., `en-US`, `fr-FR`). Influences number formatting, date parsing, and locale‑specific behavior. |
+| password | String | Query | The password for opening spreadsheet file. |
 ### Response
 
 ```json
@@ -69,34 +69,7 @@ DELETE "https://api.aspose.cloud/v4.0/cells/spreadsheet/delete/worksheet?sheetNa
 
 > **Note**: While REST semantics typically favor `DELETE` for removal operations, Aspose.Cells Cloud v4.0 currently implements this endpoint using `PUT` for idempotency guarantees. Backend behavior remains consistent across retries.
 
-## Use Cases: When to Delete Worksheets via Aspose.Cells Cloud API
-
-- **Automated Report Post-Processing**  
-  After generating a final financial report, automatically remove intermediate worksheets used for temporary calculations, keeping the final file clean and professional.
-
-- **Dynamic Template Cleanup**  
-  When users generate customized documents (e.g., quotations) from a template, delete optional pages that were not selected during personalization.
-
-- **Workflow Archiving Optimization**  
-  After project completion or audit, remove draft or collaboration worksheets, retaining only the final version for compliance and storage efficiency.
-
-## Benefits of Using Aspose.Cells Cloud API for Worksheet Deletion
-
-- **No Local Infrastructure Required**  
-  Aspose handles server scaling, patching, and high availability—no infrastructure management needed.
-
-- **Developer-Friendly SDKs**  
-  Pre-built SDKs for C#, Java, PHP, Ruby, Node.js, Python, Perl, and Go reduce development time and abstract low-level REST details.
-
-- **Pay-as-You-Go Pricing**  
-  No upfront investment—only pay for actual API calls consumed.
-
-- **Enterprise-Grade Reliability**  
-  Designed for production workloads with SLA-backed uptime and robust error handling.
-
-## How to Use the Delete Worksheet API
-
-### Using cURL
+### Example Request (cURL)
 
 ```bash
 curl -X DELETE "https://api.aspose.cloud/v4.0/cells/spreadsheet/delete/worksheet?sheetName=Sheet1&outPath=/output/output.xlsx" \
@@ -109,7 +82,7 @@ curl -X DELETE "https://api.aspose.cloud/v4.0/cells/spreadsheet/delete/worksheet
 
 ## How to Use the Delete Worksheet From Spreadsheet API with SDKs?
 
-### Delete Worksheet From Spreadsheet API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/?urls.primaryName=API+v4#/Management/DeleteWorksheetFromSpreadsheet" rel="noopener noreferrer">Delete Worksheet From Spreadsheet API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

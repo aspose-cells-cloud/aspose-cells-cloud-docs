@@ -16,12 +16,6 @@ The **GetWorksheetAutoFilter** API (`GET https://api.aspose.cloud/v3.0/cells/{na
 
 ---
 
-## Overview
-
-An **AutoFilter** allows users to filter rows in a worksheet based on column values, colors, custom criteria, and more. This API returns the full AutoFilter configuration—including filter columns, range, and sorting details—so you can inspect or replicate the filter settings programmatically.
-
----
-
 ## The Get Worksheet Auto Filter Web API
 
 ```http
@@ -30,16 +24,22 @@ GET https://api.aspose.cloud/v3.0/cells/{name}/worksheets/{sheetName}/autoFilter
 
 ### Security and Authentication
 
-The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.cloud/total/getting-started/rest-api-overview/authenticating-api-requests/" rel="noopener noreferrer" target="_blank">JWT token-based authentication</a>.
+The API uses **JWT token‑based authentication**. Include the token in the `Authorization` header:
+
+```http
+Authorization: Bearer <your_jwt_token>
+```
+
+---
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The workbook name. |
-| sheetName | path | String | The worksheet name. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
+| name | String | Path | The workbook name. |
+| sheetName | String | Path | The worksheet name. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -61,20 +61,6 @@ HTTP/1.1 200 OK
 Content-Type: application/json
 ```
 
-### Response
-
-```json
-[
-  {
-    "Name": "AutoFilterResponse",
-    "DataType": {
-      "Identifier": "Class",
-      "Reference": "AutoFilterResponse"
-    }
-  }
-]
-```
-
 ### Error Responses
 
 | Code | Meaning               | Description                                                              |
@@ -85,19 +71,7 @@ Content-Type: application/json
 | 404  | Not Found             | The requested workbook, worksheet, or resource was not found.            |
 | 500  | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-### HTTP Request
-
-### Security
-
-The API uses **JWT token‑based authentication**. Include the token in the `Authorization` header:
-
-```http
-Authorization: Bearer <your_jwt_token>
-```
-
----
-
-## Request Example (cURL)
+### Example Request (cURL)
 
 ```bash
 curl "https://api.aspose.cloud/v3.0/cells/Book1.xlsx/worksheets/Sheet1/autoFilter?folder=MyFolder&storageName=MyStorage" \
@@ -108,145 +82,9 @@ curl "https://api.aspose.cloud/v3.0/cells/Book1.xlsx/worksheets/Sheet1/autoFilte
 
 ---
 
-## Response
-
-The service returns a JSON object that wraps the `AutoFilter` model.
-
-### Successful Response Schema
-
-```json
-{
-  "Status": "OK",
-  "Code": 200,
-  "AutoFilter": {
-    "link": {
-      "Href": "string",
-      "Rel": "string",
-      "Title": "string",
-      "Type": "string"
-    },
-    "FilterColumns": [
-      {
-        "FieldIndex": 0,
-        "FilterType": "string",
-        "MultipleFilters": {
-          "MatchBlank": true,
-          "MultipleFilterList": [{}]
-        },
-        "ColorFilter": {
-          "FilterByFillColor": "string",
-          "Pattern": "string",
-          "Color": {
-            "Color": { "A": 0, "R": 0, "G": 0, "B": 0 },
-            "ColorIndex": 0,
-            "IsShapeColor": true,
-            "ThemeColor": { "ColorType": "string", "Tint": 0 },
-            "Type": "string"
-          },
-          "ForegroundColorColor": {
-            "Color": { "A": 0, "R": 0, "G": 0, "B": 0 },
-            "ColorIndex": 0,
-            "IsShapeColor": true,
-            "ThemeColor": { "ColorType": "string", "Tint": 0 },
-            "Type": "string"
-          },
-          "BackgroundColor": {
-            "Color": { "A": 0, "R": 0, "G": 0, "B": 0 },
-            "ColorIndex": 0,
-            "IsShapeColor": true,
-            "ThemeColor": { "ColorType": "string", "Tint": 0 },
-            "Type": "string"
-          }
-        },
-        "CustomFilters": [{ "FilterOperatorType": "string" }],
-        "DynamicFilter": { "DynamicFilterType": "string" },
-        "IconFilter": { "IconId": 0, "IconSetType": "string" },
-        "Top10Filter": {
-          "Criteria": "string",
-          "IsPercent": true,
-          "IsTop": true,
-          "Items": 0
-        },
-        "Visibledropdown": "string"
-      }
-    ],
-    "Range": "string",
-    "Sorter": {
-      "CaseSensitive": true,
-      "HasHeaders": true,
-      "KeyList": [{ "Key": 0, "SortOrder": "string", "CustomList": "string" }],
-      "SortLeftToRight": true
-    }
-  }
-}
-```
-
-### Response Example
-
-```json
-{
-  "Status": "OK",
-  "Code": 200,
-  "AutoFilter": {
-    "link": {
-      "Href": "https://api.aspose.cloud/v3.0/cells/Book1.xlsx/worksheets/Sheet1/autoFilter",
-      "Rel": "self",
-      "Title": "AutoFilter",
-      "Type": "application/json"
-    },
-    "FilterColumns": [
-      {
-        "FieldIndex": 1,
-        "FilterType": "Custom",
-        "MultipleFilters": {
-          "MatchBlank": false,
-          "MultipleFilterList": [
-            {
-              "Operator": "Equals",
-              "Criteria": "Approved"
-            }
-          ]
-        },
-        "ColorFilter": null,
-        "CustomFilters": [],
-        "DynamicFilter": null,
-        "IconFilter": null,
-        "Top10Filter": null,
-        "Visibledropdown": "true"
-      }
-    ],
-    "Range": "A1:C100",
-    "Sorter": {
-      "CaseSensitive": false,
-      "HasHeaders": true,
-      "KeyList": [
-        {
-          "Key": 1,
-          "SortOrder": "Ascending",
-          "CustomList": null
-        }
-      ],
-      "SortLeftToRight": false
-    }
-  }
-}
-```
-
----
-
-### Error Responses
-
-| Code | Meaning               | Description                                                       |
-| ---- | --------------------- | ----------------------------------------------------------------- |
-| 200  | OK                    | Filter applied successfully; response contains operation details. |
-| 400  | Bad Request           | Missing or invalid parameters (e.g., unsupported file type).      |
-| 401  | Unauthorized          | Invalid or missing JWT token.                                     |
-| 413  | Payload Too Large     | Uploaded file exceeds size limit.                                 |
-| 500  | Internal Server Error | Unexpected server error.                                          |
-
 ## How to Use the Get Worksheet Auto Filter API with SDKs?
 
-### Get Worksheet Auto Filter API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/AutoFilter/GetWorksheetAutoFilter" rel="noopener noreferrer">Get Worksheet Auto Filter API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

@@ -11,9 +11,6 @@ keywords: "Aspose.Cells Cloud, protect Excel workbook, Excel password protection
 ---
 The **PostProtectWorkbook** API (`POST https://api.aspose.cloud/v3.0/cells/{name}/protection`) enables developers to securely protect Excel workbooks by applying password-based or option-based protection via Aspose.Cells Cloud, supporting key operations such as restricting editing, structure, or window visibility as specified in the `protectWorkbookRequest` body.
 
-### Security Notice
-**⚠️ Security Note**: Replace `test.xlsx`, `MyFolder`, `MyStorage`, and `aspose` with your actual file path, storage name, and a *strong, unique password*.
-
 ## The Post Protect Workbook Web API
 
 ```http
@@ -26,15 +23,15 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| protectWorkbookRequest | httpbody | Class | The protection settings. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
-| protection | body | WorkbookProtectionRequest | Object that defines the protection settings for the workbook. |
-| ProtectionType | body | string | Type of protection to apply. Allowed values (case‑insensitive): **ALL**, **CONTENTS**, **NONE**, **OBJECTS**, **SCENARIOS**, **STRUCTURE**, **WINDOWS**. |
-| Password | body | string | Optional password to set for the protection. |
+| name | String | Path | The file name. |
+| protectWorkbookRequest | Class | Body | The protection settings. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
+| protection | WorkbookProtectionRequest | Body | Object that defines the protection settings for the workbook. |
+| ProtectionType | string | Body | Type of protection to apply. Allowed values (case‑insensitive): **ALL**, **CONTENTS**, **NONE**, **OBJECTS**, **SCENARIOS**, **STRUCTURE**, **WINDOWS**. |
+| Password | string | Body | Optional password to set for the protection. |
 ### Response
 
 ```json
@@ -69,7 +66,7 @@ Content-Type: application/json
 
 ## How to Use the Post Protect Workbook API with SDKs?
 
-### Post Protect Workbook API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Protection/PostProtectWorkbook" rel="noopener noreferrer">Post Protect Workbook API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

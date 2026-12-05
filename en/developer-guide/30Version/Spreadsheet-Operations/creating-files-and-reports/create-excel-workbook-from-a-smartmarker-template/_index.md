@@ -27,14 +27,14 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| xmlFile | query | String | The xml file full path, if empty the data is read from request body. |
-| folder | query | String | The folder where the file is situated. |
-| outPath | query | String | The path to save result |
-| storageName | query | String | The storage name where the file is situated. |
-| outStorageName | query | String | The storage name where the result file is situated. |
+| name | String | Path | The file name. |
+| xmlFile | String | Query | The xml file full path, if empty the data is read from request body. |
+| folder | String | Query | The folder where the file is situated. |
+| outPath | String | Query | The path to save result |
+| storageName | String | Query | The storage name where the file is situated. |
+| outStorageName | String | Query | The storage name where the result file is situated. |
 ### Response
 
 ```json
@@ -75,13 +75,9 @@ Content-Disposition: attachment; filename="result"
 }
 ```
 
-### **What is a Smart Marker?**
-
-A Smart Marker is a placeholder syntax that maps data fields in an XML (or JSON) file to cells in an Excel template. At runtime Aspose.Cells replaces the markers with the corresponding data, allowing you to generate fully populated reports programmatically.
-
 ## How to Use the Post Workbook Get Smart Marker Result API with SDKs?
 
-### Post Workbook Get Smart Marker Result API Specification
+### API Specification
 
 The <a href="https://reference.aspose.cloud/cells/#/Workbook/PostWorkbookGetSmartMarkerResult" rel="noopener noreferrer">Post Workbook Get Smart Marker Result API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 

@@ -24,9 +24,9 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| removeCharactersOptions | httpbody | Class | - |
+| removeCharactersOptions | Class | Body | - |
 ### Response
 
 ```json
@@ -69,35 +69,7 @@ On success, the API returns a `FileInfo` object containing metadata and the upda
 | `Filesize`    | Size of the updated file in bytes.                       |
 | `FileContent` | Base64-encoded binary content of the updated Excel file. |
 
-### `RemoveCharactersOptions` Schema
-
-| Property           | Type    | Required | Description                                                                              |
-| ------------------ | ------- | -------- | ---------------------------------------------------------------------------------------- |
-| `Range`            | string  | Yes      | A1-style range (e.g., `"A1:C10"`) or named range to process.                             |
-| `CustomCharacters` | string  | No       | String of characters to remove (e.g., `"@#$"`). Each character is treated individually.  |
-| `CharacterSet`     | string  | No       | Predefined set: `"NonPrinting"`, `"Text"`, `"Numeric"`, `"Symbols"`, or `"Punctuation"`. |
-| `Substring`        | string  | No       | Exact substring to remove (e.g., `"USD"`, `"°C"`).                                       |
-| `IgnoreCase`       | boolean | No       | If `true`, substring and text-character removal is case-insensitive. Default: `false`.   |
-
-> **Tip**: Only one of `CustomCharacters`, `CharacterSet`, or `Substring` should be specified per request to avoid ambiguous behavior.
-
-### Supported Character Sets
-
-| Set           | Characters Removed                                                 | Use Case                                                            |
-| ------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------- |
-| `NonPrinting` | ASCII 0–31, 127, 129, 141, 143, 144, 157                           | Remove hidden line breaks, control chars, and formatting artifacts. |
-| `Text`        | All letters (A–Z, a–z)                                             | Strip alphabetic characters (e.g., to extract pure numbers).        |
-| `Numeric`     | All digits (0–9)                                                   | Remove numbers, leaving text or symbols.                            |
-| `Symbols`     | Math (`+`, `×`, `π`), currency (`€`, `¥`), punctuation-like (™, №) | Standardize technical or financial data.                            |
-| `Punctuation` | `.,;:!?'"()[]{}-`                                                  | Clean natural-language text for NLP or indexing.                    |
-
-## How to Use the Post Remove Characters API with SDKs?
-
-### Post Remove Characters API Specification
-
-The <a href="https://reference.aspose.cloud/cells/#/TextProcessing/PostRemoveCharacters" rel="noopener noreferrer">Post Remove Characters API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
-
-**Example cURL Request**
+### Example Request (cURL)
 
 ```bash
 curl -X POST "https://api.aspose.cloud/v3.0/cells/removecharacters" \
@@ -111,7 +83,7 @@ curl -X POST "https://api.aspose.cloud/v3.0/cells/removecharacters" \
   }'
 ```
 
-**Success Response (200 OK)**
+### Example Response
 
 ```json
 {
@@ -122,6 +94,12 @@ curl -X POST "https://api.aspose.cloud/v3.0/cells/removecharacters" \
   "FileContent": "UEsDBBQABgAIAAAAIQDf...[base64-encoded .xlsx content]"
 }
 ```
+
+## How to Use the Post Remove Characters API with SDKs?
+
+### API Specification
+
+The <a href="https://reference.aspose.cloud/cells/#/TextProcessing/PostRemoveCharacters" rel="noopener noreferrer">Post Remove Characters API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
 
 ### Use Aspose.Cells Cloud SDKs
 

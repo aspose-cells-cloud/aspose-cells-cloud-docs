@@ -23,18 +23,18 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| sheetName | path | String | The worksheet name. |
-| index | path | Integer | Gets the Conditional Formatting element at the specified index. |
-| cellArea | query | String | Adds a conditional formatted cell range. |
-| type | query | String | Format condition type(CellValue/Expression/ColorScale/DataBar/IconSet/Top10/UniqueValues/DuplicateValues/ContainsText/NotContainsText/BeginsWith/EndsWith/ContainsBlanks/NotContainsBlanks/ContainsErrors/NotContainsErrors/TimePeriod/AboveAverage). |
-| operatorType | query | String | Represents the operator type of conditional format and data validation(Between/Equal/GreaterThan/GreaterOrEqual/LessThan/None/NotBetween/NotEqual). |
-| formula1 | query | String | The value or expression associated with conditional formatting. |
-| formula2 | query | String | The value or expression associated with conditional formatting. |
-| folder | query | String | The folder where the file is situated. |
-| storageName | query | String | The storage name where the file is situated. |
+| name | String | Path | The file name. |
+| sheetName | String | Path | The worksheet name. |
+| index | Integer | Path | Gets the Conditional Formatting element at the specified index. |
+| cellArea | String | Query | Adds a conditional formatted cell range. |
+| type | String | Query | Format condition type(CellValue/Expression/ColorScale/DataBar/IconSet/Top10/UniqueValues/DuplicateValues/ContainsText/NotContainsText/BeginsWith/EndsWith/ContainsBlanks/NotContainsBlanks/ContainsErrors/NotContainsErrors/TimePeriod/AboveAverage). |
+| operatorType | String | Query | Represents the operator type of conditional format and data validation(Between/Equal/GreaterThan/GreaterOrEqual/LessThan/None/NotBetween/NotEqual). |
+| formula1 | String | Query | The value or expression associated with conditional formatting. |
+| formula2 | String | Query | The value or expression associated with conditional formatting. |
+| folder | String | Query | The folder where the file is situated. |
+| storageName | String | Query | The storage name where the file is situated. |
 ### Response
 
 ```json
@@ -66,15 +66,7 @@ Content-Type: application/json
 | 404 | Not Found | The requested workbook, worksheet, or resource was not found. |
 | 500 | Internal Server Error | The server encountered an unexpected error while processing the request. |
 
-## How to Use the Put Worksheet Format Condition API with SDKs?
-
-### Put Worksheet Format Condition API Specification
-
-The <a href="https://reference.aspose.cloud/cells/#/ConditionalFormattings/PutWorksheetFormatCondition" rel="noopener noreferrer">Put Worksheet Format Condition API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
-
-You can use **cURL** to call the Aspose.Cells API. The example below shows a complete request, including an empty JSON body.
-
-### cURL Example
+### Example Request (cURL)
 
 {{< tabs tabTotal="2" tabID="11" tabName11="Request" tabName12="Response" >}}
 
@@ -103,6 +95,15 @@ curl -v "https://api.aspose.cloud/v3.0/cells/Book1.xlsx/worksheets/sheet1/condit
 {{< /tab >}}
 
 {{< /tabs >}}
+
+
+## How to Use the Put Worksheet Format Condition API with SDKs?
+
+### API Specification
+
+The <a href="https://reference.aspose.cloud/cells/#/ConditionalFormattings/PutWorksheetFormatCondition" rel="noopener noreferrer">Put Worksheet Format Condition API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
+
+You can use **cURL** to call the Aspose.Cells API. The example below shows a complete request, including an empty JSON body.
 
 ### Use Aspose.Cells Cloud SDKs
 

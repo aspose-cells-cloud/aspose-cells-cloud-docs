@@ -26,24 +26,24 @@ The Aspose.Cells Cloud APIs are secure and require <a href="https://docs.aspose.
 
 ### Request Parameters
 
-| Parameter Name | In | Type | Description |
+| Parameter Name | Type | Path/Query String/HTTPBody | Description |
 |---|---|---|---|
-| name | path | String | The file name. |
-| format | query | String | The conversion format(CSV/XLS/HTML/MHTML/ODS/PDF/XML/TXT/TIFF/XLSB/XLSM/XLSX/XLTM/XLTX/XPS/PNG/JPG/JPEG/GIF/EMF/BMP/MD[Markdown]/Numbers). |
-| password | query | String | The password needed to open an Excel file. |
-| isAutoFit | query | Boolean | Specifies whether set workbook rows to be autofit. |
-| onlySaveTable | query | Boolean | Specifies whether only save table data.Only use pdf to excel. |
-| folder | query | String | The folder where the file is situated. |
-| outPath | query | String | Path to save the result. If it's a single file, the `outPath` should encompass both the filename and extension. In the case of multiple files, the `outPath` should only include the folder. |
-| storageName | query | String | The storage name where the file is situated. |
-| outStorageName | query | String | The storage name where the output file is situated. |
-| checkExcelRestriction | query | Boolean | Whether check restriction of excel file when user modify cells related objects. |
-| region | query | String | The regional settings for workbook. |
-| pageWideFitOnPerSheet | query | Boolean | The page wide fit on worksheet. |
-| pageTallFitOnPerSheet | query | Boolean | The page tall fit on worksheet. |
-| onePagePerSheet | query | Boolean | When converting to PDF format, one page per sheet. |
-| onlyAutofitTable | query | Boolean | - |
-| FontsLocation | query | String | Use Custom fonts. |
+| name | String | Path | The file name. |
+| format | String | Query | The conversion format(CSV/XLS/HTML/MHTML/ODS/PDF/XML/TXT/TIFF/XLSB/XLSM/XLSX/XLTM/XLTX/XPS/PNG/JPG/JPEG/GIF/EMF/BMP/MD[Markdown]/Numbers). |
+| password | String | Query | The password needed to open an Excel file. |
+| isAutoFit | Boolean | Query | Specifies whether set workbook rows to be autofit. |
+| onlySaveTable | Boolean | Query | Specifies whether only save table data.Only use pdf to excel. |
+| folder | String | Query | The folder where the file is situated. |
+| outPath | String | Query | Path to save the result. If it's a single file, the `outPath` should encompass both the filename and extension. In the case of multiple files, the `outPath` should only include the folder. |
+| storageName | String | Query | The storage name where the file is situated. |
+| outStorageName | String | Query | The storage name where the output file is situated. |
+| checkExcelRestriction | Boolean | Query | Whether check restriction of excel file when user modify cells related objects. |
+| region | String | Query | The regional settings for workbook. |
+| pageWideFitOnPerSheet | Boolean | Query | The page wide fit on worksheet. |
+| pageTallFitOnPerSheet | Boolean | Query | The page tall fit on worksheet. |
+| onePagePerSheet | Boolean | Query | When converting to PDF format, one page per sheet. |
+| onlyAutofitTable | Boolean | Query | - |
+| FontsLocation | String | Query | Use Custom fonts. |
 ### Response
 
 ```json
@@ -89,19 +89,7 @@ Content-Length: 123456
 > - Large workbooks may take longer to convert; consider increasing the request timeout.
 > - Some formats (e.g., `ODS`) are not supported for certain Excel features such as macros.
 
-## How to Use the Get Workbook API with SDKs?
-
-### Get Workbook API Specification
-
-The <a href="https://reference.aspose.cloud/cells/#/Conversion/GetWorkbook" rel="noopener noreferrer">Get Workbook API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
-
-> **Prerequisites:**
->
-> - A valid **JWT access token** obtained via the Aspose.Cells authentication flow.
-> - The source workbook must be stored in a supported Aspose storage or supplied directly in the request.
-> - Ensure the API version (`v3.0`) matches the latest released version.
-
-**cURL Example**
+### Example Request (cURL)
 
 You can use the **cURL** command‑line tool to access Aspose.Cells web services. The following example shows a correct GET request with the required authorization header.
 
@@ -125,6 +113,19 @@ curl -X GET "https://api.aspose.cloud/v3.0/cells/book1.xlsx?format=pdf" \
 
 - <a href="https://apireference.aspose.cloud/cells/#/Workbook/ConvertWorkbook" rel="noopener noreferrer">Convert Workbook (POST)</a>
 - <a href="https://apireference.aspose.cloud/cells/#/Workbook/SaveAs" rel="noopener noreferrer">Save As (GET)</a>
+
+
+## How to Use the Get Workbook API with SDKs?
+
+### API Specification
+
+The <a href="https://reference.aspose.cloud/cells/#/Conversion/GetWorkbook" rel="noopener noreferrer">Get Workbook API Specification</a> defines a publicly accessible programming interface and enables you to carry out REST interactions directly from a web browser.
+
+> **Prerequisites:**
+>
+> - A valid **JWT access token** obtained via the Aspose.Cells authentication flow.
+> - The source workbook must be stored in a supported Aspose storage or supplied directly in the request.
+> - Ensure the API version (`v3.0`) matches the latest released version.
 
 ### Use Aspose.Cells Cloud SDKs
 
